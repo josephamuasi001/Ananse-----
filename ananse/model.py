@@ -100,7 +100,15 @@ def _make_interpreter(model_path):
         try:
             from tflite_runtime.interpreter import Interpreter
         except ImportError:
-            import tensorflow as tf
+            try:
+                import tensorflow as tf
+            except ImportError as err:
+                raise ImportError(
+                    "No TFLite runtime found to run the model. Linux/macOS: "
+                    "pip install ai-edge-litert. Windows: use Python 3.10-3.12 and "
+                    "pip install tensorflow-cpu (see README, Part A). Or set "
+                    '"fake_model": true in config.json for demo mode.'
+                ) from err
 
             Interpreter = tf.lite.Interpreter
     return Interpreter(model_path=str(model_path))

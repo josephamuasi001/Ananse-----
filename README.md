@@ -89,9 +89,15 @@ If PowerShell blocks `Activate.ps1`, run once: `Set-ExecutionPolicy -Scope Curre
 
 **Running the real model needs a TFLite runtime.** On Linux and macOS, `ai-edge-litert` installs
 automatically. On Windows it has no build, so the app falls back to TensorFlow, which needs
-Python 3.10–3.12 (`pip install tensorflow`). Without a runtime, set `"fake_model": true` in
-`config.json`: the app then shows a **DEMO MODE** banner and gives random answers. Set it back to
-`false` before you deploy.
+Python 3.10–3.12. On Windows, make a second environment for running the app:
+
+```powershell
+uv venv --python 3.11 .venv311     # or: py -3.11 -m venv .venv311
+uv pip install --python .venv311\Scripts\python.exe -r requirements.txt tensorflow-cpu
+.venv311\Scripts\python.exe app.py
+```
+Without a runtime, set `"fake_model": true` in `config.json`: the app then shows a
+**DEMO MODE** banner and gives random answers. Set it back to `false` before you deploy.
 
 ## Part B · Train the model on Kaggle
 1. **Upload the code as a Kaggle dataset.** Zip this repo folder (without `.venv`), then go to
