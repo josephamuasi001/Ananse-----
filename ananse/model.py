@@ -90,7 +90,7 @@ def load_calibration(config):
 def _make_interpreter(model_path):
     """Create a TFLite interpreter using whichever library is installed.
 
-    1. ai-edge-litert  (small; used on Hugging Face Spaces / Linux)
+    1. ai-edge-litert  (small; used on the Render web host / Linux)
     2. tflite-runtime  (older small package)
     3. tensorflow      (big; used on Kaggle and on Windows)
     """

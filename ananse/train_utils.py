@@ -105,8 +105,8 @@ def find_raw_dir(config):
     for root in search_roots:
         found = []
         for depth in range(0, 7):
-            pattern = "/".join(["*"] * depth) if depth else "."
-            for d in sorted(root.glob(pattern)):
+            level = sorted(root.glob("/".join(["*"] * depth))) if depth else [root]
+            for d in level:
                 if not d.is_dir() or is_augmented(d):
                     continue
                 children = {c.name.lower() for c in d.iterdir() if c.is_dir()}

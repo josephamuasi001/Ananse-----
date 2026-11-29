@@ -1,0 +1,15 @@
+# Render "Blueprint": tells Render how to run ANANSE (free web service).
+# See DEPLOY.md. Every push to main on GitHub redeploys the app automatically.
+services:
+  - type: web
+    name: ananse
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"

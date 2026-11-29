@@ -1,0 +1,14 @@
+label,before_dedup,train,val,test,total,removed
+cassava_bacterial_blight,2614,1775,381,380,2536,78
+cassava_brown_spot,1481,1016,218,217,1451,30
+cassava_green_mite,1015,697,149,150,996,19
+cassava_healthy,1193,813,174,175,1162,31
+cassava_mosaic,1205,768,164,165,1097,108
+maize_fall_armyworm,285,198,42,42,282,3
+maize_grasshopper,673,468,101,100,669,4
+maize_healthy,208,142,31,30,203,5
+maize_leaf_beetle,948,649,139,139,927,21
+maize_leaf_blight,1006,548,117,118,783,223
+maize_leaf_spot,1259,716,154,153,1023,236
+maize_streak_virus,979,641,137,138,916,63
+total,12866,8431,1807,1807,12045,821

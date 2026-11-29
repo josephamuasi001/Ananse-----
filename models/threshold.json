@@ -1,6 +1,75 @@
 {
-  "_placeholder": true,
-  "_comment": "Overwritten by notebooks/04_calibrate_threshold.ipynb (Stage 5). Until then the app falls back to calibration.default_temperature and calibration.default_threshold in config.json.",
-  "temperature": null,
-  "threshold": null
+  "temperature": 1.1859,
+  "threshold": 0.5,
+  "target_precision": 0.9,
+  "target_met": true,
+  "val_precision": 0.9054131054131054,
+  "val_coverage": 0.9712230215827338,
+  "val_nll_before": 0.3000614617086619,
+  "val_nll_after": 0.2945171511701506,
+  "val_ece_before": 0.02973419949438512,
+  "val_ece_after": 0.008547887414273416,
+  "fitted_on": "val",
+  "sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9712230215827338,
+      "precision": 0.9054131054131054,
+      "n_accepted": 1755
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9435528500276702,
+      "precision": 0.9143695014662757,
+      "n_accepted": 1705
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9214167127836193,
+      "precision": 0.9231231231231232,
+      "n_accepted": 1665
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9020475926950747,
+      "precision": 0.9294478527607362,
+      "n_accepted": 1630
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8710570005534034,
+      "precision": 0.9390088945362135,
+      "n_accepted": 1574
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8378527946873271,
+      "precision": 0.9464993394980185,
+      "n_accepted": 1514
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.7969009407858328,
+      "precision": 0.9569444444444445,
+      "n_accepted": 1440
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.7459878251245158,
+      "precision": 0.9710682492581603,
+      "n_accepted": 1348
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.6867736579966796,
+      "precision": 0.9814665592264303,
+      "n_accepted": 1241
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.5877144438295517,
+      "precision": 0.987758945386064,
+      "n_accepted": 1062
+    }
+  ]
 }

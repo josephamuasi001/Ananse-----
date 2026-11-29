@@ -2,7 +2,7 @@
   "_comment": "ALL tunable numbers live here. Never hard-code them in Python. Seed is 42 everywhere.",
 
   "seed": 42,
-  "fake_model": true,
+  "fake_model": false,
   "fake_model_logit_scale": 5.0,
 
   "class_names": [
@@ -90,7 +90,8 @@
 
   "quality": {
     "analysis_long_side": 512,
-    "blur_min": 100.0,
+    "_blur_min_note": "Set from notebook 01 on the real data: 1% of good training photos score below 3.8, 5% below 11.4 (median 237). 5.0 rejects only ~1-2% of good photos.",
+    "blur_min": 5.0,
     "brightness_min": 40.0,
     "brightness_max": 220.0
   },

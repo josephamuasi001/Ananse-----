@@ -1,92 +1,67 @@
-# Deploying ANANSE to Hugging Face Spaces (free CPU)
+# Deploying ANANSE to Render (free web host)
 
-The setup: your code lives on **GitHub**. Every push to `main` runs the tests and then copies the
-repo to a **Hugging Face Space**, which runs `app.py` for free on CPU.
+How it works: your code lives on **GitHub**. Render watches the `main` branch, and every push
+rebuilds and restarts the app. GitHub Actions runs the tests on each push (`.github/workflows/tests.yml`).
 
-The Space reads its settings from the block at the top of `README.md`:
+Why Render and not Hugging Face Spaces: since 2026, Gradio Spaces need a paid Hugging Face plan.
+Render's free web service runs the same `app.py` without changes.
 
-```yaml
----
-title: ANANSE
-emoji: 🌿
-colorFrom: green
-colorTo: yellow
-sdk: gradio
-sdk_version: 6.32.0      # the Gradio version we tested with
-python_version: "3.11"
-app_file: app.py
-pinned: false
----
-```
+The settings are in `render.yaml`:
 
-The Space installs `requirements.txt`. That file has no TensorFlow (too big); the model runs with
-the small `ai-edge-litert` package instead.
+| Setting | Value |
+|---|---|
+| Build command | `pip install -r requirements.txt` |
+| Start command | `python app.py` (the app listens on Render's `PORT`) |
+| Python | 3.11.11 (`PYTHON_VERSION`) |
+| Plan | free (512 MB RAM) |
+
+`requirements.txt` has no TensorFlow (too big). On Linux the model runs with the small
+`ai-edge-litert` package.
+
+**Free-plan limits:**
+- The app **sleeps after 15 minutes** without visitors. The next visit wakes it in about a minute.
+  Open the link a minute before a demo.
+- The disk is **temporary**: `logs/cases.csv` is wiped on each restart or redeploy. To keep a log for
+  the report, collect the cases during one session, or run the app on a laptop.
 
 ---
 
 ## Step 0 · Check before deploying
-- [ ] `models/ananse_v1.tflite` and the real `models/threshold.json` are in the repo (from notebook 04).
+- [ ] `models/ananse_v1.tflite` and the real `models/threshold.json` are committed.
 - [ ] `config.json` has `"fake_model": false`.
-- [ ] `pytest` passes and `python app.py` works on your laptop.
+- [ ] `pytest` passes.
 
-(You *can* deploy in demo mode first, with `fake_model: true`; the app shows a DEMO banner.)
+## Step 1 · Push the code to GitHub
+```powershell
+git push
+```
 
-## Step 1 · Install Git and Git LFS (once)
-- Git: https://git-scm.com/downloads
-- Git LFS: https://git-lfs.com, then run `git lfs install` once.
+## Step 2 · Create the Render service (once)
+1. Go to https://render.com → **Get Started** → **GitHub**, and allow Render to use your account.
+2. In the dashboard: **+ New** → **Blueprint**.
+3. Connect your ANANSE repository. If it isn't listed, click **Configure account** and give Render
+   access to that repository.
+4. Render reads `render.yaml` and shows one service, **ananse (free)**. Click **Apply** / **Deploy Blueprint**.
+5. Wait 3–6 minutes. The log ends with `Running on local URL: http://0.0.0.0:...` and the
+   service turns **Live**.
+6. Your app's address is shown at the top, for example `https://ananse-xxxx.onrender.com`.
 
-`.gitattributes` already tells Git to store `.tflite`, `.png` and other binary files with LFS.
-Hugging Face refuses binary files that are not stored this way.
+If Render asks for a card: the free plan doesn't need one. Choose **Web Service** manually instead
+(**+ New → Web Service**), pick the repo, and enter the settings from the table above, with
+**Instance type: Free** and the environment variable `PYTHON_VERSION = 3.11.11`.
 
-## Step 2 · Put the code on GitHub
-1. On github.com create a **new empty repository** called `ananse` (no README).
-2. In PowerShell, inside the project folder:
-   ```powershell
-   git init -b main
-   git add .
-   git commit -m "ANANSE first version"
-   git remote add origin https://github.com/YOUR-GITHUB-NAME/ananse.git
-   git push -u origin main
-   ```
-   `.gitignore` keeps out `.venv/`, `logs/`, `outputs/` and `.keras` checkpoints.
-
-## Step 3 · Create the Space
-1. https://huggingface.co → sign up / log in → **New Space**.
-2. Name: `ananse`. SDK: **Gradio**. Hardware: **CPU basic (free)**. Visibility: your choice.
-3. Leave it empty; GitHub will fill it.
-
-## Step 4 · Connect GitHub to the Space (once)
-1. Hugging Face → avatar → **Settings → Access Tokens → New token**, type **Write**. Copy it.
-2. GitHub repo → **Settings → Secrets and variables → Actions**:
-   - *Secrets* tab → **New repository secret**: name `HF_TOKEN`, value = the token.
-   - *Variables* tab → **New repository variable**: name `HF_SPACE`, value = `YOUR-HF-NAME/ananse`.
-3. GitHub repo → **Actions** tab → "Sync to Hugging Face Space" → **Run workflow**
-   (or just push any commit).
-
-The workflow (`.github/workflows/sync_to_hf.yml`) first runs `pytest`. **If a test fails, nothing
-is deployed**, which is what we want.
-
-## Step 5 · Watch it start
-Open `https://huggingface.co/spaces/YOUR-HF-NAME/ananse`. The **Logs** tab shows the build
-(2–4 minutes the first time). When it says *Running*, test it on your phone:
-- an upload and a webcam photo,
-- cassava and maize,
-- a deliberately blurry photo (expect RETAKE).
+## Step 3 · Check the live app
+1. Open the link. Wait up to a minute if it was asleep.
+2. Make sure there is **no** "Demo mode" banner.
+3. Upload a clear cassava leaf photo → expect DIAGNOSE. A very dark photo → expect RETAKE.
 
 ## Updating later
-Change code → `git add . ; git commit -m "..." ; git push`. The Space updates by itself.
+Change code → `git add -A` → `git commit -m "..."` → `git push`. Render redeploys by itself.
 
-## Troubleshooting
-| Problem | Fix |
+## If something goes wrong
+| Symptom in the Render log | Fix |
 |---|---|
-| Push rejected: "binary files" | Run `git lfs install`, then `git add --renormalize .`, commit and push again |
-| Space log: `No module named ai_edge_litert` | Check that `python_version` in README is 3.10–3.12 |
-| Space log: model file not found | `models/ananse_v1.tflite` is missing from the repo, or `fake_model` is false too early |
-| Action fails at "Push to Hugging Face" | Check that the token type is **Write** and `HF_SPACE` is exactly `name/space` |
-| Gradio version error | Set `sdk_version` in README to the version shown by `pip show gradio` |
-
-## Privacy on the Space
-- No photos are stored by our code. Gradio's temporary upload cache is cleared every
-  `app.delete_cache_seconds` (600 s).
-- `logs/cases.csv` on the Space holds only numbers and labels. Free Spaces lose this file when they
-  restart, so for long-term evaluation, download it from time to time.
+| `ModuleNotFoundError: No module named 'tensorflow'` | Check that `requirements.txt` still has the `ai-edge-litert` line |
+| `Out of memory` / restarts | Free plan is 512 MB. Redeploy, and tell Claude if it keeps happening |
+| `Model file ... not found` | `models/ananse_v1.tflite` was not committed: `git add models/ananse_v1.tflite` |
+| Page shows "Demo mode" | Set `"fake_model": false` in `config.json`, commit, push |

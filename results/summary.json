@@ -1,0 +1,36 @@
+{
+  "n_test_images": 1807,
+  "model": {
+    "macro_f1_12class": 0.8894322680231618,
+    "accuracy_12class": 0.8854454897620365,
+    "macro_f1_crop_masked": 0.8911131085756528,
+    "accuracy_crop_masked": 0.8871057000553404
+  },
+  "threshold": {
+    "threshold": 0.5,
+    "precision_without_threshold": 0.8871057000553404,
+    "precision_of_accepted": 0.8984685195689166,
+    "coverage": 0.975650249031544,
+    "referral_rate": 0.02434975096845604
+  },
+  "agent": {
+    "share_diagnose": 0.9607083563918096,
+    "share_refer": 0.023796347537354733,
+    "share_retake": 0.01549529607083564,
+    "precision_of_issued_diagnoses": 0.8980414746543779
+  },
+  "latency": {
+    "mean_ms": 17.86934544825655,
+    "p95_ms": 19.429579700005203,
+    "max_ms": 72.23495699997784
+  },
+  "temperature": 1.1859,
+  "research_question": {
+    "target_macro_f1": 0.85,
+    "target_precision": 0.9,
+    "macro_f1_target_met": true,
+    "precision_target_met": false,
+    "threshold_raised_precision": true,
+    "mean_latency_under_2s": true
+  }
+}

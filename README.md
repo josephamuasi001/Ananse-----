@@ -1,16 +1,3 @@
----
-title: ANANSE
-emoji: 🌿
-colorFrom: green
-colorTo: yellow
-sdk: gradio
-sdk_version: 6.32.0
-python_version: "3.11"
-app_file: app.py
-pinned: false
-short_description: Cassava & maize leaf disease checker for Ghanaian farmers
----
-
 # ANANSE 🕷️🌿
 
 ANANSE helps Ghanaian smallholder farmers identify **cassava and maize leaf diseases** from a photo.
@@ -31,6 +18,17 @@ Every case is logged (numbers only, no personal data) for evaluation.
 Can a MobileNetV2 fine-tuned on Ghanaian field images reach **≥ 0.85 macro-F1** on 12 classes,
 and does a confidence threshold raise the **precision of issued diagnoses to ≥ 0.90**?
 Inference must take **< 2 s per image on CPU**.
+
+### Answer (held-out test set, 1,807 images, evaluated once)
+| Question | Target | Result | Met? |
+|---|---|---|---|
+| Macro-F1, 12 classes | ≥ 0.85 | **0.889** | ✅ |
+| Threshold raises precision | higher | 0.887 → **0.898** | ✅ |
+| Precision of issued diagnoses | ≥ 0.90 | **0.898** | ❌ missed by 0.002 (95 % CI ≈ 0.883–0.911) |
+| CPU time per image | < 2 s | **18 ms** | ✅ |
+
+The threshold (0.50) was fixed on the validation set before testing and was not changed afterwards.
+Details and discussion: [results/PROGRESS_NOTES.md](results/PROGRESS_NOTES.md).
 
 ## How the agent decides
 ```
@@ -70,7 +68,8 @@ data/LICENCE.txt         dataset attribution (CC BY 4.0)
 models/                  ananse_v1.tflite + threshold.json
 tests/                   pytest tests with fakes (no real model needed)
 results/                 final evaluation tables and plots
-DEPLOY.md                step-by-step Hugging Face deployment
+DEPLOY.md                step-by-step deployment to Render (free web host)
+render.yaml              Render settings (build and start commands, Python version)
 ```
 
 ---
@@ -88,8 +87,11 @@ python app.py                       # open http://127.0.0.1:7860
 ```
 If PowerShell blocks `Activate.ps1`, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
 
-Until the real model exists, `config.json` has `"fake_model": true`: the app works and shows a
-**DEMO MODE** banner, and its answers are random.
+**Running the real model needs a TFLite runtime.** On Linux and macOS, `ai-edge-litert` installs
+automatically. On Windows it has no build, so the app falls back to TensorFlow, which needs
+Python 3.10–3.12 (`pip install tensorflow`). Without a runtime, set `"fake_model": true` in
+`config.json`: the app then shows a **DEMO MODE** banner and gives random answers. Set it back to
+`false` before you deploy.
 
 ## Part B · Train the model on Kaggle
 1. **Upload the code as a Kaggle dataset.** Zip this repo folder (without `.venv`), then go to

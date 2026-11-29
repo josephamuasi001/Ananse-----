@@ -1,14 +1,14 @@
-# Packages needed to RUN the app and the tests (laptop + Hugging Face Space).
+# Packages needed to RUN the app and the tests (laptop + Render web host).
 # No TensorFlow here: the app uses a small TFLite runtime instead.
 # Training packages are in requirements-train.txt (only needed on Kaggle).
 
 numpy>=1.24
 opencv-python-headless>=4.8      # blur / brightness checks
 Pillow>=10.0                     # image resizing
-gradio>=4.44                     # web app
+gradio==6.32.0                   # web app (the version we tested)
 pytest>=7.4                      # tests
 
 # Runs the .tflite model. It only has Linux/macOS builds, which is fine for
-# Hugging Face Spaces. On Windows, the code falls back to TensorFlow
+# the Render web host. On Windows, the code falls back to TensorFlow
 # (see requirements-train.txt) - only needed if fake_model is false.
 ai-edge-litert>=1.0 ; sys_platform != "win32"

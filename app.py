@@ -16,6 +16,8 @@ folder; delete_cache removes them automatically (see config app.delete_cache_sec
 Analytics are switched off.
 """
 
+import os
+
 import gradio as gr
 
 from ananse import load_config
@@ -71,4 +73,10 @@ with gr.Blocks(analytics_enabled=False, delete_cache=(cache_seconds, cache_secon
 
 
 if __name__ == "__main__":
-    demo.launch()
+    # On a web host (Render) the PORT environment variable is set: listen on all
+    # network interfaces at that port. On a laptop, use Gradio's defaults.
+    port = os.environ.get("PORT")
+    if port:
+        demo.launch(server_name="0.0.0.0", server_port=int(port))
+    else:
+        demo.launch()
