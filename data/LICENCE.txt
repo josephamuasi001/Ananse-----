@@ -23,5 +23,18 @@ Changes we made:
 
 The images themselves are NOT stored in this repository.
 
-Before submission: copy the complete citation (all authors and the exact
-article title) from the dataset's Mendeley Data page into this file.
+Full citation
+-------------
+Article:
+  Mensah, P. K., Akoto-Adjepong, V., Adu, K., Ayidzoe, M. A., Bediako, E. A.,
+  Nyarko-Boateng, O., Boateng, S., Donkor, E. F., Bawah, F. U., Awarayi, N. S.,
+  Nimbe, P., Nti, I. K., Abdulai, M., Adjei, R. R., Opoku, M., Abdulai, S., &
+  Amu-Mensah, F. (2023). CCMT: Dataset for crop pest and disease detection.
+  Data in Brief, 49, 109306. https://doi.org/10.1016/j.dib.2023.109306
+
+Dataset:
+  Mensah, P. K., et al. (2023). Dataset for Crop Pest and Disease Detection
+  (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/bwh3zbpkpv.1
+
+We downloaded the images from a Kaggle mirror of the same raw data
+(irakozekelly/crop-pest-and-disease-dataset, folder "Raw Data/CCMT Dataset").

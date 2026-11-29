@@ -135,7 +135,7 @@ See **[DEPLOY.md](DEPLOY.md)**.
   `allow_test=True`, which only `05_evaluate.ipynb` passes.
 
 ## Data
-CCMT dataset: Mensah et al. (2023), *Data in Brief*, DOI 10.17632/bwh3zbpkpv.1, licensed CC BY 4.0.
+CCMT dataset: Mensah et al. (2023), "CCMT: Dataset for crop pest and disease detection", *Data in Brief* 49, 109306 (doi:10.1016/j.dib.2023.109306); data DOI 10.17632/bwh3zbpkpv.1, licensed CC BY 4.0.
 See [data/LICENCE.txt](data/LICENCE.txt).
 
 ## Disclaimer
