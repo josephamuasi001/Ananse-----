@@ -6,6 +6,8 @@ The real agent tests (with fake models) arrive in STAGE 7.
 
 import json
 
+import pytest
+
 from ananse import REPO_ROOT, load_config
 
 
@@ -36,3 +38,13 @@ def test_guidance_matches_class_names():
     for label, entry in guidance.items():
         for field in ("name", "what_it_is", "next_steps", "source"):
             assert field in entry, f"{label} is missing '{field}'"
+
+
+def test_test_set_is_locked():
+    """Only the final evaluation notebooks may open the test split."""
+    pytest.importorskip("pandas")  # train_utils needs pandas (installed on Kaggle / for notebooks)
+    from ananse import load_config
+    from ananse.train_utils import load_split
+
+    with pytest.raises(RuntimeError, match="locked"):
+        load_split(load_config(), "test")

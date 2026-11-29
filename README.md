@@ -67,7 +67,10 @@ data/splits.csv          which image is in train / val / test
 data/LICENCE.txt         dataset attribution (CC BY 4.0)
 models/                  ananse_v1.tflite + threshold.json
 tests/                   pytest tests with fakes (no real model needed)
-results/                 final evaluation tables and plots
+results/                 final evaluation outputs (notebooks 05-06) and results/tables/
+evaluation/              frozen test-case IDs + make_tables.py (rebuilds every report table)
+docs/                    report, datasheet, system card, milestones, figures, viva guide
+ai_use_log.md            AI-use disclosure (details in docs/07_...)
 DEPLOY.md                step-by-step deployment to Render (free web host)
 render.yaml              Render settings (build and start commands, Python version)
 ```
@@ -113,12 +116,21 @@ Without a runtime, set `"fake_model": true` in `config.json`: the app then shows
 | `03_finetune` | **GPU** (+ add 02's output) | `ananse_best.keras` | *Save Version* |
 | `04_calibrate_threshold` | GPU/CPU (+ add 03's output) | `ananse_v1.tflite`, `threshold.json`, plots | copy both → `models/`, set `"fake_model": false` |
 | `05_evaluate` | CPU, **run once** | `results.zip` | unzip into `results/` |
+| `06_baseline_and_traces` | CPU (+ add 02's output) | `results06.zip` | unzip into `results/`, then `python evaluation/make_tables.py` |
 
 Notebook 01 prints the folder → label mapping. If a folder is reported as **not mapped**, add its
 name to `data.folder_aliases` in `config.json`.
 
 ## Part C · Deploy
 See **[DEPLOY.md](DEPLOY.md)**.
+
+## Part D · Rebuild the results tables and submission documents (no GPU)
+```powershell
+python evaluation/make_tables.py     # every table -> results/tables/
+python docs/make_figures.py          # architecture figures -> docs/figures/
+python docs/build_submission.py      # Word/PDF/ZIP files -> submission/ (needs pypandoc_binary)
+```
+The handbook checklist is in [docs/HANDBOOK_CHECKLIST.md](docs/HANDBOOK_CHECKLIST.md).
 
 ---
 

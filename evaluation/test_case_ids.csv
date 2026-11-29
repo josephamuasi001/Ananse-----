@@ -1,0 +1,1808 @@
+case_id,path,crop,label
+T0001,Cassava/bacterial blight/bacterial blight1009_.jpg,cassava,cassava_bacterial_blight
+T0002,Cassava/bacterial blight/bacterial blight1015_.jpg,cassava,cassava_bacterial_blight
+T0003,Cassava/bacterial blight/bacterial blight101_.jpg,cassava,cassava_bacterial_blight
+T0004,Cassava/bacterial blight/bacterial blight1031_.jpg,cassava,cassava_bacterial_blight
+T0005,Cassava/bacterial blight/bacterial blight1035_.jpg,cassava,cassava_bacterial_blight
+T0006,Cassava/bacterial blight/bacterial blight1037_.jpg,cassava,cassava_bacterial_blight
+T0007,Cassava/bacterial blight/bacterial blight1042_.jpg,cassava,cassava_bacterial_blight
+T0008,Cassava/bacterial blight/bacterial blight1046_.jpg,cassava,cassava_bacterial_blight
+T0009,Cassava/bacterial blight/bacterial blight1052_.jpg,cassava,cassava_bacterial_blight
+T0010,Cassava/bacterial blight/bacterial blight1059_.jpg,cassava,cassava_bacterial_blight
+T0011,Cassava/bacterial blight/bacterial blight1062_.jpg,cassava,cassava_bacterial_blight
+T0012,Cassava/bacterial blight/bacterial blight1069_.jpg,cassava,cassava_bacterial_blight
+T0013,Cassava/bacterial blight/bacterial blight1073_.jpg,cassava,cassava_bacterial_blight
+T0014,Cassava/bacterial blight/bacterial blight1081_.jpg,cassava,cassava_bacterial_blight
+T0015,Cassava/bacterial blight/bacterial blight1086_.jpg,cassava,cassava_bacterial_blight
+T0016,Cassava/bacterial blight/bacterial blight1087_.jpg,cassava,cassava_bacterial_blight
+T0017,Cassava/bacterial blight/bacterial blight1093_.jpg,cassava,cassava_bacterial_blight
+T0018,Cassava/bacterial blight/bacterial blight1095_.jpg,cassava,cassava_bacterial_blight
+T0019,Cassava/bacterial blight/bacterial blight10_.jpg,cassava,cassava_bacterial_blight
+T0020,Cassava/bacterial blight/bacterial blight1110_.jpg,cassava,cassava_bacterial_blight
+T0021,Cassava/bacterial blight/bacterial blight1113_.jpg,cassava,cassava_bacterial_blight
+T0022,Cassava/bacterial blight/bacterial blight1115_.jpg,cassava,cassava_bacterial_blight
+T0023,Cassava/bacterial blight/bacterial blight1118_.jpg,cassava,cassava_bacterial_blight
+T0024,Cassava/bacterial blight/bacterial blight111_.jpg,cassava,cassava_bacterial_blight
+T0025,Cassava/bacterial blight/bacterial blight1120_.jpg,cassava,cassava_bacterial_blight
+T0026,Cassava/bacterial blight/bacterial blight1124_.jpg,cassava,cassava_bacterial_blight
+T0027,Cassava/bacterial blight/bacterial blight112_.jpg,cassava,cassava_bacterial_blight
+T0028,Cassava/bacterial blight/bacterial blight113_.jpg,cassava,cassava_bacterial_blight
+T0029,Cassava/bacterial blight/bacterial blight1146_.jpg,cassava,cassava_bacterial_blight
+T0030,Cassava/bacterial blight/bacterial blight114_.jpg,cassava,cassava_bacterial_blight
+T0031,Cassava/bacterial blight/bacterial blight1150_.jpg,cassava,cassava_bacterial_blight
+T0032,Cassava/bacterial blight/bacterial blight115_.jpg,cassava,cassava_bacterial_blight
+T0033,Cassava/bacterial blight/bacterial blight1166_.jpg,cassava,cassava_bacterial_blight
+T0034,Cassava/bacterial blight/bacterial blight1169_.jpg,cassava,cassava_bacterial_blight
+T0035,Cassava/bacterial blight/bacterial blight1185_.jpg,cassava,cassava_bacterial_blight
+T0036,Cassava/bacterial blight/bacterial blight1202_.jpg,cassava,cassava_bacterial_blight
+T0037,Cassava/bacterial blight/bacterial blight1212_.jpg,cassava,cassava_bacterial_blight
+T0038,Cassava/bacterial blight/bacterial blight1219_.jpg,cassava,cassava_bacterial_blight
+T0039,Cassava/bacterial blight/bacterial blight1231_.jpg,cassava,cassava_bacterial_blight
+T0040,Cassava/bacterial blight/bacterial blight1242_.jpg,cassava,cassava_bacterial_blight
+T0041,Cassava/bacterial blight/bacterial blight1267_.jpg,cassava,cassava_bacterial_blight
+T0042,Cassava/bacterial blight/bacterial blight1303_.jpg,cassava,cassava_bacterial_blight
+T0043,Cassava/bacterial blight/bacterial blight1308_.jpg,cassava,cassava_bacterial_blight
+T0044,Cassava/bacterial blight/bacterial blight1329_.jpg,cassava,cassava_bacterial_blight
+T0045,Cassava/bacterial blight/bacterial blight1330_.jpg,cassava,cassava_bacterial_blight
+T0046,Cassava/bacterial blight/bacterial blight1343_.jpg,cassava,cassava_bacterial_blight
+T0047,Cassava/bacterial blight/bacterial blight1348_.jpg,cassava,cassava_bacterial_blight
+T0048,Cassava/bacterial blight/bacterial blight1365_.jpg,cassava,cassava_bacterial_blight
+T0049,Cassava/bacterial blight/bacterial blight1366_.jpg,cassava,cassava_bacterial_blight
+T0050,Cassava/bacterial blight/bacterial blight1368_.jpg,cassava,cassava_bacterial_blight
+T0051,Cassava/bacterial blight/bacterial blight1369_.jpg,cassava,cassava_bacterial_blight
+T0052,Cassava/bacterial blight/bacterial blight1400_.jpg,cassava,cassava_bacterial_blight
+T0053,Cassava/bacterial blight/bacterial blight1403_.jpg,cassava,cassava_bacterial_blight
+T0054,Cassava/bacterial blight/bacterial blight1411_.jpg,cassava,cassava_bacterial_blight
+T0055,Cassava/bacterial blight/bacterial blight1413_.jpg,cassava,cassava_bacterial_blight
+T0056,Cassava/bacterial blight/bacterial blight1415_.jpg,cassava,cassava_bacterial_blight
+T0057,Cassava/bacterial blight/bacterial blight1421_.jpg,cassava,cassava_bacterial_blight
+T0058,Cassava/bacterial blight/bacterial blight1425_.jpg,cassava,cassava_bacterial_blight
+T0059,Cassava/bacterial blight/bacterial blight1426_.jpg,cassava,cassava_bacterial_blight
+T0060,Cassava/bacterial blight/bacterial blight1435_.jpg,cassava,cassava_bacterial_blight
+T0061,Cassava/bacterial blight/bacterial blight143_.jpg,cassava,cassava_bacterial_blight
+T0062,Cassava/bacterial blight/bacterial blight1450_.jpg,cassava,cassava_bacterial_blight
+T0063,Cassava/bacterial blight/bacterial blight1451_.jpg,cassava,cassava_bacterial_blight
+T0064,Cassava/bacterial blight/bacterial blight1455_.jpg,cassava,cassava_bacterial_blight
+T0065,Cassava/bacterial blight/bacterial blight1459_.jpg,cassava,cassava_bacterial_blight
+T0066,Cassava/bacterial blight/bacterial blight1462_.jpg,cassava,cassava_bacterial_blight
+T0067,Cassava/bacterial blight/bacterial blight1465_.jpg,cassava,cassava_bacterial_blight
+T0068,Cassava/bacterial blight/bacterial blight1477_.jpg,cassava,cassava_bacterial_blight
+T0069,Cassava/bacterial blight/bacterial blight1479_.jpg,cassava,cassava_bacterial_blight
+T0070,Cassava/bacterial blight/bacterial blight14_.jpg,cassava,cassava_bacterial_blight
+T0071,Cassava/bacterial blight/bacterial blight1505_.jpg,cassava,cassava_bacterial_blight
+T0072,Cassava/bacterial blight/bacterial blight1518_.jpg,cassava,cassava_bacterial_blight
+T0073,Cassava/bacterial blight/bacterial blight1527_.jpg,cassava,cassava_bacterial_blight
+T0074,Cassava/bacterial blight/bacterial blight1531_.jpg,cassava,cassava_bacterial_blight
+T0075,Cassava/bacterial blight/bacterial blight1538_.jpg,cassava,cassava_bacterial_blight
+T0076,Cassava/bacterial blight/bacterial blight1551_.jpg,cassava,cassava_bacterial_blight
+T0077,Cassava/bacterial blight/bacterial blight1556_.jpg,cassava,cassava_bacterial_blight
+T0078,Cassava/bacterial blight/bacterial blight1564_.jpg,cassava,cassava_bacterial_blight
+T0079,Cassava/bacterial blight/bacterial blight1571_.jpg,cassava,cassava_bacterial_blight
+T0080,Cassava/bacterial blight/bacterial blight1578_.jpg,cassava,cassava_bacterial_blight
+T0081,Cassava/bacterial blight/bacterial blight157_.jpg,cassava,cassava_bacterial_blight
+T0082,Cassava/bacterial blight/bacterial blight1581_.jpg,cassava,cassava_bacterial_blight
+T0083,Cassava/bacterial blight/bacterial blight1587_.jpg,cassava,cassava_bacterial_blight
+T0084,Cassava/bacterial blight/bacterial blight1593_.jpg,cassava,cassava_bacterial_blight
+T0085,Cassava/bacterial blight/bacterial blight1603_.jpg,cassava,cassava_bacterial_blight
+T0086,Cassava/bacterial blight/bacterial blight1607_.jpg,cassava,cassava_bacterial_blight
+T0087,Cassava/bacterial blight/bacterial blight1609_.jpg,cassava,cassava_bacterial_blight
+T0088,Cassava/bacterial blight/bacterial blight1624_.jpg,cassava,cassava_bacterial_blight
+T0089,Cassava/bacterial blight/bacterial blight1627_.jpg,cassava,cassava_bacterial_blight
+T0090,Cassava/bacterial blight/bacterial blight1631_.jpg,cassava,cassava_bacterial_blight
+T0091,Cassava/bacterial blight/bacterial blight1647_.jpg,cassava,cassava_bacterial_blight
+T0092,Cassava/bacterial blight/bacterial blight1648_.jpg,cassava,cassava_bacterial_blight
+T0093,Cassava/bacterial blight/bacterial blight1651_.jpg,cassava,cassava_bacterial_blight
+T0094,Cassava/bacterial blight/bacterial blight1663_.jpg,cassava,cassava_bacterial_blight
+T0095,Cassava/bacterial blight/bacterial blight1674_.jpg,cassava,cassava_bacterial_blight
+T0096,Cassava/bacterial blight/bacterial blight1677_.jpg,cassava,cassava_bacterial_blight
+T0097,Cassava/bacterial blight/bacterial blight1684_.jpg,cassava,cassava_bacterial_blight
+T0098,Cassava/bacterial blight/bacterial blight1685_.jpg,cassava,cassava_bacterial_blight
+T0099,Cassava/bacterial blight/bacterial blight1700_.jpg,cassava,cassava_bacterial_blight
+T0100,Cassava/bacterial blight/bacterial blight1702_.jpg,cassava,cassava_bacterial_blight
+T0101,Cassava/bacterial blight/bacterial blight1708_.jpg,cassava,cassava_bacterial_blight
+T0102,Cassava/bacterial blight/bacterial blight1710_.jpg,cassava,cassava_bacterial_blight
+T0103,Cassava/bacterial blight/bacterial blight1711_.jpg,cassava,cassava_bacterial_blight
+T0104,Cassava/bacterial blight/bacterial blight1714_.jpg,cassava,cassava_bacterial_blight
+T0105,Cassava/bacterial blight/bacterial blight1716_.jpg,cassava,cassava_bacterial_blight
+T0106,Cassava/bacterial blight/bacterial blight171_.jpg,cassava,cassava_bacterial_blight
+T0107,Cassava/bacterial blight/bacterial blight1733_.jpg,cassava,cassava_bacterial_blight
+T0108,Cassava/bacterial blight/bacterial blight1734_.jpg,cassava,cassava_bacterial_blight
+T0109,Cassava/bacterial blight/bacterial blight1735_.jpg,cassava,cassava_bacterial_blight
+T0110,Cassava/bacterial blight/bacterial blight1736_.jpg,cassava,cassava_bacterial_blight
+T0111,Cassava/bacterial blight/bacterial blight1752_.jpg,cassava,cassava_bacterial_blight
+T0112,Cassava/bacterial blight/bacterial blight1759_.jpg,cassava,cassava_bacterial_blight
+T0113,Cassava/bacterial blight/bacterial blight175_.jpg,cassava,cassava_bacterial_blight
+T0114,Cassava/bacterial blight/bacterial blight1761_.jpg,cassava,cassava_bacterial_blight
+T0115,Cassava/bacterial blight/bacterial blight1762_.jpg,cassava,cassava_bacterial_blight
+T0116,Cassava/bacterial blight/bacterial blight1764_.jpg,cassava,cassava_bacterial_blight
+T0117,Cassava/bacterial blight/bacterial blight1766_.jpg,cassava,cassava_bacterial_blight
+T0118,Cassava/bacterial blight/bacterial blight1769_.jpg,cassava,cassava_bacterial_blight
+T0119,Cassava/bacterial blight/bacterial blight1770_.jpg,cassava,cassava_bacterial_blight
+T0120,Cassava/bacterial blight/bacterial blight1781_.jpg,cassava,cassava_bacterial_blight
+T0121,Cassava/bacterial blight/bacterial blight1784_.jpg,cassava,cassava_bacterial_blight
+T0122,Cassava/bacterial blight/bacterial blight1785_.jpg,cassava,cassava_bacterial_blight
+T0123,Cassava/bacterial blight/bacterial blight1788_.jpg,cassava,cassava_bacterial_blight
+T0124,Cassava/bacterial blight/bacterial blight1791_.jpg,cassava,cassava_bacterial_blight
+T0125,Cassava/bacterial blight/bacterial blight1804_.jpg,cassava,cassava_bacterial_blight
+T0126,Cassava/bacterial blight/bacterial blight1808_.jpg,cassava,cassava_bacterial_blight
+T0127,Cassava/bacterial blight/bacterial blight1809_.jpg,cassava,cassava_bacterial_blight
+T0128,Cassava/bacterial blight/bacterial blight1815_.jpg,cassava,cassava_bacterial_blight
+T0129,Cassava/bacterial blight/bacterial blight1826_.jpg,cassava,cassava_bacterial_blight
+T0130,Cassava/bacterial blight/bacterial blight1837_.jpg,cassava,cassava_bacterial_blight
+T0131,Cassava/bacterial blight/bacterial blight1851_.jpg,cassava,cassava_bacterial_blight
+T0132,Cassava/bacterial blight/bacterial blight1879_.jpg,cassava,cassava_bacterial_blight
+T0133,Cassava/bacterial blight/bacterial blight1880_.jpg,cassava,cassava_bacterial_blight
+T0134,Cassava/bacterial blight/bacterial blight1881_.jpg,cassava,cassava_bacterial_blight
+T0135,Cassava/bacterial blight/bacterial blight1882_.jpg,cassava,cassava_bacterial_blight
+T0136,Cassava/bacterial blight/bacterial blight1883_.jpg,cassava,cassava_bacterial_blight
+T0137,Cassava/bacterial blight/bacterial blight1890_.jpg,cassava,cassava_bacterial_blight
+T0138,Cassava/bacterial blight/bacterial blight1893_.jpg,cassava,cassava_bacterial_blight
+T0139,Cassava/bacterial blight/bacterial blight1894_.jpg,cassava,cassava_bacterial_blight
+T0140,Cassava/bacterial blight/bacterial blight1901_.jpg,cassava,cassava_bacterial_blight
+T0141,Cassava/bacterial blight/bacterial blight190_.jpg,cassava,cassava_bacterial_blight
+T0142,Cassava/bacterial blight/bacterial blight1933_.jpg,cassava,cassava_bacterial_blight
+T0143,Cassava/bacterial blight/bacterial blight1938_.jpg,cassava,cassava_bacterial_blight
+T0144,Cassava/bacterial blight/bacterial blight1939_.jpg,cassava,cassava_bacterial_blight
+T0145,Cassava/bacterial blight/bacterial blight1941_.jpg,cassava,cassava_bacterial_blight
+T0146,Cassava/bacterial blight/bacterial blight1946_.jpg,cassava,cassava_bacterial_blight
+T0147,Cassava/bacterial blight/bacterial blight1952_.jpg,cassava,cassava_bacterial_blight
+T0148,Cassava/bacterial blight/bacterial blight1962_.jpg,cassava,cassava_bacterial_blight
+T0149,Cassava/bacterial blight/bacterial blight1976_.jpg,cassava,cassava_bacterial_blight
+T0150,Cassava/bacterial blight/bacterial blight1981_.jpg,cassava,cassava_bacterial_blight
+T0151,Cassava/bacterial blight/bacterial blight1985_.jpg,cassava,cassava_bacterial_blight
+T0152,Cassava/bacterial blight/bacterial blight1991_.jpg,cassava,cassava_bacterial_blight
+T0153,Cassava/bacterial blight/bacterial blight1997_.jpg,cassava,cassava_bacterial_blight
+T0154,Cassava/bacterial blight/bacterial blight2001_.jpg,cassava,cassava_bacterial_blight
+T0155,Cassava/bacterial blight/bacterial blight2008_.jpg,cassava,cassava_bacterial_blight
+T0156,Cassava/bacterial blight/bacterial blight201_.jpg,cassava,cassava_bacterial_blight
+T0157,Cassava/bacterial blight/bacterial blight2040_.jpg,cassava,cassava_bacterial_blight
+T0158,Cassava/bacterial blight/bacterial blight2049_.jpg,cassava,cassava_bacterial_blight
+T0159,Cassava/bacterial blight/bacterial blight2050_.jpg,cassava,cassava_bacterial_blight
+T0160,Cassava/bacterial blight/bacterial blight205_.jpg,cassava,cassava_bacterial_blight
+T0161,Cassava/bacterial blight/bacterial blight2061_.jpg,cassava,cassava_bacterial_blight
+T0162,Cassava/bacterial blight/bacterial blight2062_.jpg,cassava,cassava_bacterial_blight
+T0163,Cassava/bacterial blight/bacterial blight2063_.jpg,cassava,cassava_bacterial_blight
+T0164,Cassava/bacterial blight/bacterial blight2065_.jpg,cassava,cassava_bacterial_blight
+T0165,Cassava/bacterial blight/bacterial blight2067_.jpg,cassava,cassava_bacterial_blight
+T0166,Cassava/bacterial blight/bacterial blight2075_.jpg,cassava,cassava_bacterial_blight
+T0167,Cassava/bacterial blight/bacterial blight2080_.jpg,cassava,cassava_bacterial_blight
+T0168,Cassava/bacterial blight/bacterial blight2088_.jpg,cassava,cassava_bacterial_blight
+T0169,Cassava/bacterial blight/bacterial blight2090_.jpg,cassava,cassava_bacterial_blight
+T0170,Cassava/bacterial blight/bacterial blight2091_.jpg,cassava,cassava_bacterial_blight
+T0171,Cassava/bacterial blight/bacterial blight2098_.jpg,cassava,cassava_bacterial_blight
+T0172,Cassava/bacterial blight/bacterial blight2107_.jpg,cassava,cassava_bacterial_blight
+T0173,Cassava/bacterial blight/bacterial blight2117_.jpg,cassava,cassava_bacterial_blight
+T0174,Cassava/bacterial blight/bacterial blight2119_.jpg,cassava,cassava_bacterial_blight
+T0175,Cassava/bacterial blight/bacterial blight211_.jpg,cassava,cassava_bacterial_blight
+T0176,Cassava/bacterial blight/bacterial blight2121_.jpg,cassava,cassava_bacterial_blight
+T0177,Cassava/bacterial blight/bacterial blight2123_.jpg,cassava,cassava_bacterial_blight
+T0178,Cassava/bacterial blight/bacterial blight2128_.jpg,cassava,cassava_bacterial_blight
+T0179,Cassava/bacterial blight/bacterial blight2130_.jpg,cassava,cassava_bacterial_blight
+T0180,Cassava/bacterial blight/bacterial blight2140_.jpg,cassava,cassava_bacterial_blight
+T0181,Cassava/bacterial blight/bacterial blight2145_.jpg,cassava,cassava_bacterial_blight
+T0182,Cassava/bacterial blight/bacterial blight2151_.jpg,cassava,cassava_bacterial_blight
+T0183,Cassava/bacterial blight/bacterial blight2162_.jpg,cassava,cassava_bacterial_blight
+T0184,Cassava/bacterial blight/bacterial blight2167_.jpg,cassava,cassava_bacterial_blight
+T0185,Cassava/bacterial blight/bacterial blight2175_.jpg,cassava,cassava_bacterial_blight
+T0186,Cassava/bacterial blight/bacterial blight2189_.jpg,cassava,cassava_bacterial_blight
+T0187,Cassava/bacterial blight/bacterial blight2191_.jpg,cassava,cassava_bacterial_blight
+T0188,Cassava/bacterial blight/bacterial blight2193_.jpg,cassava,cassava_bacterial_blight
+T0189,Cassava/bacterial blight/bacterial blight2194_.jpg,cassava,cassava_bacterial_blight
+T0190,Cassava/bacterial blight/bacterial blight2197_.jpg,cassava,cassava_bacterial_blight
+T0191,Cassava/bacterial blight/bacterial blight2207_.jpg,cassava,cassava_bacterial_blight
+T0192,Cassava/bacterial blight/bacterial blight2218_.jpg,cassava,cassava_bacterial_blight
+T0193,Cassava/bacterial blight/bacterial blight221_.jpg,cassava,cassava_bacterial_blight
+T0194,Cassava/bacterial blight/bacterial blight2221_.jpg,cassava,cassava_bacterial_blight
+T0195,Cassava/bacterial blight/bacterial blight2244_.jpg,cassava,cassava_bacterial_blight
+T0196,Cassava/bacterial blight/bacterial blight2245_.jpg,cassava,cassava_bacterial_blight
+T0197,Cassava/bacterial blight/bacterial blight2253_.jpg,cassava,cassava_bacterial_blight
+T0198,Cassava/bacterial blight/bacterial blight2255_.jpg,cassava,cassava_bacterial_blight
+T0199,Cassava/bacterial blight/bacterial blight2257_.jpg,cassava,cassava_bacterial_blight
+T0200,Cassava/bacterial blight/bacterial blight2260_.jpg,cassava,cassava_bacterial_blight
+T0201,Cassava/bacterial blight/bacterial blight2276_.jpg,cassava,cassava_bacterial_blight
+T0202,Cassava/bacterial blight/bacterial blight2278_.jpg,cassava,cassava_bacterial_blight
+T0203,Cassava/bacterial blight/bacterial blight2284_.jpg,cassava,cassava_bacterial_blight
+T0204,Cassava/bacterial blight/bacterial blight2294_.jpg,cassava,cassava_bacterial_blight
+T0205,Cassava/bacterial blight/bacterial blight2295_.jpg,cassava,cassava_bacterial_blight
+T0206,Cassava/bacterial blight/bacterial blight2300_.jpg,cassava,cassava_bacterial_blight
+T0207,Cassava/bacterial blight/bacterial blight2308_.jpg,cassava,cassava_bacterial_blight
+T0208,Cassava/bacterial blight/bacterial blight2320_.jpg,cassava,cassava_bacterial_blight
+T0209,Cassava/bacterial blight/bacterial blight2322_.jpg,cassava,cassava_bacterial_blight
+T0210,Cassava/bacterial blight/bacterial blight2327_.jpg,cassava,cassava_bacterial_blight
+T0211,Cassava/bacterial blight/bacterial blight2344_.jpg,cassava,cassava_bacterial_blight
+T0212,Cassava/bacterial blight/bacterial blight2349_.jpg,cassava,cassava_bacterial_blight
+T0213,Cassava/bacterial blight/bacterial blight2353_.jpg,cassava,cassava_bacterial_blight
+T0214,Cassava/bacterial blight/bacterial blight2358_.jpg,cassava,cassava_bacterial_blight
+T0215,Cassava/bacterial blight/bacterial blight2363_.jpg,cassava,cassava_bacterial_blight
+T0216,Cassava/bacterial blight/bacterial blight2370_.jpg,cassava,cassava_bacterial_blight
+T0217,Cassava/bacterial blight/bacterial blight2391_.jpg,cassava,cassava_bacterial_blight
+T0218,Cassava/bacterial blight/bacterial blight2392_.jpg,cassava,cassava_bacterial_blight
+T0219,Cassava/bacterial blight/bacterial blight2396_.jpg,cassava,cassava_bacterial_blight
+T0220,Cassava/bacterial blight/bacterial blight2402_.jpg,cassava,cassava_bacterial_blight
+T0221,Cassava/bacterial blight/bacterial blight2403_.jpg,cassava,cassava_bacterial_blight
+T0222,Cassava/bacterial blight/bacterial blight2404_.jpg,cassava,cassava_bacterial_blight
+T0223,Cassava/bacterial blight/bacterial blight2409_.jpg,cassava,cassava_bacterial_blight
+T0224,Cassava/bacterial blight/bacterial blight2410_.jpg,cassava,cassava_bacterial_blight
+T0225,Cassava/bacterial blight/bacterial blight2421_.jpg,cassava,cassava_bacterial_blight
+T0226,Cassava/bacterial blight/bacterial blight2422_.jpg,cassava,cassava_bacterial_blight
+T0227,Cassava/bacterial blight/bacterial blight2427_.jpg,cassava,cassava_bacterial_blight
+T0228,Cassava/bacterial blight/bacterial blight243_.jpg,cassava,cassava_bacterial_blight
+T0229,Cassava/bacterial blight/bacterial blight2442_.jpg,cassava,cassava_bacterial_blight
+T0230,Cassava/bacterial blight/bacterial blight2451_.jpg,cassava,cassava_bacterial_blight
+T0231,Cassava/bacterial blight/bacterial blight2456_.jpg,cassava,cassava_bacterial_blight
+T0232,Cassava/bacterial blight/bacterial blight2464_.jpg,cassava,cassava_bacterial_blight
+T0233,Cassava/bacterial blight/bacterial blight2484_.jpg,cassava,cassava_bacterial_blight
+T0234,Cassava/bacterial blight/bacterial blight2491_.jpg,cassava,cassava_bacterial_blight
+T0235,Cassava/bacterial blight/bacterial blight2496_.jpg,cassava,cassava_bacterial_blight
+T0236,Cassava/bacterial blight/bacterial blight2497_.jpg,cassava,cassava_bacterial_blight
+T0237,Cassava/bacterial blight/bacterial blight2499_.jpg,cassava,cassava_bacterial_blight
+T0238,Cassava/bacterial blight/bacterial blight249_.jpg,cassava,cassava_bacterial_blight
+T0239,Cassava/bacterial blight/bacterial blight2500_.jpg,cassava,cassava_bacterial_blight
+T0240,Cassava/bacterial blight/bacterial blight2507_.jpg,cassava,cassava_bacterial_blight
+T0241,Cassava/bacterial blight/bacterial blight2527_.jpg,cassava,cassava_bacterial_blight
+T0242,Cassava/bacterial blight/bacterial blight253_.jpg,cassava,cassava_bacterial_blight
+T0243,Cassava/bacterial blight/bacterial blight2540_.jpg,cassava,cassava_bacterial_blight
+T0244,Cassava/bacterial blight/bacterial blight2541_.jpg,cassava,cassava_bacterial_blight
+T0245,Cassava/bacterial blight/bacterial blight2544_.jpg,cassava,cassava_bacterial_blight
+T0246,Cassava/bacterial blight/bacterial blight2548_.jpg,cassava,cassava_bacterial_blight
+T0247,Cassava/bacterial blight/bacterial blight2555_.jpg,cassava,cassava_bacterial_blight
+T0248,Cassava/bacterial blight/bacterial blight2558_.jpg,cassava,cassava_bacterial_blight
+T0249,Cassava/bacterial blight/bacterial blight2559_.jpg,cassava,cassava_bacterial_blight
+T0250,Cassava/bacterial blight/bacterial blight2563_.jpg,cassava,cassava_bacterial_blight
+T0251,Cassava/bacterial blight/bacterial blight2564_.jpg,cassava,cassava_bacterial_blight
+T0252,Cassava/bacterial blight/bacterial blight2566_.jpg,cassava,cassava_bacterial_blight
+T0253,Cassava/bacterial blight/bacterial blight2573_.jpg,cassava,cassava_bacterial_blight
+T0254,Cassava/bacterial blight/bacterial blight2577_.jpg,cassava,cassava_bacterial_blight
+T0255,Cassava/bacterial blight/bacterial blight257_.jpg,cassava,cassava_bacterial_blight
+T0256,Cassava/bacterial blight/bacterial blight2584_.jpg,cassava,cassava_bacterial_blight
+T0257,Cassava/bacterial blight/bacterial blight258_.jpg,cassava,cassava_bacterial_blight
+T0258,Cassava/bacterial blight/bacterial blight2605_.jpg,cassava,cassava_bacterial_blight
+T0259,Cassava/bacterial blight/bacterial blight2610_.jpg,cassava,cassava_bacterial_blight
+T0260,Cassava/bacterial blight/bacterial blight266_.jpg,cassava,cassava_bacterial_blight
+T0261,Cassava/bacterial blight/bacterial blight268_.jpg,cassava,cassava_bacterial_blight
+T0262,Cassava/bacterial blight/bacterial blight270_.jpg,cassava,cassava_bacterial_blight
+T0263,Cassava/bacterial blight/bacterial blight281_.jpg,cassava,cassava_bacterial_blight
+T0264,Cassava/bacterial blight/bacterial blight283_.jpg,cassava,cassava_bacterial_blight
+T0265,Cassava/bacterial blight/bacterial blight28_.jpg,cassava,cassava_bacterial_blight
+T0266,Cassava/bacterial blight/bacterial blight290_.jpg,cassava,cassava_bacterial_blight
+T0267,Cassava/bacterial blight/bacterial blight294_.jpg,cassava,cassava_bacterial_blight
+T0268,Cassava/bacterial blight/bacterial blight300_.jpg,cassava,cassava_bacterial_blight
+T0269,Cassava/bacterial blight/bacterial blight31_.jpg,cassava,cassava_bacterial_blight
+T0270,Cassava/bacterial blight/bacterial blight330_.jpg,cassava,cassava_bacterial_blight
+T0271,Cassava/bacterial blight/bacterial blight353_.jpg,cassava,cassava_bacterial_blight
+T0272,Cassava/bacterial blight/bacterial blight372_.jpg,cassava,cassava_bacterial_blight
+T0273,Cassava/bacterial blight/bacterial blight376_.jpg,cassava,cassava_bacterial_blight
+T0274,Cassava/bacterial blight/bacterial blight37_.jpg,cassava,cassava_bacterial_blight
+T0275,Cassava/bacterial blight/bacterial blight38_.jpg,cassava,cassava_bacterial_blight
+T0276,Cassava/bacterial blight/bacterial blight393_.jpg,cassava,cassava_bacterial_blight
+T0277,Cassava/bacterial blight/bacterial blight395_.jpg,cassava,cassava_bacterial_blight
+T0278,Cassava/bacterial blight/bacterial blight407_.jpg,cassava,cassava_bacterial_blight
+T0279,Cassava/bacterial blight/bacterial blight408_.jpg,cassava,cassava_bacterial_blight
+T0280,Cassava/bacterial blight/bacterial blight411_.jpg,cassava,cassava_bacterial_blight
+T0281,Cassava/bacterial blight/bacterial blight431_.jpg,cassava,cassava_bacterial_blight
+T0282,Cassava/bacterial blight/bacterial blight436_.jpg,cassava,cassava_bacterial_blight
+T0283,Cassava/bacterial blight/bacterial blight443_.jpg,cassava,cassava_bacterial_blight
+T0284,Cassava/bacterial blight/bacterial blight465_.jpg,cassava,cassava_bacterial_blight
+T0285,Cassava/bacterial blight/bacterial blight481_.jpg,cassava,cassava_bacterial_blight
+T0286,Cassava/bacterial blight/bacterial blight485_.jpg,cassava,cassava_bacterial_blight
+T0287,Cassava/bacterial blight/bacterial blight508_.jpg,cassava,cassava_bacterial_blight
+T0288,Cassava/bacterial blight/bacterial blight512_.jpg,cassava,cassava_bacterial_blight
+T0289,Cassava/bacterial blight/bacterial blight524_.jpg,cassava,cassava_bacterial_blight
+T0290,Cassava/bacterial blight/bacterial blight528_.jpg,cassava,cassava_bacterial_blight
+T0291,Cassava/bacterial blight/bacterial blight534_.jpg,cassava,cassava_bacterial_blight
+T0292,Cassava/bacterial blight/bacterial blight537_.jpg,cassava,cassava_bacterial_blight
+T0293,Cassava/bacterial blight/bacterial blight539_.jpg,cassava,cassava_bacterial_blight
+T0294,Cassava/bacterial blight/bacterial blight53_.jpg,cassava,cassava_bacterial_blight
+T0295,Cassava/bacterial blight/bacterial blight542_.jpg,cassava,cassava_bacterial_blight
+T0296,Cassava/bacterial blight/bacterial blight550_.jpg,cassava,cassava_bacterial_blight
+T0297,Cassava/bacterial blight/bacterial blight558_.jpg,cassava,cassava_bacterial_blight
+T0298,Cassava/bacterial blight/bacterial blight563_.jpg,cassava,cassava_bacterial_blight
+T0299,Cassava/bacterial blight/bacterial blight567_.jpg,cassava,cassava_bacterial_blight
+T0300,Cassava/bacterial blight/bacterial blight57_.jpg,cassava,cassava_bacterial_blight
+T0301,Cassava/bacterial blight/bacterial blight598_.jpg,cassava,cassava_bacterial_blight
+T0302,Cassava/bacterial blight/bacterial blight604_.jpg,cassava,cassava_bacterial_blight
+T0303,Cassava/bacterial blight/bacterial blight612_.jpg,cassava,cassava_bacterial_blight
+T0304,Cassava/bacterial blight/bacterial blight613_.jpg,cassava,cassava_bacterial_blight
+T0305,Cassava/bacterial blight/bacterial blight614_.jpg,cassava,cassava_bacterial_blight
+T0306,Cassava/bacterial blight/bacterial blight618_.jpg,cassava,cassava_bacterial_blight
+T0307,Cassava/bacterial blight/bacterial blight61_.jpg,cassava,cassava_bacterial_blight
+T0308,Cassava/bacterial blight/bacterial blight627_.jpg,cassava,cassava_bacterial_blight
+T0309,Cassava/bacterial blight/bacterial blight62_.jpg,cassava,cassava_bacterial_blight
+T0310,Cassava/bacterial blight/bacterial blight631_.jpg,cassava,cassava_bacterial_blight
+T0311,Cassava/bacterial blight/bacterial blight637_.jpg,cassava,cassava_bacterial_blight
+T0312,Cassava/bacterial blight/bacterial blight645_.jpg,cassava,cassava_bacterial_blight
+T0313,Cassava/bacterial blight/bacterial blight651_.jpg,cassava,cassava_bacterial_blight
+T0314,Cassava/bacterial blight/bacterial blight653_.jpg,cassava,cassava_bacterial_blight
+T0315,Cassava/bacterial blight/bacterial blight658_.jpg,cassava,cassava_bacterial_blight
+T0316,Cassava/bacterial blight/bacterial blight65_.jpg,cassava,cassava_bacterial_blight
+T0317,Cassava/bacterial blight/bacterial blight661_.jpg,cassava,cassava_bacterial_blight
+T0318,Cassava/bacterial blight/bacterial blight665_.jpg,cassava,cassava_bacterial_blight
+T0319,Cassava/bacterial blight/bacterial blight667_.jpg,cassava,cassava_bacterial_blight
+T0320,Cassava/bacterial blight/bacterial blight668_.jpg,cassava,cassava_bacterial_blight
+T0321,Cassava/bacterial blight/bacterial blight683_.jpg,cassava,cassava_bacterial_blight
+T0322,Cassava/bacterial blight/bacterial blight685_.jpg,cassava,cassava_bacterial_blight
+T0323,Cassava/bacterial blight/bacterial blight698_.jpg,cassava,cassava_bacterial_blight
+T0324,Cassava/bacterial blight/bacterial blight701_.jpg,cassava,cassava_bacterial_blight
+T0325,Cassava/bacterial blight/bacterial blight705_.jpg,cassava,cassava_bacterial_blight
+T0326,Cassava/bacterial blight/bacterial blight721_.jpg,cassava,cassava_bacterial_blight
+T0327,Cassava/bacterial blight/bacterial blight728_.jpg,cassava,cassava_bacterial_blight
+T0328,Cassava/bacterial blight/bacterial blight729_.jpg,cassava,cassava_bacterial_blight
+T0329,Cassava/bacterial blight/bacterial blight731_.jpg,cassava,cassava_bacterial_blight
+T0330,Cassava/bacterial blight/bacterial blight736_.jpg,cassava,cassava_bacterial_blight
+T0331,Cassava/bacterial blight/bacterial blight741_.jpg,cassava,cassava_bacterial_blight
+T0332,Cassava/bacterial blight/bacterial blight747_.jpg,cassava,cassava_bacterial_blight
+T0333,Cassava/bacterial blight/bacterial blight761_.jpg,cassava,cassava_bacterial_blight
+T0334,Cassava/bacterial blight/bacterial blight763_.jpg,cassava,cassava_bacterial_blight
+T0335,Cassava/bacterial blight/bacterial blight775_.jpg,cassava,cassava_bacterial_blight
+T0336,Cassava/bacterial blight/bacterial blight779_.jpg,cassava,cassava_bacterial_blight
+T0337,Cassava/bacterial blight/bacterial blight784_.jpg,cassava,cassava_bacterial_blight
+T0338,Cassava/bacterial blight/bacterial blight785_.jpg,cassava,cassava_bacterial_blight
+T0339,Cassava/bacterial blight/bacterial blight789_.jpg,cassava,cassava_bacterial_blight
+T0340,Cassava/bacterial blight/bacterial blight796_.jpg,cassava,cassava_bacterial_blight
+T0341,Cassava/bacterial blight/bacterial blight798_.jpg,cassava,cassava_bacterial_blight
+T0342,Cassava/bacterial blight/bacterial blight809_.jpg,cassava,cassava_bacterial_blight
+T0343,Cassava/bacterial blight/bacterial blight80_.jpg,cassava,cassava_bacterial_blight
+T0344,Cassava/bacterial blight/bacterial blight81_.jpg,cassava,cassava_bacterial_blight
+T0345,Cassava/bacterial blight/bacterial blight820_.jpg,cassava,cassava_bacterial_blight
+T0346,Cassava/bacterial blight/bacterial blight823_.jpg,cassava,cassava_bacterial_blight
+T0347,Cassava/bacterial blight/bacterial blight827_.jpg,cassava,cassava_bacterial_blight
+T0348,Cassava/bacterial blight/bacterial blight829_.jpg,cassava,cassava_bacterial_blight
+T0349,Cassava/bacterial blight/bacterial blight834_.jpg,cassava,cassava_bacterial_blight
+T0350,Cassava/bacterial blight/bacterial blight847_.jpg,cassava,cassava_bacterial_blight
+T0351,Cassava/bacterial blight/bacterial blight854_.jpg,cassava,cassava_bacterial_blight
+T0352,Cassava/bacterial blight/bacterial blight855_.jpg,cassava,cassava_bacterial_blight
+T0353,Cassava/bacterial blight/bacterial blight856_.jpg,cassava,cassava_bacterial_blight
+T0354,Cassava/bacterial blight/bacterial blight863_.jpg,cassava,cassava_bacterial_blight
+T0355,Cassava/bacterial blight/bacterial blight865_.jpg,cassava,cassava_bacterial_blight
+T0356,Cassava/bacterial blight/bacterial blight869_.jpg,cassava,cassava_bacterial_blight
+T0357,Cassava/bacterial blight/bacterial blight874_.jpg,cassava,cassava_bacterial_blight
+T0358,Cassava/bacterial blight/bacterial blight877_.jpg,cassava,cassava_bacterial_blight
+T0359,Cassava/bacterial blight/bacterial blight882_.jpg,cassava,cassava_bacterial_blight
+T0360,Cassava/bacterial blight/bacterial blight889_.jpg,cassava,cassava_bacterial_blight
+T0361,Cassava/bacterial blight/bacterial blight890_.jpg,cassava,cassava_bacterial_blight
+T0362,Cassava/bacterial blight/bacterial blight891_.jpg,cassava,cassava_bacterial_blight
+T0363,Cassava/bacterial blight/bacterial blight898_.jpg,cassava,cassava_bacterial_blight
+T0364,Cassava/bacterial blight/bacterial blight899_.jpg,cassava,cassava_bacterial_blight
+T0365,Cassava/bacterial blight/bacterial blight908_.jpg,cassava,cassava_bacterial_blight
+T0366,Cassava/bacterial blight/bacterial blight91_.jpg,cassava,cassava_bacterial_blight
+T0367,Cassava/bacterial blight/bacterial blight926_.jpg,cassava,cassava_bacterial_blight
+T0368,Cassava/bacterial blight/bacterial blight927_.jpg,cassava,cassava_bacterial_blight
+T0369,Cassava/bacterial blight/bacterial blight937_.jpg,cassava,cassava_bacterial_blight
+T0370,Cassava/bacterial blight/bacterial blight944_.jpg,cassava,cassava_bacterial_blight
+T0371,Cassava/bacterial blight/bacterial blight951_.jpg,cassava,cassava_bacterial_blight
+T0372,Cassava/bacterial blight/bacterial blight958_.jpg,cassava,cassava_bacterial_blight
+T0373,Cassava/bacterial blight/bacterial blight95_.jpg,cassava,cassava_bacterial_blight
+T0374,Cassava/bacterial blight/bacterial blight967_.jpg,cassava,cassava_bacterial_blight
+T0375,Cassava/bacterial blight/bacterial blight968_.jpg,cassava,cassava_bacterial_blight
+T0376,Cassava/bacterial blight/bacterial blight978_.jpg,cassava,cassava_bacterial_blight
+T0377,Cassava/bacterial blight/bacterial blight979_.jpg,cassava,cassava_bacterial_blight
+T0378,Cassava/bacterial blight/bacterial blight983_.jpg,cassava,cassava_bacterial_blight
+T0379,Cassava/bacterial blight/bacterial blight994_.jpg,cassava,cassava_bacterial_blight
+T0380,Cassava/bacterial blight/bacterial blight998_.jpg,cassava,cassava_bacterial_blight
+T0381,Cassava/brown spot/brown spot1017_.jpg,cassava,cassava_brown_spot
+T0382,Cassava/brown spot/brown spot101_.jpg,cassava,cassava_brown_spot
+T0383,Cassava/brown spot/brown spot1025_.jpg,cassava,cassava_brown_spot
+T0384,Cassava/brown spot/brown spot1029_.jpg,cassava,cassava_brown_spot
+T0385,Cassava/brown spot/brown spot1034_.jpg,cassava,cassava_brown_spot
+T0386,Cassava/brown spot/brown spot1036_.jpg,cassava,cassava_brown_spot
+T0387,Cassava/brown spot/brown spot1039_.jpg,cassava,cassava_brown_spot
+T0388,Cassava/brown spot/brown spot1044_.jpg,cassava,cassava_brown_spot
+T0389,Cassava/brown spot/brown spot1061_.jpg,cassava,cassava_brown_spot
+T0390,Cassava/brown spot/brown spot1068_.jpg,cassava,cassava_brown_spot
+T0391,Cassava/brown spot/brown spot1080_.jpg,cassava,cassava_brown_spot
+T0392,Cassava/brown spot/brown spot1089_.jpg,cassava,cassava_brown_spot
+T0393,Cassava/brown spot/brown spot1111_.jpg,cassava,cassava_brown_spot
+T0394,Cassava/brown spot/brown spot1139_.jpg,cassava,cassava_brown_spot
+T0395,Cassava/brown spot/brown spot1143_.jpg,cassava,cassava_brown_spot
+T0396,Cassava/brown spot/brown spot1146_.jpg,cassava,cassava_brown_spot
+T0397,Cassava/brown spot/brown spot1147_.jpg,cassava,cassava_brown_spot
+T0398,Cassava/brown spot/brown spot115_.jpg,cassava,cassava_brown_spot
+T0399,Cassava/brown spot/brown spot1165_.jpg,cassava,cassava_brown_spot
+T0400,Cassava/brown spot/brown spot1172_.jpg,cassava,cassava_brown_spot
+T0401,Cassava/brown spot/brown spot1179_.jpg,cassava,cassava_brown_spot
+T0402,Cassava/brown spot/brown spot1189_.jpg,cassava,cassava_brown_spot
+T0403,Cassava/brown spot/brown spot118_.jpg,cassava,cassava_brown_spot
+T0404,Cassava/brown spot/brown spot1190_.jpg,cassava,cassava_brown_spot
+T0405,Cassava/brown spot/brown spot1192_.jpg,cassava,cassava_brown_spot
+T0406,Cassava/brown spot/brown spot1199_.jpg,cassava,cassava_brown_spot
+T0407,Cassava/brown spot/brown spot11_.jpg,cassava,cassava_brown_spot
+T0408,Cassava/brown spot/brown spot1210_.jpg,cassava,cassava_brown_spot
+T0409,Cassava/brown spot/brown spot1214_.jpg,cassava,cassava_brown_spot
+T0410,Cassava/brown spot/brown spot1222_.jpg,cassava,cassava_brown_spot
+T0411,Cassava/brown spot/brown spot1229_.jpg,cassava,cassava_brown_spot
+T0412,Cassava/brown spot/brown spot1239_.jpg,cassava,cassava_brown_spot
+T0413,Cassava/brown spot/brown spot1246_.jpg,cassava,cassava_brown_spot
+T0414,Cassava/brown spot/brown spot1249_.jpg,cassava,cassava_brown_spot
+T0415,Cassava/brown spot/brown spot124_.jpg,cassava,cassava_brown_spot
+T0416,Cassava/brown spot/brown spot1255_.jpg,cassava,cassava_brown_spot
+T0417,Cassava/brown spot/brown spot1257_.jpg,cassava,cassava_brown_spot
+T0418,Cassava/brown spot/brown spot1259_.jpg,cassava,cassava_brown_spot
+T0419,Cassava/brown spot/brown spot1275_.jpg,cassava,cassava_brown_spot
+T0420,Cassava/brown spot/brown spot1278_.jpg,cassava,cassava_brown_spot
+T0421,Cassava/brown spot/brown spot1303_.jpg,cassava,cassava_brown_spot
+T0422,Cassava/brown spot/brown spot1310_.jpg,cassava,cassava_brown_spot
+T0423,Cassava/brown spot/brown spot1321_.jpg,cassava,cassava_brown_spot
+T0424,Cassava/brown spot/brown spot1330_.jpg,cassava,cassava_brown_spot
+T0425,Cassava/brown spot/brown spot1346_.jpg,cassava,cassava_brown_spot
+T0426,Cassava/brown spot/brown spot1347_.jpg,cassava,cassava_brown_spot
+T0427,Cassava/brown spot/brown spot1353_.jpg,cassava,cassava_brown_spot
+T0428,Cassava/brown spot/brown spot1355_.jpg,cassava,cassava_brown_spot
+T0429,Cassava/brown spot/brown spot135_.jpg,cassava,cassava_brown_spot
+T0430,Cassava/brown spot/brown spot1360_.jpg,cassava,cassava_brown_spot
+T0431,Cassava/brown spot/brown spot1362_.jpg,cassava,cassava_brown_spot
+T0432,Cassava/brown spot/brown spot1368_.jpg,cassava,cassava_brown_spot
+T0433,Cassava/brown spot/brown spot1382_.jpg,cassava,cassava_brown_spot
+T0434,Cassava/brown spot/brown spot1383_.jpg,cassava,cassava_brown_spot
+T0435,Cassava/brown spot/brown spot1384_.jpg,cassava,cassava_brown_spot
+T0436,Cassava/brown spot/brown spot1390_.jpg,cassava,cassava_brown_spot
+T0437,Cassava/brown spot/brown spot1393_.jpg,cassava,cassava_brown_spot
+T0438,Cassava/brown spot/brown spot1401_.jpg,cassava,cassava_brown_spot
+T0439,Cassava/brown spot/brown spot1403_.jpg,cassava,cassava_brown_spot
+T0440,Cassava/brown spot/brown spot140_.jpg,cassava,cassava_brown_spot
+T0441,Cassava/brown spot/brown spot1412_.jpg,cassava,cassava_brown_spot
+T0442,Cassava/brown spot/brown spot1436_.jpg,cassava,cassava_brown_spot
+T0443,Cassava/brown spot/brown spot1442_.jpg,cassava,cassava_brown_spot
+T0444,Cassava/brown spot/brown spot1452_.jpg,cassava,cassava_brown_spot
+T0445,Cassava/brown spot/brown spot1466_.jpg,cassava,cassava_brown_spot
+T0446,Cassava/brown spot/brown spot1478_.jpg,cassava,cassava_brown_spot
+T0447,Cassava/brown spot/brown spot1481_.jpg,cassava,cassava_brown_spot
+T0448,Cassava/brown spot/brown spot149_.jpg,cassava,cassava_brown_spot
+T0449,Cassava/brown spot/brown spot154_.jpg,cassava,cassava_brown_spot
+T0450,Cassava/brown spot/brown spot156_.jpg,cassava,cassava_brown_spot
+T0451,Cassava/brown spot/brown spot161_.jpg,cassava,cassava_brown_spot
+T0452,Cassava/brown spot/brown spot162_.jpg,cassava,cassava_brown_spot
+T0453,Cassava/brown spot/brown spot165_.jpg,cassava,cassava_brown_spot
+T0454,Cassava/brown spot/brown spot169_.jpg,cassava,cassava_brown_spot
+T0455,Cassava/brown spot/brown spot16_.jpg,cassava,cassava_brown_spot
+T0456,Cassava/brown spot/brown spot172_.jpg,cassava,cassava_brown_spot
+T0457,Cassava/brown spot/brown spot173_.jpg,cassava,cassava_brown_spot
+T0458,Cassava/brown spot/brown spot180_.jpg,cassava,cassava_brown_spot
+T0459,Cassava/brown spot/brown spot182_.jpg,cassava,cassava_brown_spot
+T0460,Cassava/brown spot/brown spot184_.jpg,cassava,cassava_brown_spot
+T0461,Cassava/brown spot/brown spot18_.jpg,cassava,cassava_brown_spot
+T0462,Cassava/brown spot/brown spot190_.jpg,cassava,cassava_brown_spot
+T0463,Cassava/brown spot/brown spot196_.jpg,cassava,cassava_brown_spot
+T0464,Cassava/brown spot/brown spot200_.jpg,cassava,cassava_brown_spot
+T0465,Cassava/brown spot/brown spot203_.jpg,cassava,cassava_brown_spot
+T0466,Cassava/brown spot/brown spot210_.jpg,cassava,cassava_brown_spot
+T0467,Cassava/brown spot/brown spot217_.jpg,cassava,cassava_brown_spot
+T0468,Cassava/brown spot/brown spot219_.jpg,cassava,cassava_brown_spot
+T0469,Cassava/brown spot/brown spot21_.jpg,cassava,cassava_brown_spot
+T0470,Cassava/brown spot/brown spot220_.jpg,cassava,cassava_brown_spot
+T0471,Cassava/brown spot/brown spot224_.jpg,cassava,cassava_brown_spot
+T0472,Cassava/brown spot/brown spot233_.jpg,cassava,cassava_brown_spot
+T0473,Cassava/brown spot/brown spot234_.jpg,cassava,cassava_brown_spot
+T0474,Cassava/brown spot/brown spot237_.jpg,cassava,cassava_brown_spot
+T0475,Cassava/brown spot/brown spot241_.jpg,cassava,cassava_brown_spot
+T0476,Cassava/brown spot/brown spot242_.jpg,cassava,cassava_brown_spot
+T0477,Cassava/brown spot/brown spot244_.jpg,cassava,cassava_brown_spot
+T0478,Cassava/brown spot/brown spot245_.jpg,cassava,cassava_brown_spot
+T0479,Cassava/brown spot/brown spot24_.jpg,cassava,cassava_brown_spot
+T0480,Cassava/brown spot/brown spot264_.jpg,cassava,cassava_brown_spot
+T0481,Cassava/brown spot/brown spot266_.jpg,cassava,cassava_brown_spot
+T0482,Cassava/brown spot/brown spot271_.jpg,cassava,cassava_brown_spot
+T0483,Cassava/brown spot/brown spot273_.jpg,cassava,cassava_brown_spot
+T0484,Cassava/brown spot/brown spot274_.jpg,cassava,cassava_brown_spot
+T0485,Cassava/brown spot/brown spot27_.jpg,cassava,cassava_brown_spot
+T0486,Cassava/brown spot/brown spot286_.jpg,cassava,cassava_brown_spot
+T0487,Cassava/brown spot/brown spot288_.jpg,cassava,cassava_brown_spot
+T0488,Cassava/brown spot/brown spot28_.jpg,cassava,cassava_brown_spot
+T0489,Cassava/brown spot/brown spot307_.jpg,cassava,cassava_brown_spot
+T0490,Cassava/brown spot/brown spot320_.jpg,cassava,cassava_brown_spot
+T0491,Cassava/brown spot/brown spot334_.jpg,cassava,cassava_brown_spot
+T0492,Cassava/brown spot/brown spot337_.jpg,cassava,cassava_brown_spot
+T0493,Cassava/brown spot/brown spot338_.jpg,cassava,cassava_brown_spot
+T0494,Cassava/brown spot/brown spot358_.jpg,cassava,cassava_brown_spot
+T0495,Cassava/brown spot/brown spot366_.jpg,cassava,cassava_brown_spot
+T0496,Cassava/brown spot/brown spot378_.jpg,cassava,cassava_brown_spot
+T0497,Cassava/brown spot/brown spot381_.jpg,cassava,cassava_brown_spot
+T0498,Cassava/brown spot/brown spot384_.jpg,cassava,cassava_brown_spot
+T0499,Cassava/brown spot/brown spot393_.jpg,cassava,cassava_brown_spot
+T0500,Cassava/brown spot/brown spot420_.jpg,cassava,cassava_brown_spot
+T0501,Cassava/brown spot/brown spot421_.jpg,cassava,cassava_brown_spot
+T0502,Cassava/brown spot/brown spot422_.jpg,cassava,cassava_brown_spot
+T0503,Cassava/brown spot/brown spot429_.jpg,cassava,cassava_brown_spot
+T0504,Cassava/brown spot/brown spot438_.jpg,cassava,cassava_brown_spot
+T0505,Cassava/brown spot/brown spot447_.jpg,cassava,cassava_brown_spot
+T0506,Cassava/brown spot/brown spot468_.jpg,cassava,cassava_brown_spot
+T0507,Cassava/brown spot/brown spot469_.jpg,cassava,cassava_brown_spot
+T0508,Cassava/brown spot/brown spot470_.jpg,cassava,cassava_brown_spot
+T0509,Cassava/brown spot/brown spot474_.jpg,cassava,cassava_brown_spot
+T0510,Cassava/brown spot/brown spot475_.jpg,cassava,cassava_brown_spot
+T0511,Cassava/brown spot/brown spot487_.jpg,cassava,cassava_brown_spot
+T0512,Cassava/brown spot/brown spot491_.jpg,cassava,cassava_brown_spot
+T0513,Cassava/brown spot/brown spot497_.jpg,cassava,cassava_brown_spot
+T0514,Cassava/brown spot/brown spot500_.jpg,cassava,cassava_brown_spot
+T0515,Cassava/brown spot/brown spot513_.jpg,cassava,cassava_brown_spot
+T0516,Cassava/brown spot/brown spot518_.jpg,cassava,cassava_brown_spot
+T0517,Cassava/brown spot/brown spot520_.jpg,cassava,cassava_brown_spot
+T0518,Cassava/brown spot/brown spot523_.jpg,cassava,cassava_brown_spot
+T0519,Cassava/brown spot/brown spot525_.jpg,cassava,cassava_brown_spot
+T0520,Cassava/brown spot/brown spot528_.jpg,cassava,cassava_brown_spot
+T0521,Cassava/brown spot/brown spot52_.jpg,cassava,cassava_brown_spot
+T0522,Cassava/brown spot/brown spot533_.jpg,cassava,cassava_brown_spot
+T0523,Cassava/brown spot/brown spot537_.jpg,cassava,cassava_brown_spot
+T0524,Cassava/brown spot/brown spot53_.jpg,cassava,cassava_brown_spot
+T0525,Cassava/brown spot/brown spot542_.jpg,cassava,cassava_brown_spot
+T0526,Cassava/brown spot/brown spot548_.jpg,cassava,cassava_brown_spot
+T0527,Cassava/brown spot/brown spot554_.jpg,cassava,cassava_brown_spot
+T0528,Cassava/brown spot/brown spot561_.jpg,cassava,cassava_brown_spot
+T0529,Cassava/brown spot/brown spot564_.jpg,cassava,cassava_brown_spot
+T0530,Cassava/brown spot/brown spot573_.jpg,cassava,cassava_brown_spot
+T0531,Cassava/brown spot/brown spot574_.jpg,cassava,cassava_brown_spot
+T0532,Cassava/brown spot/brown spot577_.jpg,cassava,cassava_brown_spot
+T0533,Cassava/brown spot/brown spot578_.jpg,cassava,cassava_brown_spot
+T0534,Cassava/brown spot/brown spot57_.jpg,cassava,cassava_brown_spot
+T0535,Cassava/brown spot/brown spot589_.jpg,cassava,cassava_brown_spot
+T0536,Cassava/brown spot/brown spot59_.jpg,cassava,cassava_brown_spot
+T0537,Cassava/brown spot/brown spot602_.jpg,cassava,cassava_brown_spot
+T0538,Cassava/brown spot/brown spot611_.jpg,cassava,cassava_brown_spot
+T0539,Cassava/brown spot/brown spot622_.jpg,cassava,cassava_brown_spot
+T0540,Cassava/brown spot/brown spot626_.jpg,cassava,cassava_brown_spot
+T0541,Cassava/brown spot/brown spot62_.jpg,cassava,cassava_brown_spot
+T0542,Cassava/brown spot/brown spot651_.jpg,cassava,cassava_brown_spot
+T0543,Cassava/brown spot/brown spot671_.jpg,cassava,cassava_brown_spot
+T0544,Cassava/brown spot/brown spot675_.jpg,cassava,cassava_brown_spot
+T0545,Cassava/brown spot/brown spot679_.jpg,cassava,cassava_brown_spot
+T0546,Cassava/brown spot/brown spot67_.jpg,cassava,cassava_brown_spot
+T0547,Cassava/brown spot/brown spot680_.jpg,cassava,cassava_brown_spot
+T0548,Cassava/brown spot/brown spot68_.jpg,cassava,cassava_brown_spot
+T0549,Cassava/brown spot/brown spot699_.jpg,cassava,cassava_brown_spot
+T0550,Cassava/brown spot/brown spot69_.jpg,cassava,cassava_brown_spot
+T0551,Cassava/brown spot/brown spot702_.jpg,cassava,cassava_brown_spot
+T0552,Cassava/brown spot/brown spot711_.jpg,cassava,cassava_brown_spot
+T0553,Cassava/brown spot/brown spot718_.jpg,cassava,cassava_brown_spot
+T0554,Cassava/brown spot/brown spot719_.jpg,cassava,cassava_brown_spot
+T0555,Cassava/brown spot/brown spot726_.jpg,cassava,cassava_brown_spot
+T0556,Cassava/brown spot/brown spot72_.jpg,cassava,cassava_brown_spot
+T0557,Cassava/brown spot/brown spot730_.jpg,cassava,cassava_brown_spot
+T0558,Cassava/brown spot/brown spot741_.jpg,cassava,cassava_brown_spot
+T0559,Cassava/brown spot/brown spot743_.jpg,cassava,cassava_brown_spot
+T0560,Cassava/brown spot/brown spot764_.jpg,cassava,cassava_brown_spot
+T0561,Cassava/brown spot/brown spot767_.jpg,cassava,cassava_brown_spot
+T0562,Cassava/brown spot/brown spot772_.jpg,cassava,cassava_brown_spot
+T0563,Cassava/brown spot/brown spot777_.jpg,cassava,cassava_brown_spot
+T0564,Cassava/brown spot/brown spot80_.jpg,cassava,cassava_brown_spot
+T0565,Cassava/brown spot/brown spot815_.jpg,cassava,cassava_brown_spot
+T0566,Cassava/brown spot/brown spot830_.jpg,cassava,cassava_brown_spot
+T0567,Cassava/brown spot/brown spot835_.jpg,cassava,cassava_brown_spot
+T0568,Cassava/brown spot/brown spot844_.jpg,cassava,cassava_brown_spot
+T0569,Cassava/brown spot/brown spot853_.jpg,cassava,cassava_brown_spot
+T0570,Cassava/brown spot/brown spot856_.jpg,cassava,cassava_brown_spot
+T0571,Cassava/brown spot/brown spot863_.jpg,cassava,cassava_brown_spot
+T0572,Cassava/brown spot/brown spot871_.jpg,cassava,cassava_brown_spot
+T0573,Cassava/brown spot/brown spot876_.jpg,cassava,cassava_brown_spot
+T0574,Cassava/brown spot/brown spot878_.jpg,cassava,cassava_brown_spot
+T0575,Cassava/brown spot/brown spot884_.jpg,cassava,cassava_brown_spot
+T0576,Cassava/brown spot/brown spot885_.jpg,cassava,cassava_brown_spot
+T0577,Cassava/brown spot/brown spot901_.jpg,cassava,cassava_brown_spot
+T0578,Cassava/brown spot/brown spot908_.jpg,cassava,cassava_brown_spot
+T0579,Cassava/brown spot/brown spot919_.jpg,cassava,cassava_brown_spot
+T0580,Cassava/brown spot/brown spot927_.jpg,cassava,cassava_brown_spot
+T0581,Cassava/brown spot/brown spot935_.jpg,cassava,cassava_brown_spot
+T0582,Cassava/brown spot/brown spot939_.jpg,cassava,cassava_brown_spot
+T0583,Cassava/brown spot/brown spot949_.jpg,cassava,cassava_brown_spot
+T0584,Cassava/brown spot/brown spot953_.jpg,cassava,cassava_brown_spot
+T0585,Cassava/brown spot/brown spot955_.jpg,cassava,cassava_brown_spot
+T0586,Cassava/brown spot/brown spot957_.jpg,cassava,cassava_brown_spot
+T0587,Cassava/brown spot/brown spot961_.jpg,cassava,cassava_brown_spot
+T0588,Cassava/brown spot/brown spot971_.jpg,cassava,cassava_brown_spot
+T0589,Cassava/brown spot/brown spot972_.jpg,cassava,cassava_brown_spot
+T0590,Cassava/brown spot/brown spot978_.jpg,cassava,cassava_brown_spot
+T0591,Cassava/brown spot/brown spot97_.jpg,cassava,cassava_brown_spot
+T0592,Cassava/brown spot/brown spot981_.jpg,cassava,cassava_brown_spot
+T0593,Cassava/brown spot/brown spot987_.jpg,cassava,cassava_brown_spot
+T0594,Cassava/brown spot/brown spot98_.jpg,cassava,cassava_brown_spot
+T0595,Cassava/brown spot/brown spot991_.jpg,cassava,cassava_brown_spot
+T0596,Cassava/brown spot/brown spot997_.jpg,cassava,cassava_brown_spot
+T0597,Cassava/brown spot/brown spot9_.jpg,cassava,cassava_brown_spot
+T0598,Cassava/green mite/green mite1010_.jpg,cassava,cassava_green_mite
+T0599,Cassava/green mite/green mite1015_.jpg,cassava,cassava_green_mite
+T0600,Cassava/green mite/green mite11_.jpg,cassava,cassava_green_mite
+T0601,Cassava/green mite/green mite123_.jpg,cassava,cassava_green_mite
+T0602,Cassava/green mite/green mite128_.jpg,cassava,cassava_green_mite
+T0603,Cassava/green mite/green mite130_.jpg,cassava,cassava_green_mite
+T0604,Cassava/green mite/green mite134_.jpg,cassava,cassava_green_mite
+T0605,Cassava/green mite/green mite144_.jpg,cassava,cassava_green_mite
+T0606,Cassava/green mite/green mite148_.jpg,cassava,cassava_green_mite
+T0607,Cassava/green mite/green mite154_.jpg,cassava,cassava_green_mite
+T0608,Cassava/green mite/green mite156_.jpg,cassava,cassava_green_mite
+T0609,Cassava/green mite/green mite157_.jpg,cassava,cassava_green_mite
+T0610,Cassava/green mite/green mite161_.jpg,cassava,cassava_green_mite
+T0611,Cassava/green mite/green mite172_.jpg,cassava,cassava_green_mite
+T0612,Cassava/green mite/green mite173_.jpg,cassava,cassava_green_mite
+T0613,Cassava/green mite/green mite17_.jpg,cassava,cassava_green_mite
+T0614,Cassava/green mite/green mite183_.jpg,cassava,cassava_green_mite
+T0615,Cassava/green mite/green mite184_.jpg,cassava,cassava_green_mite
+T0616,Cassava/green mite/green mite192_.jpg,cassava,cassava_green_mite
+T0617,Cassava/green mite/green mite198_.jpg,cassava,cassava_green_mite
+T0618,Cassava/green mite/green mite200_.jpg,cassava,cassava_green_mite
+T0619,Cassava/green mite/green mite207_.jpg,cassava,cassava_green_mite
+T0620,Cassava/green mite/green mite20_.jpg,cassava,cassava_green_mite
+T0621,Cassava/green mite/green mite213_.jpg,cassava,cassava_green_mite
+T0622,Cassava/green mite/green mite21_.jpg,cassava,cassava_green_mite
+T0623,Cassava/green mite/green mite222_.jpg,cassava,cassava_green_mite
+T0624,Cassava/green mite/green mite225_.jpg,cassava,cassava_green_mite
+T0625,Cassava/green mite/green mite234_.jpg,cassava,cassava_green_mite
+T0626,Cassava/green mite/green mite237_.jpg,cassava,cassava_green_mite
+T0627,Cassava/green mite/green mite238_.jpg,cassava,cassava_green_mite
+T0628,Cassava/green mite/green mite23_.jpg,cassava,cassava_green_mite
+T0629,Cassava/green mite/green mite25_.jpg,cassava,cassava_green_mite
+T0630,Cassava/green mite/green mite260_.jpg,cassava,cassava_green_mite
+T0631,Cassava/green mite/green mite264_.jpg,cassava,cassava_green_mite
+T0632,Cassava/green mite/green mite265_.jpg,cassava,cassava_green_mite
+T0633,Cassava/green mite/green mite270_.jpg,cassava,cassava_green_mite
+T0634,Cassava/green mite/green mite271_.jpg,cassava,cassava_green_mite
+T0635,Cassava/green mite/green mite273_.jpg,cassava,cassava_green_mite
+T0636,Cassava/green mite/green mite277_.jpg,cassava,cassava_green_mite
+T0637,Cassava/green mite/green mite284_.jpg,cassava,cassava_green_mite
+T0638,Cassava/green mite/green mite300_.jpg,cassava,cassava_green_mite
+T0639,Cassava/green mite/green mite308_.jpg,cassava,cassava_green_mite
+T0640,Cassava/green mite/green mite31_.jpg,cassava,cassava_green_mite
+T0641,Cassava/green mite/green mite323_.jpg,cassava,cassava_green_mite
+T0642,Cassava/green mite/green mite342_.jpg,cassava,cassava_green_mite
+T0643,Cassava/green mite/green mite343_.jpg,cassava,cassava_green_mite
+T0644,Cassava/green mite/green mite348_.jpg,cassava,cassava_green_mite
+T0645,Cassava/green mite/green mite354_.jpg,cassava,cassava_green_mite
+T0646,Cassava/green mite/green mite357_.jpg,cassava,cassava_green_mite
+T0647,Cassava/green mite/green mite365_.jpg,cassava,cassava_green_mite
+T0648,Cassava/green mite/green mite378_.jpg,cassava,cassava_green_mite
+T0649,Cassava/green mite/green mite386_.jpg,cassava,cassava_green_mite
+T0650,Cassava/green mite/green mite391_.jpg,cassava,cassava_green_mite
+T0651,Cassava/green mite/green mite392_.jpg,cassava,cassava_green_mite
+T0652,Cassava/green mite/green mite395_.jpg,cassava,cassava_green_mite
+T0653,Cassava/green mite/green mite399_.jpg,cassava,cassava_green_mite
+T0654,Cassava/green mite/green mite412_.jpg,cassava,cassava_green_mite
+T0655,Cassava/green mite/green mite418_.jpg,cassava,cassava_green_mite
+T0656,Cassava/green mite/green mite41_.jpg,cassava,cassava_green_mite
+T0657,Cassava/green mite/green mite425_.jpg,cassava,cassava_green_mite
+T0658,Cassava/green mite/green mite426_.jpg,cassava,cassava_green_mite
+T0659,Cassava/green mite/green mite427_.jpg,cassava,cassava_green_mite
+T0660,Cassava/green mite/green mite429_.jpg,cassava,cassava_green_mite
+T0661,Cassava/green mite/green mite43_.jpg,cassava,cassava_green_mite
+T0662,Cassava/green mite/green mite44_.jpg,cassava,cassava_green_mite
+T0663,Cassava/green mite/green mite451_.jpg,cassava,cassava_green_mite
+T0664,Cassava/green mite/green mite452_.jpg,cassava,cassava_green_mite
+T0665,Cassava/green mite/green mite457_.jpg,cassava,cassava_green_mite
+T0666,Cassava/green mite/green mite45_.jpg,cassava,cassava_green_mite
+T0667,Cassava/green mite/green mite465_.jpg,cassava,cassava_green_mite
+T0668,Cassava/green mite/green mite466_.jpg,cassava,cassava_green_mite
+T0669,Cassava/green mite/green mite46_.jpg,cassava,cassava_green_mite
+T0670,Cassava/green mite/green mite471_.jpg,cassava,cassava_green_mite
+T0671,Cassava/green mite/green mite474_.jpg,cassava,cassava_green_mite
+T0672,Cassava/green mite/green mite485_.jpg,cassava,cassava_green_mite
+T0673,Cassava/green mite/green mite489_.jpg,cassava,cassava_green_mite
+T0674,Cassava/green mite/green mite495_.jpg,cassava,cassava_green_mite
+T0675,Cassava/green mite/green mite497_.jpg,cassava,cassava_green_mite
+T0676,Cassava/green mite/green mite501_.jpg,cassava,cassava_green_mite
+T0677,Cassava/green mite/green mite510_.jpg,cassava,cassava_green_mite
+T0678,Cassava/green mite/green mite519_.jpg,cassava,cassava_green_mite
+T0679,Cassava/green mite/green mite524_.jpg,cassava,cassava_green_mite
+T0680,Cassava/green mite/green mite529_.jpg,cassava,cassava_green_mite
+T0681,Cassava/green mite/green mite52_.jpg,cassava,cassava_green_mite
+T0682,Cassava/green mite/green mite533_.jpg,cassava,cassava_green_mite
+T0683,Cassava/green mite/green mite535_.jpg,cassava,cassava_green_mite
+T0684,Cassava/green mite/green mite53_.jpg,cassava,cassava_green_mite
+T0685,Cassava/green mite/green mite546_.jpg,cassava,cassava_green_mite
+T0686,Cassava/green mite/green mite556_.jpg,cassava,cassava_green_mite
+T0687,Cassava/green mite/green mite558_.jpg,cassava,cassava_green_mite
+T0688,Cassava/green mite/green mite563_.jpg,cassava,cassava_green_mite
+T0689,Cassava/green mite/green mite581_.jpg,cassava,cassava_green_mite
+T0690,Cassava/green mite/green mite58_.jpg,cassava,cassava_green_mite
+T0691,Cassava/green mite/green mite599_.jpg,cassava,cassava_green_mite
+T0692,Cassava/green mite/green mite5_.jpg,cassava,cassava_green_mite
+T0693,Cassava/green mite/green mite603_.jpg,cassava,cassava_green_mite
+T0694,Cassava/green mite/green mite604_.jpg,cassava,cassava_green_mite
+T0695,Cassava/green mite/green mite608_.jpg,cassava,cassava_green_mite
+T0696,Cassava/green mite/green mite617_.jpg,cassava,cassava_green_mite
+T0697,Cassava/green mite/green mite618_.jpg,cassava,cassava_green_mite
+T0698,Cassava/green mite/green mite620_.jpg,cassava,cassava_green_mite
+T0699,Cassava/green mite/green mite625_.jpg,cassava,cassava_green_mite
+T0700,Cassava/green mite/green mite629_.jpg,cassava,cassava_green_mite
+T0701,Cassava/green mite/green mite64_.jpg,cassava,cassava_green_mite
+T0702,Cassava/green mite/green mite657_.jpg,cassava,cassava_green_mite
+T0703,Cassava/green mite/green mite665_.jpg,cassava,cassava_green_mite
+T0704,Cassava/green mite/green mite668_.jpg,cassava,cassava_green_mite
+T0705,Cassava/green mite/green mite673_.jpg,cassava,cassava_green_mite
+T0706,Cassava/green mite/green mite688_.jpg,cassava,cassava_green_mite
+T0707,Cassava/green mite/green mite696_.jpg,cassava,cassava_green_mite
+T0708,Cassava/green mite/green mite6_.jpg,cassava,cassava_green_mite
+T0709,Cassava/green mite/green mite706_.jpg,cassava,cassava_green_mite
+T0710,Cassava/green mite/green mite715_.jpg,cassava,cassava_green_mite
+T0711,Cassava/green mite/green mite716_.jpg,cassava,cassava_green_mite
+T0712,Cassava/green mite/green mite740_.jpg,cassava,cassava_green_mite
+T0713,Cassava/green mite/green mite74_.jpg,cassava,cassava_green_mite
+T0714,Cassava/green mite/green mite751_.jpg,cassava,cassava_green_mite
+T0715,Cassava/green mite/green mite752_.jpg,cassava,cassava_green_mite
+T0716,Cassava/green mite/green mite754_.jpg,cassava,cassava_green_mite
+T0717,Cassava/green mite/green mite762_.jpg,cassava,cassava_green_mite
+T0718,Cassava/green mite/green mite776_.jpg,cassava,cassava_green_mite
+T0719,Cassava/green mite/green mite780_.jpg,cassava,cassava_green_mite
+T0720,Cassava/green mite/green mite781_.jpg,cassava,cassava_green_mite
+T0721,Cassava/green mite/green mite79_.jpg,cassava,cassava_green_mite
+T0722,Cassava/green mite/green mite801_.jpg,cassava,cassava_green_mite
+T0723,Cassava/green mite/green mite80_.jpg,cassava,cassava_green_mite
+T0724,Cassava/green mite/green mite812_.jpg,cassava,cassava_green_mite
+T0725,Cassava/green mite/green mite818_.jpg,cassava,cassava_green_mite
+T0726,Cassava/green mite/green mite840_.jpg,cassava,cassava_green_mite
+T0727,Cassava/green mite/green mite855_.jpg,cassava,cassava_green_mite
+T0728,Cassava/green mite/green mite861_.jpg,cassava,cassava_green_mite
+T0729,Cassava/green mite/green mite879_.jpg,cassava,cassava_green_mite
+T0730,Cassava/green mite/green mite880_.jpg,cassava,cassava_green_mite
+T0731,Cassava/green mite/green mite891_.jpg,cassava,cassava_green_mite
+T0732,Cassava/green mite/green mite896_.jpg,cassava,cassava_green_mite
+T0733,Cassava/green mite/green mite898_.jpg,cassava,cassava_green_mite
+T0734,Cassava/green mite/green mite902_.jpg,cassava,cassava_green_mite
+T0735,Cassava/green mite/green mite904_.jpg,cassava,cassava_green_mite
+T0736,Cassava/green mite/green mite907_.jpg,cassava,cassava_green_mite
+T0737,Cassava/green mite/green mite908_.jpg,cassava,cassava_green_mite
+T0738,Cassava/green mite/green mite925_.jpg,cassava,cassava_green_mite
+T0739,Cassava/green mite/green mite928_.jpg,cassava,cassava_green_mite
+T0740,Cassava/green mite/green mite941_.jpg,cassava,cassava_green_mite
+T0741,Cassava/green mite/green mite943_.jpg,cassava,cassava_green_mite
+T0742,Cassava/green mite/green mite944_.jpg,cassava,cassava_green_mite
+T0743,Cassava/green mite/green mite954_.jpg,cassava,cassava_green_mite
+T0744,Cassava/green mite/green mite972_.jpg,cassava,cassava_green_mite
+T0745,Cassava/green mite/green mite983_.jpg,cassava,cassava_green_mite
+T0746,Cassava/green mite/green mite98_.jpg,cassava,cassava_green_mite
+T0747,Cassava/green mite/green mite990_.jpg,cassava,cassava_green_mite
+T0748,Cassava/healthy/healthy1007_.jpg,cassava,cassava_healthy
+T0749,Cassava/healthy/healthy101_.jpg,cassava,cassava_healthy
+T0750,Cassava/healthy/healthy1022_.jpg,cassava,cassava_healthy
+T0751,Cassava/healthy/healthy1023_.jpg,cassava,cassava_healthy
+T0752,Cassava/healthy/healthy1045_.jpg,cassava,cassava_healthy
+T0753,Cassava/healthy/healthy1056_.jpg,cassava,cassava_healthy
+T0754,Cassava/healthy/healthy1067_.jpg,cassava,cassava_healthy
+T0755,Cassava/healthy/healthy1080_.jpg,cassava,cassava_healthy
+T0756,Cassava/healthy/healthy109_.jpg,cassava,cassava_healthy
+T0757,Cassava/healthy/healthy10_.jpg,cassava,cassava_healthy
+T0758,Cassava/healthy/healthy1101_.jpg,cassava,cassava_healthy
+T0759,Cassava/healthy/healthy1104_.jpg,cassava,cassava_healthy
+T0760,Cassava/healthy/healthy1114_.jpg,cassava,cassava_healthy
+T0761,Cassava/healthy/healthy111_.jpg,cassava,cassava_healthy
+T0762,Cassava/healthy/healthy1120_.jpg,cassava,cassava_healthy
+T0763,Cassava/healthy/healthy1128_.jpg,cassava,cassava_healthy
+T0764,Cassava/healthy/healthy1129_.jpg,cassava,cassava_healthy
+T0765,Cassava/healthy/healthy112_.jpg,cassava,cassava_healthy
+T0766,Cassava/healthy/healthy1131_.jpg,cassava,cassava_healthy
+T0767,Cassava/healthy/healthy1134_.jpg,cassava,cassava_healthy
+T0768,Cassava/healthy/healthy1136_.jpg,cassava,cassava_healthy
+T0769,Cassava/healthy/healthy1146_.jpg,cassava,cassava_healthy
+T0770,Cassava/healthy/healthy1154_.jpg,cassava,cassava_healthy
+T0771,Cassava/healthy/healthy1156_.jpg,cassava,cassava_healthy
+T0772,Cassava/healthy/healthy1160_.jpg,cassava,cassava_healthy
+T0773,Cassava/healthy/healthy1166_.jpg,cassava,cassava_healthy
+T0774,Cassava/healthy/healthy1169_.jpg,cassava,cassava_healthy
+T0775,Cassava/healthy/healthy1171_.jpg,cassava,cassava_healthy
+T0776,Cassava/healthy/healthy1172_.jpg,cassava,cassava_healthy
+T0777,Cassava/healthy/healthy1179_.jpg,cassava,cassava_healthy
+T0778,Cassava/healthy/healthy1188_.jpg,cassava,cassava_healthy
+T0779,Cassava/healthy/healthy118_.jpg,cassava,cassava_healthy
+T0780,Cassava/healthy/healthy1194_.jpg,cassava,cassava_healthy
+T0781,Cassava/healthy/healthy135_.jpg,cassava,cassava_healthy
+T0782,Cassava/healthy/healthy146_.jpg,cassava,cassava_healthy
+T0783,Cassava/healthy/healthy151_.jpg,cassava,cassava_healthy
+T0784,Cassava/healthy/healthy153_.jpg,cassava,cassava_healthy
+T0785,Cassava/healthy/healthy155_.jpg,cassava,cassava_healthy
+T0786,Cassava/healthy/healthy158_.jpg,cassava,cassava_healthy
+T0787,Cassava/healthy/healthy173_.jpg,cassava,cassava_healthy
+T0788,Cassava/healthy/healthy181_.jpg,cassava,cassava_healthy
+T0789,Cassava/healthy/healthy187_.jpg,cassava,cassava_healthy
+T0790,Cassava/healthy/healthy18_.jpg,cassava,cassava_healthy
+T0791,Cassava/healthy/healthy204_.jpg,cassava,cassava_healthy
+T0792,Cassava/healthy/healthy209_.jpg,cassava,cassava_healthy
+T0793,Cassava/healthy/healthy233_.jpg,cassava,cassava_healthy
+T0794,Cassava/healthy/healthy235_.jpg,cassava,cassava_healthy
+T0795,Cassava/healthy/healthy23_.jpg,cassava,cassava_healthy
+T0796,Cassava/healthy/healthy251_.jpg,cassava,cassava_healthy
+T0797,Cassava/healthy/healthy256_.jpg,cassava,cassava_healthy
+T0798,Cassava/healthy/healthy259_.jpg,cassava,cassava_healthy
+T0799,Cassava/healthy/healthy25_.jpg,cassava,cassava_healthy
+T0800,Cassava/healthy/healthy261_.jpg,cassava,cassava_healthy
+T0801,Cassava/healthy/healthy262_.jpg,cassava,cassava_healthy
+T0802,Cassava/healthy/healthy263_.jpg,cassava,cassava_healthy
+T0803,Cassava/healthy/healthy265_.jpg,cassava,cassava_healthy
+T0804,Cassava/healthy/healthy275_.jpg,cassava,cassava_healthy
+T0805,Cassava/healthy/healthy278_.jpg,cassava,cassava_healthy
+T0806,Cassava/healthy/healthy279_.jpg,cassava,cassava_healthy
+T0807,Cassava/healthy/healthy283_.jpg,cassava,cassava_healthy
+T0808,Cassava/healthy/healthy290_.jpg,cassava,cassava_healthy
+T0809,Cassava/healthy/healthy291_.jpg,cassava,cassava_healthy
+T0810,Cassava/healthy/healthy306_.jpg,cassava,cassava_healthy
+T0811,Cassava/healthy/healthy307_.jpg,cassava,cassava_healthy
+T0812,Cassava/healthy/healthy318_.jpg,cassava,cassava_healthy
+T0813,Cassava/healthy/healthy333_.jpg,cassava,cassava_healthy
+T0814,Cassava/healthy/healthy335_.jpg,cassava,cassava_healthy
+T0815,Cassava/healthy/healthy336_.jpg,cassava,cassava_healthy
+T0816,Cassava/healthy/healthy349_.jpg,cassava,cassava_healthy
+T0817,Cassava/healthy/healthy350_.jpg,cassava,cassava_healthy
+T0818,Cassava/healthy/healthy357_.jpg,cassava,cassava_healthy
+T0819,Cassava/healthy/healthy358_.jpg,cassava,cassava_healthy
+T0820,Cassava/healthy/healthy364_.jpg,cassava,cassava_healthy
+T0821,Cassava/healthy/healthy366_.jpg,cassava,cassava_healthy
+T0822,Cassava/healthy/healthy371_.jpg,cassava,cassava_healthy
+T0823,Cassava/healthy/healthy377_.jpg,cassava,cassava_healthy
+T0824,Cassava/healthy/healthy379_.jpg,cassava,cassava_healthy
+T0825,Cassava/healthy/healthy381_.jpg,cassava,cassava_healthy
+T0826,Cassava/healthy/healthy382_.jpg,cassava,cassava_healthy
+T0827,Cassava/healthy/healthy386_.jpg,cassava,cassava_healthy
+T0828,Cassava/healthy/healthy391_.jpg,cassava,cassava_healthy
+T0829,Cassava/healthy/healthy392_.jpg,cassava,cassava_healthy
+T0830,Cassava/healthy/healthy396_.jpg,cassava,cassava_healthy
+T0831,Cassava/healthy/healthy427_.jpg,cassava,cassava_healthy
+T0832,Cassava/healthy/healthy433_.jpg,cassava,cassava_healthy
+T0833,Cassava/healthy/healthy440_.jpg,cassava,cassava_healthy
+T0834,Cassava/healthy/healthy441_.jpg,cassava,cassava_healthy
+T0835,Cassava/healthy/healthy447_.jpg,cassava,cassava_healthy
+T0836,Cassava/healthy/healthy449_.jpg,cassava,cassava_healthy
+T0837,Cassava/healthy/healthy450_.jpg,cassava,cassava_healthy
+T0838,Cassava/healthy/healthy459_.jpg,cassava,cassava_healthy
+T0839,Cassava/healthy/healthy460_.jpg,cassava,cassava_healthy
+T0840,Cassava/healthy/healthy465_.jpg,cassava,cassava_healthy
+T0841,Cassava/healthy/healthy476_.jpg,cassava,cassava_healthy
+T0842,Cassava/healthy/healthy482_.jpg,cassava,cassava_healthy
+T0843,Cassava/healthy/healthy485_.jpg,cassava,cassava_healthy
+T0844,Cassava/healthy/healthy487_.jpg,cassava,cassava_healthy
+T0845,Cassava/healthy/healthy500_.jpg,cassava,cassava_healthy
+T0846,Cassava/healthy/healthy521_.jpg,cassava,cassava_healthy
+T0847,Cassava/healthy/healthy535_.jpg,cassava,cassava_healthy
+T0848,Cassava/healthy/healthy548_.jpg,cassava,cassava_healthy
+T0849,Cassava/healthy/healthy559_.jpg,cassava,cassava_healthy
+T0850,Cassava/healthy/healthy566_.jpg,cassava,cassava_healthy
+T0851,Cassava/healthy/healthy568_.jpg,cassava,cassava_healthy
+T0852,Cassava/healthy/healthy571_.jpg,cassava,cassava_healthy
+T0853,Cassava/healthy/healthy585_.jpg,cassava,cassava_healthy
+T0854,Cassava/healthy/healthy590_.jpg,cassava,cassava_healthy
+T0855,Cassava/healthy/healthy598_.jpg,cassava,cassava_healthy
+T0856,Cassava/healthy/healthy603_.jpg,cassava,cassava_healthy
+T0857,Cassava/healthy/healthy604_.jpg,cassava,cassava_healthy
+T0858,Cassava/healthy/healthy624_.jpg,cassava,cassava_healthy
+T0859,Cassava/healthy/healthy642_.jpg,cassava,cassava_healthy
+T0860,Cassava/healthy/healthy64_.jpg,cassava,cassava_healthy
+T0861,Cassava/healthy/healthy651_.jpg,cassava,cassava_healthy
+T0862,Cassava/healthy/healthy659_.jpg,cassava,cassava_healthy
+T0863,Cassava/healthy/healthy661_.jpg,cassava,cassava_healthy
+T0864,Cassava/healthy/healthy66_.jpg,cassava,cassava_healthy
+T0865,Cassava/healthy/healthy671_.jpg,cassava,cassava_healthy
+T0866,Cassava/healthy/healthy677_.jpg,cassava,cassava_healthy
+T0867,Cassava/healthy/healthy683_.jpg,cassava,cassava_healthy
+T0868,Cassava/healthy/healthy684_.jpg,cassava,cassava_healthy
+T0869,Cassava/healthy/healthy685_.jpg,cassava,cassava_healthy
+T0870,Cassava/healthy/healthy68_.jpg,cassava,cassava_healthy
+T0871,Cassava/healthy/healthy713_.jpg,cassava,cassava_healthy
+T0872,Cassava/healthy/healthy716_.jpg,cassava,cassava_healthy
+T0873,Cassava/healthy/healthy71_.jpg,cassava,cassava_healthy
+T0874,Cassava/healthy/healthy725_.jpg,cassava,cassava_healthy
+T0875,Cassava/healthy/healthy726_.jpg,cassava,cassava_healthy
+T0876,Cassava/healthy/healthy732_.jpg,cassava,cassava_healthy
+T0877,Cassava/healthy/healthy736_.jpg,cassava,cassava_healthy
+T0878,Cassava/healthy/healthy737_.jpg,cassava,cassava_healthy
+T0879,Cassava/healthy/healthy750_.jpg,cassava,cassava_healthy
+T0880,Cassava/healthy/healthy751_.jpg,cassava,cassava_healthy
+T0881,Cassava/healthy/healthy752_.jpg,cassava,cassava_healthy
+T0882,Cassava/healthy/healthy764_.jpg,cassava,cassava_healthy
+T0883,Cassava/healthy/healthy770_.jpg,cassava,cassava_healthy
+T0884,Cassava/healthy/healthy771_.jpg,cassava,cassava_healthy
+T0885,Cassava/healthy/healthy779_.jpg,cassava,cassava_healthy
+T0886,Cassava/healthy/healthy790_.jpg,cassava,cassava_healthy
+T0887,Cassava/healthy/healthy794_.jpg,cassava,cassava_healthy
+T0888,Cassava/healthy/healthy803_.jpg,cassava,cassava_healthy
+T0889,Cassava/healthy/healthy805_.jpg,cassava,cassava_healthy
+T0890,Cassava/healthy/healthy80_.jpg,cassava,cassava_healthy
+T0891,Cassava/healthy/healthy814_.jpg,cassava,cassava_healthy
+T0892,Cassava/healthy/healthy815_.jpg,cassava,cassava_healthy
+T0893,Cassava/healthy/healthy818_.jpg,cassava,cassava_healthy
+T0894,Cassava/healthy/healthy819_.jpg,cassava,cassava_healthy
+T0895,Cassava/healthy/healthy823_.jpg,cassava,cassava_healthy
+T0896,Cassava/healthy/healthy829_.jpg,cassava,cassava_healthy
+T0897,Cassava/healthy/healthy82_.jpg,cassava,cassava_healthy
+T0898,Cassava/healthy/healthy833_.jpg,cassava,cassava_healthy
+T0899,Cassava/healthy/healthy838_.jpg,cassava,cassava_healthy
+T0900,Cassava/healthy/healthy83_.jpg,cassava,cassava_healthy
+T0901,Cassava/healthy/healthy840_.jpg,cassava,cassava_healthy
+T0902,Cassava/healthy/healthy854_.jpg,cassava,cassava_healthy
+T0903,Cassava/healthy/healthy868_.jpg,cassava,cassava_healthy
+T0904,Cassava/healthy/healthy875_.jpg,cassava,cassava_healthy
+T0905,Cassava/healthy/healthy87_.jpg,cassava,cassava_healthy
+T0906,Cassava/healthy/healthy883_.jpg,cassava,cassava_healthy
+T0907,Cassava/healthy/healthy889_.jpg,cassava,cassava_healthy
+T0908,Cassava/healthy/healthy89_.jpg,cassava,cassava_healthy
+T0909,Cassava/healthy/healthy912_.jpg,cassava,cassava_healthy
+T0910,Cassava/healthy/healthy914_.jpg,cassava,cassava_healthy
+T0911,Cassava/healthy/healthy931_.jpg,cassava,cassava_healthy
+T0912,Cassava/healthy/healthy940_.jpg,cassava,cassava_healthy
+T0913,Cassava/healthy/healthy951_.jpg,cassava,cassava_healthy
+T0914,Cassava/healthy/healthy958_.jpg,cassava,cassava_healthy
+T0915,Cassava/healthy/healthy959_.jpg,cassava,cassava_healthy
+T0916,Cassava/healthy/healthy960_.jpg,cassava,cassava_healthy
+T0917,Cassava/healthy/healthy961_.jpg,cassava,cassava_healthy
+T0918,Cassava/healthy/healthy963_.jpg,cassava,cassava_healthy
+T0919,Cassava/healthy/healthy970_.jpg,cassava,cassava_healthy
+T0920,Cassava/healthy/healthy985_.jpg,cassava,cassava_healthy
+T0921,Cassava/healthy/healthy992_.jpg,cassava,cassava_healthy
+T0922,Cassava/healthy/healthy994_.jpg,cassava,cassava_healthy
+T0923,Cassava/mosaic/mosaic1000_.jpg,cassava,cassava_mosaic
+T0924,Cassava/mosaic/mosaic1002_.jpg,cassava,cassava_mosaic
+T0925,Cassava/mosaic/mosaic1006_.jpg,cassava,cassava_mosaic
+T0926,Cassava/mosaic/mosaic1013_.jpg,cassava,cassava_mosaic
+T0927,Cassava/mosaic/mosaic1024_.jpg,cassava,cassava_mosaic
+T0928,Cassava/mosaic/mosaic1025_.jpg,cassava,cassava_mosaic
+T0929,Cassava/mosaic/mosaic1031_.jpg,cassava,cassava_mosaic
+T0930,Cassava/mosaic/mosaic1052_.jpg,cassava,cassava_mosaic
+T0931,Cassava/mosaic/mosaic1066_.jpg,cassava,cassava_mosaic
+T0932,Cassava/mosaic/mosaic1067_.jpg,cassava,cassava_mosaic
+T0933,Cassava/mosaic/mosaic1068_.jpg,cassava,cassava_mosaic
+T0934,Cassava/mosaic/mosaic1074_.jpg,cassava,cassava_mosaic
+T0935,Cassava/mosaic/mosaic1080_.jpg,cassava,cassava_mosaic
+T0936,Cassava/mosaic/mosaic1086_.jpg,cassava,cassava_mosaic
+T0937,Cassava/mosaic/mosaic1089_.jpg,cassava,cassava_mosaic
+T0938,Cassava/mosaic/mosaic1091_.jpg,cassava,cassava_mosaic
+T0939,Cassava/mosaic/mosaic1096_.jpg,cassava,cassava_mosaic
+T0940,Cassava/mosaic/mosaic10_.jpg,cassava,cassava_mosaic
+T0941,Cassava/mosaic/mosaic1100_.jpg,cassava,cassava_mosaic
+T0942,Cassava/mosaic/mosaic1103_.jpg,cassava,cassava_mosaic
+T0943,Cassava/mosaic/mosaic1104_.jpg,cassava,cassava_mosaic
+T0944,Cassava/mosaic/mosaic1118_.jpg,cassava,cassava_mosaic
+T0945,Cassava/mosaic/mosaic1138_.jpg,cassava,cassava_mosaic
+T0946,Cassava/mosaic/mosaic113_.jpg,cassava,cassava_mosaic
+T0947,Cassava/mosaic/mosaic1140_.jpg,cassava,cassava_mosaic
+T0948,Cassava/mosaic/mosaic1149_.jpg,cassava,cassava_mosaic
+T0949,Cassava/mosaic/mosaic1157_.jpg,cassava,cassava_mosaic
+T0950,Cassava/mosaic/mosaic1166_.jpg,cassava,cassava_mosaic
+T0951,Cassava/mosaic/mosaic1181_.jpg,cassava,cassava_mosaic
+T0952,Cassava/mosaic/mosaic1187_.jpg,cassava,cassava_mosaic
+T0953,Cassava/mosaic/mosaic118_.jpg,cassava,cassava_mosaic
+T0954,Cassava/mosaic/mosaic1195_.jpg,cassava,cassava_mosaic
+T0955,Cassava/mosaic/mosaic1196_.jpg,cassava,cassava_mosaic
+T0956,Cassava/mosaic/mosaic1197_.jpg,cassava,cassava_mosaic
+T0957,Cassava/mosaic/mosaic11_.jpg,cassava,cassava_mosaic
+T0958,Cassava/mosaic/mosaic121_.jpg,cassava,cassava_mosaic
+T0959,Cassava/mosaic/mosaic123_.jpg,cassava,cassava_mosaic
+T0960,Cassava/mosaic/mosaic127_.jpg,cassava,cassava_mosaic
+T0961,Cassava/mosaic/mosaic128_.jpg,cassava,cassava_mosaic
+T0962,Cassava/mosaic/mosaic135_.jpg,cassava,cassava_mosaic
+T0963,Cassava/mosaic/mosaic138_.jpg,cassava,cassava_mosaic
+T0964,Cassava/mosaic/mosaic13_.jpg,cassava,cassava_mosaic
+T0965,Cassava/mosaic/mosaic143_.jpg,cassava,cassava_mosaic
+T0966,Cassava/mosaic/mosaic159_.jpg,cassava,cassava_mosaic
+T0967,Cassava/mosaic/mosaic161_.jpg,cassava,cassava_mosaic
+T0968,Cassava/mosaic/mosaic162_.jpg,cassava,cassava_mosaic
+T0969,Cassava/mosaic/mosaic163_.jpg,cassava,cassava_mosaic
+T0970,Cassava/mosaic/mosaic173_.jpg,cassava,cassava_mosaic
+T0971,Cassava/mosaic/mosaic174_.jpg,cassava,cassava_mosaic
+T0972,Cassava/mosaic/mosaic176_.jpg,cassava,cassava_mosaic
+T0973,Cassava/mosaic/mosaic184_.jpg,cassava,cassava_mosaic
+T0974,Cassava/mosaic/mosaic185_.jpg,cassava,cassava_mosaic
+T0975,Cassava/mosaic/mosaic186_.jpg,cassava,cassava_mosaic
+T0976,Cassava/mosaic/mosaic192_.jpg,cassava,cassava_mosaic
+T0977,Cassava/mosaic/mosaic199_.jpg,cassava,cassava_mosaic
+T0978,Cassava/mosaic/mosaic203_.jpg,cassava,cassava_mosaic
+T0979,Cassava/mosaic/mosaic204_.jpg,cassava,cassava_mosaic
+T0980,Cassava/mosaic/mosaic20_.jpg,cassava,cassava_mosaic
+T0981,Cassava/mosaic/mosaic210_.jpg,cassava,cassava_mosaic
+T0982,Cassava/mosaic/mosaic213_.jpg,cassava,cassava_mosaic
+T0983,Cassava/mosaic/mosaic215_.jpg,cassava,cassava_mosaic
+T0984,Cassava/mosaic/mosaic229_.jpg,cassava,cassava_mosaic
+T0985,Cassava/mosaic/mosaic240_.jpg,cassava,cassava_mosaic
+T0986,Cassava/mosaic/mosaic249_.jpg,cassava,cassava_mosaic
+T0987,Cassava/mosaic/mosaic24_.jpg,cassava,cassava_mosaic
+T0988,Cassava/mosaic/mosaic250_.jpg,cassava,cassava_mosaic
+T0989,Cassava/mosaic/mosaic257_.jpg,cassava,cassava_mosaic
+T0990,Cassava/mosaic/mosaic258_.jpg,cassava,cassava_mosaic
+T0991,Cassava/mosaic/mosaic260_.jpg,cassava,cassava_mosaic
+T0992,Cassava/mosaic/mosaic262_.jpg,cassava,cassava_mosaic
+T0993,Cassava/mosaic/mosaic264_.jpg,cassava,cassava_mosaic
+T0994,Cassava/mosaic/mosaic268_.jpg,cassava,cassava_mosaic
+T0995,Cassava/mosaic/mosaic293_.jpg,cassava,cassava_mosaic
+T0996,Cassava/mosaic/mosaic30_.jpg,cassava,cassava_mosaic
+T0997,Cassava/mosaic/mosaic314_.jpg,cassava,cassava_mosaic
+T0998,Cassava/mosaic/mosaic320_.jpg,cassava,cassava_mosaic
+T0999,Cassava/mosaic/mosaic321_.jpg,cassava,cassava_mosaic
+T1000,Cassava/mosaic/mosaic351_.jpg,cassava,cassava_mosaic
+T1001,Cassava/mosaic/mosaic356_.jpg,cassava,cassava_mosaic
+T1002,Cassava/mosaic/mosaic360_.jpg,cassava,cassava_mosaic
+T1003,Cassava/mosaic/mosaic364_.jpg,cassava,cassava_mosaic
+T1004,Cassava/mosaic/mosaic36_.jpg,cassava,cassava_mosaic
+T1005,Cassava/mosaic/mosaic373_.jpg,cassava,cassava_mosaic
+T1006,Cassava/mosaic/mosaic379_.jpg,cassava,cassava_mosaic
+T1007,Cassava/mosaic/mosaic37_.jpg,cassava,cassava_mosaic
+T1008,Cassava/mosaic/mosaic386_.jpg,cassava,cassava_mosaic
+T1009,Cassava/mosaic/mosaic388_.jpg,cassava,cassava_mosaic
+T1010,Cassava/mosaic/mosaic390_.jpg,cassava,cassava_mosaic
+T1011,Cassava/mosaic/mosaic391_.jpg,cassava,cassava_mosaic
+T1012,Cassava/mosaic/mosaic397_.jpg,cassava,cassava_mosaic
+T1013,Cassava/mosaic/mosaic400_.jpg,cassava,cassava_mosaic
+T1014,Cassava/mosaic/mosaic405_.jpg,cassava,cassava_mosaic
+T1015,Cassava/mosaic/mosaic409_.jpg,cassava,cassava_mosaic
+T1016,Cassava/mosaic/mosaic415_.jpg,cassava,cassava_mosaic
+T1017,Cassava/mosaic/mosaic416_.jpg,cassava,cassava_mosaic
+T1018,Cassava/mosaic/mosaic417_.jpg,cassava,cassava_mosaic
+T1019,Cassava/mosaic/mosaic419_.jpg,cassava,cassava_mosaic
+T1020,Cassava/mosaic/mosaic41_.jpg,cassava,cassava_mosaic
+T1021,Cassava/mosaic/mosaic425_.jpg,cassava,cassava_mosaic
+T1022,Cassava/mosaic/mosaic430_.jpg,cassava,cassava_mosaic
+T1023,Cassava/mosaic/mosaic432_.jpg,cassava,cassava_mosaic
+T1024,Cassava/mosaic/mosaic436_.jpg,cassava,cassava_mosaic
+T1025,Cassava/mosaic/mosaic439_.jpg,cassava,cassava_mosaic
+T1026,Cassava/mosaic/mosaic445_.jpg,cassava,cassava_mosaic
+T1027,Cassava/mosaic/mosaic447_.jpg,cassava,cassava_mosaic
+T1028,Cassava/mosaic/mosaic461_.jpg,cassava,cassava_mosaic
+T1029,Cassava/mosaic/mosaic462_.jpg,cassava,cassava_mosaic
+T1030,Cassava/mosaic/mosaic463_.jpg,cassava,cassava_mosaic
+T1031,Cassava/mosaic/mosaic466_.jpg,cassava,cassava_mosaic
+T1032,Cassava/mosaic/mosaic477_.jpg,cassava,cassava_mosaic
+T1033,Cassava/mosaic/mosaic482_.jpg,cassava,cassava_mosaic
+T1034,Cassava/mosaic/mosaic492_.jpg,cassava,cassava_mosaic
+T1035,Cassava/mosaic/mosaic502_.jpg,cassava,cassava_mosaic
+T1036,Cassava/mosaic/mosaic509_.jpg,cassava,cassava_mosaic
+T1037,Cassava/mosaic/mosaic523_.jpg,cassava,cassava_mosaic
+T1038,Cassava/mosaic/mosaic533_.jpg,cassava,cassava_mosaic
+T1039,Cassava/mosaic/mosaic535_.jpg,cassava,cassava_mosaic
+T1040,Cassava/mosaic/mosaic54_.jpg,cassava,cassava_mosaic
+T1041,Cassava/mosaic/mosaic550_.jpg,cassava,cassava_mosaic
+T1042,Cassava/mosaic/mosaic553_.jpg,cassava,cassava_mosaic
+T1043,Cassava/mosaic/mosaic555_.jpg,cassava,cassava_mosaic
+T1044,Cassava/mosaic/mosaic59_.jpg,cassava,cassava_mosaic
+T1045,Cassava/mosaic/mosaic630_.jpg,cassava,cassava_mosaic
+T1046,Cassava/mosaic/mosaic649_.jpg,cassava,cassava_mosaic
+T1047,Cassava/mosaic/mosaic64_.jpg,cassava,cassava_mosaic
+T1048,Cassava/mosaic/mosaic661_.jpg,cassava,cassava_mosaic
+T1049,Cassava/mosaic/mosaic666_.jpg,cassava,cassava_mosaic
+T1050,Cassava/mosaic/mosaic679_.jpg,cassava,cassava_mosaic
+T1051,Cassava/mosaic/mosaic683_.jpg,cassava,cassava_mosaic
+T1052,Cassava/mosaic/mosaic685_.jpg,cassava,cassava_mosaic
+T1053,Cassava/mosaic/mosaic689_.jpg,cassava,cassava_mosaic
+T1054,Cassava/mosaic/mosaic697_.jpg,cassava,cassava_mosaic
+T1055,Cassava/mosaic/mosaic709_.jpg,cassava,cassava_mosaic
+T1056,Cassava/mosaic/mosaic748_.jpg,cassava,cassava_mosaic
+T1057,Cassava/mosaic/mosaic75_.jpg,cassava,cassava_mosaic
+T1058,Cassava/mosaic/mosaic769_.jpg,cassava,cassava_mosaic
+T1059,Cassava/mosaic/mosaic772_.jpg,cassava,cassava_mosaic
+T1060,Cassava/mosaic/mosaic774_.jpg,cassava,cassava_mosaic
+T1061,Cassava/mosaic/mosaic791_.jpg,cassava,cassava_mosaic
+T1062,Cassava/mosaic/mosaic798_.jpg,cassava,cassava_mosaic
+T1063,Cassava/mosaic/mosaic826_.jpg,cassava,cassava_mosaic
+T1064,Cassava/mosaic/mosaic844_.jpg,cassava,cassava_mosaic
+T1065,Cassava/mosaic/mosaic847_.jpg,cassava,cassava_mosaic
+T1066,Cassava/mosaic/mosaic848_.jpg,cassava,cassava_mosaic
+T1067,Cassava/mosaic/mosaic861_.jpg,cassava,cassava_mosaic
+T1068,Cassava/mosaic/mosaic862_.jpg,cassava,cassava_mosaic
+T1069,Cassava/mosaic/mosaic872_.jpg,cassava,cassava_mosaic
+T1070,Cassava/mosaic/mosaic877_.jpg,cassava,cassava_mosaic
+T1071,Cassava/mosaic/mosaic883_.jpg,cassava,cassava_mosaic
+T1072,Cassava/mosaic/mosaic891_.jpg,cassava,cassava_mosaic
+T1073,Cassava/mosaic/mosaic893_.jpg,cassava,cassava_mosaic
+T1074,Cassava/mosaic/mosaic901_.jpg,cassava,cassava_mosaic
+T1075,Cassava/mosaic/mosaic903_.jpg,cassava,cassava_mosaic
+T1076,Cassava/mosaic/mosaic916_.jpg,cassava,cassava_mosaic
+T1077,Cassava/mosaic/mosaic92_.jpg,cassava,cassava_mosaic
+T1078,Cassava/mosaic/mosaic931_.jpg,cassava,cassava_mosaic
+T1079,Cassava/mosaic/mosaic936_.jpg,cassava,cassava_mosaic
+T1080,Cassava/mosaic/mosaic941_.jpg,cassava,cassava_mosaic
+T1081,Cassava/mosaic/mosaic942_.jpg,cassava,cassava_mosaic
+T1082,Cassava/mosaic/mosaic957_.jpg,cassava,cassava_mosaic
+T1083,Cassava/mosaic/mosaic967_.jpg,cassava,cassava_mosaic
+T1084,Cassava/mosaic/mosaic972_.jpg,cassava,cassava_mosaic
+T1085,Cassava/mosaic/mosaic97_.jpg,cassava,cassava_mosaic
+T1086,Cassava/mosaic/mosaic98_.jpg,cassava,cassava_mosaic
+T1087,Cassava/mosaic/mosaic996_.jpg,cassava,cassava_mosaic
+T1088,Maize/fall armyworm/fall armyworm105_.jpg,maize,maize_fall_armyworm
+T1089,Maize/fall armyworm/fall armyworm106_.jpg,maize,maize_fall_armyworm
+T1090,Maize/fall armyworm/fall armyworm108_.jpg,maize,maize_fall_armyworm
+T1091,Maize/fall armyworm/fall armyworm109_.jpg,maize,maize_fall_armyworm
+T1092,Maize/fall armyworm/fall armyworm130_.jpg,maize,maize_fall_armyworm
+T1093,Maize/fall armyworm/fall armyworm133_.jpg,maize,maize_fall_armyworm
+T1094,Maize/fall armyworm/fall armyworm13_.jpg,maize,maize_fall_armyworm
+T1095,Maize/fall armyworm/fall armyworm140_.jpg,maize,maize_fall_armyworm
+T1096,Maize/fall armyworm/fall armyworm14_.jpg,maize,maize_fall_armyworm
+T1097,Maize/fall armyworm/fall armyworm157_.jpg,maize,maize_fall_armyworm
+T1098,Maize/fall armyworm/fall armyworm170_.jpg,maize,maize_fall_armyworm
+T1099,Maize/fall armyworm/fall armyworm176_.jpg,maize,maize_fall_armyworm
+T1100,Maize/fall armyworm/fall armyworm177_.jpg,maize,maize_fall_armyworm
+T1101,Maize/fall armyworm/fall armyworm183_.jpg,maize,maize_fall_armyworm
+T1102,Maize/fall armyworm/fall armyworm198_.jpg,maize,maize_fall_armyworm
+T1103,Maize/fall armyworm/fall armyworm203_.jpg,maize,maize_fall_armyworm
+T1104,Maize/fall armyworm/fall armyworm213_.jpg,maize,maize_fall_armyworm
+T1105,Maize/fall armyworm/fall armyworm217_.jpg,maize,maize_fall_armyworm
+T1106,Maize/fall armyworm/fall armyworm224_.jpg,maize,maize_fall_armyworm
+T1107,Maize/fall armyworm/fall armyworm232_.jpg,maize,maize_fall_armyworm
+T1108,Maize/fall armyworm/fall armyworm234_.jpg,maize,maize_fall_armyworm
+T1109,Maize/fall armyworm/fall armyworm238_.jpg,maize,maize_fall_armyworm
+T1110,Maize/fall armyworm/fall armyworm247_.jpg,maize,maize_fall_armyworm
+T1111,Maize/fall armyworm/fall armyworm250_.jpg,maize,maize_fall_armyworm
+T1112,Maize/fall armyworm/fall armyworm251_.jpg,maize,maize_fall_armyworm
+T1113,Maize/fall armyworm/fall armyworm261_.jpg,maize,maize_fall_armyworm
+T1114,Maize/fall armyworm/fall armyworm269_.jpg,maize,maize_fall_armyworm
+T1115,Maize/fall armyworm/fall armyworm271_.jpg,maize,maize_fall_armyworm
+T1116,Maize/fall armyworm/fall armyworm273_.jpg,maize,maize_fall_armyworm
+T1117,Maize/fall armyworm/fall armyworm276_.jpg,maize,maize_fall_armyworm
+T1118,Maize/fall armyworm/fall armyworm277_.jpg,maize,maize_fall_armyworm
+T1119,Maize/fall armyworm/fall armyworm27_.jpg,maize,maize_fall_armyworm
+T1120,Maize/fall armyworm/fall armyworm29_.jpg,maize,maize_fall_armyworm
+T1121,Maize/fall armyworm/fall armyworm36_.jpg,maize,maize_fall_armyworm
+T1122,Maize/fall armyworm/fall armyworm37_.jpg,maize,maize_fall_armyworm
+T1123,Maize/fall armyworm/fall armyworm38_.jpg,maize,maize_fall_armyworm
+T1124,Maize/fall armyworm/fall armyworm43_.jpg,maize,maize_fall_armyworm
+T1125,Maize/fall armyworm/fall armyworm44_.jpg,maize,maize_fall_armyworm
+T1126,Maize/fall armyworm/fall armyworm5_.jpg,maize,maize_fall_armyworm
+T1127,Maize/fall armyworm/fall armyworm6_.jpg,maize,maize_fall_armyworm
+T1128,Maize/fall armyworm/fall armyworm7_.jpg,maize,maize_fall_armyworm
+T1129,Maize/fall armyworm/fall armyworm88_.jpg,maize,maize_fall_armyworm
+T1130,Maize/grasshoper/grasshoper102_.jpg,maize,maize_grasshopper
+T1131,Maize/grasshoper/grasshoper109_.jpg,maize,maize_grasshopper
+T1132,Maize/grasshoper/grasshoper136_.jpg,maize,maize_grasshopper
+T1133,Maize/grasshoper/grasshoper137_.jpg,maize,maize_grasshopper
+T1134,Maize/grasshoper/grasshoper13_.jpg,maize,maize_grasshopper
+T1135,Maize/grasshoper/grasshoper142_.jpg,maize,maize_grasshopper
+T1136,Maize/grasshoper/grasshoper147_.jpg,maize,maize_grasshopper
+T1137,Maize/grasshoper/grasshoper148_.jpg,maize,maize_grasshopper
+T1138,Maize/grasshoper/grasshoper152_.jpg,maize,maize_grasshopper
+T1139,Maize/grasshoper/grasshoper164_.jpg,maize,maize_grasshopper
+T1140,Maize/grasshoper/grasshoper166_.jpg,maize,maize_grasshopper
+T1141,Maize/grasshoper/grasshoper16_.jpg,maize,maize_grasshopper
+T1142,Maize/grasshoper/grasshoper17_.jpg,maize,maize_grasshopper
+T1143,Maize/grasshoper/grasshoper183_.jpg,maize,maize_grasshopper
+T1144,Maize/grasshoper/grasshoper184_.jpg,maize,maize_grasshopper
+T1145,Maize/grasshoper/grasshoper198_.jpg,maize,maize_grasshopper
+T1146,Maize/grasshoper/grasshoper201_.jpg,maize,maize_grasshopper
+T1147,Maize/grasshoper/grasshoper204_.jpg,maize,maize_grasshopper
+T1148,Maize/grasshoper/grasshoper206_.jpg,maize,maize_grasshopper
+T1149,Maize/grasshoper/grasshoper207_.jpg,maize,maize_grasshopper
+T1150,Maize/grasshoper/grasshoper215_.jpg,maize,maize_grasshopper
+T1151,Maize/grasshoper/grasshoper217_.jpg,maize,maize_grasshopper
+T1152,Maize/grasshoper/grasshoper221_.jpg,maize,maize_grasshopper
+T1153,Maize/grasshoper/grasshoper229_.jpg,maize,maize_grasshopper
+T1154,Maize/grasshoper/grasshoper231_.jpg,maize,maize_grasshopper
+T1155,Maize/grasshoper/grasshoper239_.jpg,maize,maize_grasshopper
+T1156,Maize/grasshoper/grasshoper24_.jpg,maize,maize_grasshopper
+T1157,Maize/grasshoper/grasshoper253_.jpg,maize,maize_grasshopper
+T1158,Maize/grasshoper/grasshoper263_.jpg,maize,maize_grasshopper
+T1159,Maize/grasshoper/grasshoper264_.jpg,maize,maize_grasshopper
+T1160,Maize/grasshoper/grasshoper270_.jpg,maize,maize_grasshopper
+T1161,Maize/grasshoper/grasshoper272_.jpg,maize,maize_grasshopper
+T1162,Maize/grasshoper/grasshoper285_.jpg,maize,maize_grasshopper
+T1163,Maize/grasshoper/grasshoper28_.jpg,maize,maize_grasshopper
+T1164,Maize/grasshoper/grasshoper303_.jpg,maize,maize_grasshopper
+T1165,Maize/grasshoper/grasshoper313_.jpg,maize,maize_grasshopper
+T1166,Maize/grasshoper/grasshoper315_.jpg,maize,maize_grasshopper
+T1167,Maize/grasshoper/grasshoper317_.jpg,maize,maize_grasshopper
+T1168,Maize/grasshoper/grasshoper319_.jpg,maize,maize_grasshopper
+T1169,Maize/grasshoper/grasshoper334_.jpg,maize,maize_grasshopper
+T1170,Maize/grasshoper/grasshoper335_.jpg,maize,maize_grasshopper
+T1171,Maize/grasshoper/grasshoper337_.jpg,maize,maize_grasshopper
+T1172,Maize/grasshoper/grasshoper338_.jpg,maize,maize_grasshopper
+T1173,Maize/grasshoper/grasshoper343_.jpg,maize,maize_grasshopper
+T1174,Maize/grasshoper/grasshoper346_.jpg,maize,maize_grasshopper
+T1175,Maize/grasshoper/grasshoper355_.jpg,maize,maize_grasshopper
+T1176,Maize/grasshoper/grasshoper363_.jpg,maize,maize_grasshopper
+T1177,Maize/grasshoper/grasshoper383_.jpg,maize,maize_grasshopper
+T1178,Maize/grasshoper/grasshoper386_.jpg,maize,maize_grasshopper
+T1179,Maize/grasshoper/grasshoper395_.jpg,maize,maize_grasshopper
+T1180,Maize/grasshoper/grasshoper397_.jpg,maize,maize_grasshopper
+T1181,Maize/grasshoper/grasshoper416_.jpg,maize,maize_grasshopper
+T1182,Maize/grasshoper/grasshoper417_.jpg,maize,maize_grasshopper
+T1183,Maize/grasshoper/grasshoper419_.jpg,maize,maize_grasshopper
+T1184,Maize/grasshoper/grasshoper420_.jpg,maize,maize_grasshopper
+T1185,Maize/grasshoper/grasshoper422_.jpg,maize,maize_grasshopper
+T1186,Maize/grasshoper/grasshoper433_.jpg,maize,maize_grasshopper
+T1187,Maize/grasshoper/grasshoper438_.jpg,maize,maize_grasshopper
+T1188,Maize/grasshoper/grasshoper439_.jpg,maize,maize_grasshopper
+T1189,Maize/grasshoper/grasshoper43_.jpg,maize,maize_grasshopper
+T1190,Maize/grasshoper/grasshoper451_.jpg,maize,maize_grasshopper
+T1191,Maize/grasshoper/grasshoper481_.jpg,maize,maize_grasshopper
+T1192,Maize/grasshoper/grasshoper496_.jpg,maize,maize_grasshopper
+T1193,Maize/grasshoper/grasshoper498_.jpg,maize,maize_grasshopper
+T1194,Maize/grasshoper/grasshoper499_.jpg,maize,maize_grasshopper
+T1195,Maize/grasshoper/grasshoper502_.jpg,maize,maize_grasshopper
+T1196,Maize/grasshoper/grasshoper510_.jpg,maize,maize_grasshopper
+T1197,Maize/grasshoper/grasshoper518_.jpg,maize,maize_grasshopper
+T1198,Maize/grasshoper/grasshoper520_.jpg,maize,maize_grasshopper
+T1199,Maize/grasshoper/grasshoper527_.jpg,maize,maize_grasshopper
+T1200,Maize/grasshoper/grasshoper533_.jpg,maize,maize_grasshopper
+T1201,Maize/grasshoper/grasshoper540_.jpg,maize,maize_grasshopper
+T1202,Maize/grasshoper/grasshoper546_.jpg,maize,maize_grasshopper
+T1203,Maize/grasshoper/grasshoper549_.jpg,maize,maize_grasshopper
+T1204,Maize/grasshoper/grasshoper54_.jpg,maize,maize_grasshopper
+T1205,Maize/grasshoper/grasshoper555_.jpg,maize,maize_grasshopper
+T1206,Maize/grasshoper/grasshoper568_.jpg,maize,maize_grasshopper
+T1207,Maize/grasshoper/grasshoper569_.jpg,maize,maize_grasshopper
+T1208,Maize/grasshoper/grasshoper574_.jpg,maize,maize_grasshopper
+T1209,Maize/grasshoper/grasshoper576_.jpg,maize,maize_grasshopper
+T1210,Maize/grasshoper/grasshoper583_.jpg,maize,maize_grasshopper
+T1211,Maize/grasshoper/grasshoper584_.jpg,maize,maize_grasshopper
+T1212,Maize/grasshoper/grasshoper610_.jpg,maize,maize_grasshopper
+T1213,Maize/grasshoper/grasshoper626_.jpg,maize,maize_grasshopper
+T1214,Maize/grasshoper/grasshoper629_.jpg,maize,maize_grasshopper
+T1215,Maize/grasshoper/grasshoper631_.jpg,maize,maize_grasshopper
+T1216,Maize/grasshoper/grasshoper632_.jpg,maize,maize_grasshopper
+T1217,Maize/grasshoper/grasshoper634_.jpg,maize,maize_grasshopper
+T1218,Maize/grasshoper/grasshoper638_.jpg,maize,maize_grasshopper
+T1219,Maize/grasshoper/grasshoper640_.jpg,maize,maize_grasshopper
+T1220,Maize/grasshoper/grasshoper645_.jpg,maize,maize_grasshopper
+T1221,Maize/grasshoper/grasshoper661_.jpg,maize,maize_grasshopper
+T1222,Maize/grasshoper/grasshoper663_.jpg,maize,maize_grasshopper
+T1223,Maize/grasshoper/grasshoper670_.jpg,maize,maize_grasshopper
+T1224,Maize/grasshoper/grasshoper672_.jpg,maize,maize_grasshopper
+T1225,Maize/grasshoper/grasshoper68_.jpg,maize,maize_grasshopper
+T1226,Maize/grasshoper/grasshoper69_.jpg,maize,maize_grasshopper
+T1227,Maize/grasshoper/grasshoper90_.jpg,maize,maize_grasshopper
+T1228,Maize/grasshoper/grasshoper93_.jpg,maize,maize_grasshopper
+T1229,Maize/grasshoper/grasshoper98_.jpg,maize,maize_grasshopper
+T1230,Maize/healthy/healthy122_.jpg,maize,maize_healthy
+T1231,Maize/healthy/healthy125_.jpg,maize,maize_healthy
+T1232,Maize/healthy/healthy126_.jpg,maize,maize_healthy
+T1233,Maize/healthy/healthy128_.jpg,maize,maize_healthy
+T1234,Maize/healthy/healthy137_.jpg,maize,maize_healthy
+T1235,Maize/healthy/healthy158_.jpg,maize,maize_healthy
+T1236,Maize/healthy/healthy160_.jpg,maize,maize_healthy
+T1237,Maize/healthy/healthy16_.jpg,maize,maize_healthy
+T1238,Maize/healthy/healthy181_.jpg,maize,maize_healthy
+T1239,Maize/healthy/healthy182_.jpg,maize,maize_healthy
+T1240,Maize/healthy/healthy185_.jpg,maize,maize_healthy
+T1241,Maize/healthy/healthy186_.jpg,maize,maize_healthy
+T1242,Maize/healthy/healthy191_.jpg,maize,maize_healthy
+T1243,Maize/healthy/healthy192_.jpg,maize,maize_healthy
+T1244,Maize/healthy/healthy198_.jpg,maize,maize_healthy
+T1245,Maize/healthy/healthy206_.jpg,maize,maize_healthy
+T1246,Maize/healthy/healthy2_.jpg,maize,maize_healthy
+T1247,Maize/healthy/healthy37_.jpg,maize,maize_healthy
+T1248,Maize/healthy/healthy43_.jpg,maize,maize_healthy
+T1249,Maize/healthy/healthy46_.jpg,maize,maize_healthy
+T1250,Maize/healthy/healthy4_.jpg,maize,maize_healthy
+T1251,Maize/healthy/healthy51_.jpg,maize,maize_healthy
+T1252,Maize/healthy/healthy57_.jpg,maize,maize_healthy
+T1253,Maize/healthy/healthy61_.jpg,maize,maize_healthy
+T1254,Maize/healthy/healthy64_.jpg,maize,maize_healthy
+T1255,Maize/healthy/healthy70_.jpg,maize,maize_healthy
+T1256,Maize/healthy/healthy71_.jpg,maize,maize_healthy
+T1257,Maize/healthy/healthy73_.jpg,maize,maize_healthy
+T1258,Maize/healthy/healthy91_.jpg,maize,maize_healthy
+T1259,Maize/healthy/healthy9_.jpg,maize,maize_healthy
+T1260,Maize/leaf beetle/leaf beetle106_.jpg,maize,maize_leaf_beetle
+T1261,Maize/leaf beetle/leaf beetle110_.jpg,maize,maize_leaf_beetle
+T1262,Maize/leaf beetle/leaf beetle121_.jpg,maize,maize_leaf_beetle
+T1263,Maize/leaf beetle/leaf beetle122_.jpg,maize,maize_leaf_beetle
+T1264,Maize/leaf beetle/leaf beetle137_.jpg,maize,maize_leaf_beetle
+T1265,Maize/leaf beetle/leaf beetle148_.jpg,maize,maize_leaf_beetle
+T1266,Maize/leaf beetle/leaf beetle152_.jpg,maize,maize_leaf_beetle
+T1267,Maize/leaf beetle/leaf beetle153_.jpg,maize,maize_leaf_beetle
+T1268,Maize/leaf beetle/leaf beetle162_.jpg,maize,maize_leaf_beetle
+T1269,Maize/leaf beetle/leaf beetle167_.jpg,maize,maize_leaf_beetle
+T1270,Maize/leaf beetle/leaf beetle168_.jpg,maize,maize_leaf_beetle
+T1271,Maize/leaf beetle/leaf beetle170_.jpg,maize,maize_leaf_beetle
+T1272,Maize/leaf beetle/leaf beetle176_.jpg,maize,maize_leaf_beetle
+T1273,Maize/leaf beetle/leaf beetle183_.jpg,maize,maize_leaf_beetle
+T1274,Maize/leaf beetle/leaf beetle190_.jpg,maize,maize_leaf_beetle
+T1275,Maize/leaf beetle/leaf beetle193_.jpg,maize,maize_leaf_beetle
+T1276,Maize/leaf beetle/leaf beetle199_.jpg,maize,maize_leaf_beetle
+T1277,Maize/leaf beetle/leaf beetle201_.jpg,maize,maize_leaf_beetle
+T1278,Maize/leaf beetle/leaf beetle204_.jpg,maize,maize_leaf_beetle
+T1279,Maize/leaf beetle/leaf beetle205_.jpg,maize,maize_leaf_beetle
+T1280,Maize/leaf beetle/leaf beetle210_.jpg,maize,maize_leaf_beetle
+T1281,Maize/leaf beetle/leaf beetle214_.jpg,maize,maize_leaf_beetle
+T1282,Maize/leaf beetle/leaf beetle227_.jpg,maize,maize_leaf_beetle
+T1283,Maize/leaf beetle/leaf beetle236_.jpg,maize,maize_leaf_beetle
+T1284,Maize/leaf beetle/leaf beetle238_.jpg,maize,maize_leaf_beetle
+T1285,Maize/leaf beetle/leaf beetle244_.jpg,maize,maize_leaf_beetle
+T1286,Maize/leaf beetle/leaf beetle247_.jpg,maize,maize_leaf_beetle
+T1287,Maize/leaf beetle/leaf beetle254_.jpg,maize,maize_leaf_beetle
+T1288,Maize/leaf beetle/leaf beetle273_.jpg,maize,maize_leaf_beetle
+T1289,Maize/leaf beetle/leaf beetle276_.jpg,maize,maize_leaf_beetle
+T1290,Maize/leaf beetle/leaf beetle277_.jpg,maize,maize_leaf_beetle
+T1291,Maize/leaf beetle/leaf beetle291_.jpg,maize,maize_leaf_beetle
+T1292,Maize/leaf beetle/leaf beetle295_.jpg,maize,maize_leaf_beetle
+T1293,Maize/leaf beetle/leaf beetle296_.jpg,maize,maize_leaf_beetle
+T1294,Maize/leaf beetle/leaf beetle299_.jpg,maize,maize_leaf_beetle
+T1295,Maize/leaf beetle/leaf beetle301_.jpg,maize,maize_leaf_beetle
+T1296,Maize/leaf beetle/leaf beetle305_.jpg,maize,maize_leaf_beetle
+T1297,Maize/leaf beetle/leaf beetle309_.jpg,maize,maize_leaf_beetle
+T1298,Maize/leaf beetle/leaf beetle310_.jpg,maize,maize_leaf_beetle
+T1299,Maize/leaf beetle/leaf beetle317_.jpg,maize,maize_leaf_beetle
+T1300,Maize/leaf beetle/leaf beetle321_.jpg,maize,maize_leaf_beetle
+T1301,Maize/leaf beetle/leaf beetle325_.jpg,maize,maize_leaf_beetle
+T1302,Maize/leaf beetle/leaf beetle33_.jpg,maize,maize_leaf_beetle
+T1303,Maize/leaf beetle/leaf beetle340_.jpg,maize,maize_leaf_beetle
+T1304,Maize/leaf beetle/leaf beetle342_.jpg,maize,maize_leaf_beetle
+T1305,Maize/leaf beetle/leaf beetle352_.jpg,maize,maize_leaf_beetle
+T1306,Maize/leaf beetle/leaf beetle362_.jpg,maize,maize_leaf_beetle
+T1307,Maize/leaf beetle/leaf beetle367_.jpg,maize,maize_leaf_beetle
+T1308,Maize/leaf beetle/leaf beetle381_.jpg,maize,maize_leaf_beetle
+T1309,Maize/leaf beetle/leaf beetle382_.jpg,maize,maize_leaf_beetle
+T1310,Maize/leaf beetle/leaf beetle386_.jpg,maize,maize_leaf_beetle
+T1311,Maize/leaf beetle/leaf beetle396_.jpg,maize,maize_leaf_beetle
+T1312,Maize/leaf beetle/leaf beetle397_.jpg,maize,maize_leaf_beetle
+T1313,Maize/leaf beetle/leaf beetle3_.jpg,maize,maize_leaf_beetle
+T1314,Maize/leaf beetle/leaf beetle427_.jpg,maize,maize_leaf_beetle
+T1315,Maize/leaf beetle/leaf beetle435_.jpg,maize,maize_leaf_beetle
+T1316,Maize/leaf beetle/leaf beetle436_.jpg,maize,maize_leaf_beetle
+T1317,Maize/leaf beetle/leaf beetle438_.jpg,maize,maize_leaf_beetle
+T1318,Maize/leaf beetle/leaf beetle439_.jpg,maize,maize_leaf_beetle
+T1319,Maize/leaf beetle/leaf beetle442_.jpg,maize,maize_leaf_beetle
+T1320,Maize/leaf beetle/leaf beetle443_.jpg,maize,maize_leaf_beetle
+T1321,Maize/leaf beetle/leaf beetle466_.jpg,maize,maize_leaf_beetle
+T1322,Maize/leaf beetle/leaf beetle46_.jpg,maize,maize_leaf_beetle
+T1323,Maize/leaf beetle/leaf beetle473_.jpg,maize,maize_leaf_beetle
+T1324,Maize/leaf beetle/leaf beetle474_.jpg,maize,maize_leaf_beetle
+T1325,Maize/leaf beetle/leaf beetle479_.jpg,maize,maize_leaf_beetle
+T1326,Maize/leaf beetle/leaf beetle482_.jpg,maize,maize_leaf_beetle
+T1327,Maize/leaf beetle/leaf beetle484_.jpg,maize,maize_leaf_beetle
+T1328,Maize/leaf beetle/leaf beetle485_.jpg,maize,maize_leaf_beetle
+T1329,Maize/leaf beetle/leaf beetle492_.jpg,maize,maize_leaf_beetle
+T1330,Maize/leaf beetle/leaf beetle496_.jpg,maize,maize_leaf_beetle
+T1331,Maize/leaf beetle/leaf beetle503_.jpg,maize,maize_leaf_beetle
+T1332,Maize/leaf beetle/leaf beetle505_.jpg,maize,maize_leaf_beetle
+T1333,Maize/leaf beetle/leaf beetle507_.jpg,maize,maize_leaf_beetle
+T1334,Maize/leaf beetle/leaf beetle508_.jpg,maize,maize_leaf_beetle
+T1335,Maize/leaf beetle/leaf beetle510_.jpg,maize,maize_leaf_beetle
+T1336,Maize/leaf beetle/leaf beetle51_.jpg,maize,maize_leaf_beetle
+T1337,Maize/leaf beetle/leaf beetle526_.jpg,maize,maize_leaf_beetle
+T1338,Maize/leaf beetle/leaf beetle527_.jpg,maize,maize_leaf_beetle
+T1339,Maize/leaf beetle/leaf beetle530_.jpg,maize,maize_leaf_beetle
+T1340,Maize/leaf beetle/leaf beetle542_.jpg,maize,maize_leaf_beetle
+T1341,Maize/leaf beetle/leaf beetle557_.jpg,maize,maize_leaf_beetle
+T1342,Maize/leaf beetle/leaf beetle562_.jpg,maize,maize_leaf_beetle
+T1343,Maize/leaf beetle/leaf beetle564_.jpg,maize,maize_leaf_beetle
+T1344,Maize/leaf beetle/leaf beetle566_.jpg,maize,maize_leaf_beetle
+T1345,Maize/leaf beetle/leaf beetle568_.jpg,maize,maize_leaf_beetle
+T1346,Maize/leaf beetle/leaf beetle571_.jpg,maize,maize_leaf_beetle
+T1347,Maize/leaf beetle/leaf beetle579_.jpg,maize,maize_leaf_beetle
+T1348,Maize/leaf beetle/leaf beetle587_.jpg,maize,maize_leaf_beetle
+T1349,Maize/leaf beetle/leaf beetle598_.jpg,maize,maize_leaf_beetle
+T1350,Maize/leaf beetle/leaf beetle600_.jpg,maize,maize_leaf_beetle
+T1351,Maize/leaf beetle/leaf beetle616_.jpg,maize,maize_leaf_beetle
+T1352,Maize/leaf beetle/leaf beetle622_.jpg,maize,maize_leaf_beetle
+T1353,Maize/leaf beetle/leaf beetle643_.jpg,maize,maize_leaf_beetle
+T1354,Maize/leaf beetle/leaf beetle645_.jpg,maize,maize_leaf_beetle
+T1355,Maize/leaf beetle/leaf beetle651_.jpg,maize,maize_leaf_beetle
+T1356,Maize/leaf beetle/leaf beetle654_.jpg,maize,maize_leaf_beetle
+T1357,Maize/leaf beetle/leaf beetle663_.jpg,maize,maize_leaf_beetle
+T1358,Maize/leaf beetle/leaf beetle664_.jpg,maize,maize_leaf_beetle
+T1359,Maize/leaf beetle/leaf beetle699_.jpg,maize,maize_leaf_beetle
+T1360,Maize/leaf beetle/leaf beetle69_.jpg,maize,maize_leaf_beetle
+T1361,Maize/leaf beetle/leaf beetle703_.jpg,maize,maize_leaf_beetle
+T1362,Maize/leaf beetle/leaf beetle70_.jpg,maize,maize_leaf_beetle
+T1363,Maize/leaf beetle/leaf beetle713_.jpg,maize,maize_leaf_beetle
+T1364,Maize/leaf beetle/leaf beetle716_.jpg,maize,maize_leaf_beetle
+T1365,Maize/leaf beetle/leaf beetle719_.jpg,maize,maize_leaf_beetle
+T1366,Maize/leaf beetle/leaf beetle727_.jpg,maize,maize_leaf_beetle
+T1367,Maize/leaf beetle/leaf beetle733_.jpg,maize,maize_leaf_beetle
+T1368,Maize/leaf beetle/leaf beetle736_.jpg,maize,maize_leaf_beetle
+T1369,Maize/leaf beetle/leaf beetle755_.jpg,maize,maize_leaf_beetle
+T1370,Maize/leaf beetle/leaf beetle778_.jpg,maize,maize_leaf_beetle
+T1371,Maize/leaf beetle/leaf beetle781_.jpg,maize,maize_leaf_beetle
+T1372,Maize/leaf beetle/leaf beetle782_.jpg,maize,maize_leaf_beetle
+T1373,Maize/leaf beetle/leaf beetle793_.jpg,maize,maize_leaf_beetle
+T1374,Maize/leaf beetle/leaf beetle79_.jpg,maize,maize_leaf_beetle
+T1375,Maize/leaf beetle/leaf beetle805_.jpg,maize,maize_leaf_beetle
+T1376,Maize/leaf beetle/leaf beetle807_.jpg,maize,maize_leaf_beetle
+T1377,Maize/leaf beetle/leaf beetle808_.jpg,maize,maize_leaf_beetle
+T1378,Maize/leaf beetle/leaf beetle818_.jpg,maize,maize_leaf_beetle
+T1379,Maize/leaf beetle/leaf beetle823_.jpg,maize,maize_leaf_beetle
+T1380,Maize/leaf beetle/leaf beetle831_.jpg,maize,maize_leaf_beetle
+T1381,Maize/leaf beetle/leaf beetle834_.jpg,maize,maize_leaf_beetle
+T1382,Maize/leaf beetle/leaf beetle842_.jpg,maize,maize_leaf_beetle
+T1383,Maize/leaf beetle/leaf beetle845_.jpg,maize,maize_leaf_beetle
+T1384,Maize/leaf beetle/leaf beetle849_.jpg,maize,maize_leaf_beetle
+T1385,Maize/leaf beetle/leaf beetle85_.jpg,maize,maize_leaf_beetle
+T1386,Maize/leaf beetle/leaf beetle863_.jpg,maize,maize_leaf_beetle
+T1387,Maize/leaf beetle/leaf beetle868_.jpg,maize,maize_leaf_beetle
+T1388,Maize/leaf beetle/leaf beetle870_.jpg,maize,maize_leaf_beetle
+T1389,Maize/leaf beetle/leaf beetle873_.jpg,maize,maize_leaf_beetle
+T1390,Maize/leaf beetle/leaf beetle876_.jpg,maize,maize_leaf_beetle
+T1391,Maize/leaf beetle/leaf beetle878_.jpg,maize,maize_leaf_beetle
+T1392,Maize/leaf beetle/leaf beetle890_.jpg,maize,maize_leaf_beetle
+T1393,Maize/leaf beetle/leaf beetle894_.jpg,maize,maize_leaf_beetle
+T1394,Maize/leaf beetle/leaf beetle909_.jpg,maize,maize_leaf_beetle
+T1395,Maize/leaf beetle/leaf beetle914_.jpg,maize,maize_leaf_beetle
+T1396,Maize/leaf beetle/leaf beetle921_.jpg,maize,maize_leaf_beetle
+T1397,Maize/leaf beetle/leaf beetle937_.jpg,maize,maize_leaf_beetle
+T1398,Maize/leaf beetle/leaf beetle944_.jpg,maize,maize_leaf_beetle
+T1399,Maize/leaf blight/leaf blight1000_.jpg,maize,maize_leaf_blight
+T1400,Maize/leaf blight/leaf blight106_.jpg,maize,maize_leaf_blight
+T1401,Maize/leaf blight/leaf blight107_.jpg,maize,maize_leaf_blight
+T1402,Maize/leaf blight/leaf blight114_.jpg,maize,maize_leaf_blight
+T1403,Maize/leaf blight/leaf blight117_.jpg,maize,maize_leaf_blight
+T1404,Maize/leaf blight/leaf blight122_.jpg,maize,maize_leaf_blight
+T1405,Maize/leaf blight/leaf blight131_.jpg,maize,maize_leaf_blight
+T1406,Maize/leaf blight/leaf blight147_.jpg,maize,maize_leaf_blight
+T1407,Maize/leaf blight/leaf blight150_.jpg,maize,maize_leaf_blight
+T1408,Maize/leaf blight/leaf blight166_.jpg,maize,maize_leaf_blight
+T1409,Maize/leaf blight/leaf blight169_.jpg,maize,maize_leaf_blight
+T1410,Maize/leaf blight/leaf blight190_.jpg,maize,maize_leaf_blight
+T1411,Maize/leaf blight/leaf blight198_.jpg,maize,maize_leaf_blight
+T1412,Maize/leaf blight/leaf blight199_.jpg,maize,maize_leaf_blight
+T1413,Maize/leaf blight/leaf blight213_.jpg,maize,maize_leaf_blight
+T1414,Maize/leaf blight/leaf blight215_.jpg,maize,maize_leaf_blight
+T1415,Maize/leaf blight/leaf blight222_.jpg,maize,maize_leaf_blight
+T1416,Maize/leaf blight/leaf blight228_.jpg,maize,maize_leaf_blight
+T1417,Maize/leaf blight/leaf blight244_.jpg,maize,maize_leaf_blight
+T1418,Maize/leaf blight/leaf blight247_.jpg,maize,maize_leaf_blight
+T1419,Maize/leaf blight/leaf blight250_.jpg,maize,maize_leaf_blight
+T1420,Maize/leaf blight/leaf blight257_.jpg,maize,maize_leaf_blight
+T1421,Maize/leaf blight/leaf blight259_.jpg,maize,maize_leaf_blight
+T1422,Maize/leaf blight/leaf blight25_.jpg,maize,maize_leaf_blight
+T1423,Maize/leaf blight/leaf blight268_.jpg,maize,maize_leaf_blight
+T1424,Maize/leaf blight/leaf blight270_.jpg,maize,maize_leaf_blight
+T1425,Maize/leaf blight/leaf blight271_.jpg,maize,maize_leaf_blight
+T1426,Maize/leaf blight/leaf blight280_.jpg,maize,maize_leaf_blight
+T1427,Maize/leaf blight/leaf blight316_.jpg,maize,maize_leaf_blight
+T1428,Maize/leaf blight/leaf blight32_.jpg,maize,maize_leaf_blight
+T1429,Maize/leaf blight/leaf blight367_.jpg,maize,maize_leaf_blight
+T1430,Maize/leaf blight/leaf blight377_.jpg,maize,maize_leaf_blight
+T1431,Maize/leaf blight/leaf blight388_.jpg,maize,maize_leaf_blight
+T1432,Maize/leaf blight/leaf blight399_.jpg,maize,maize_leaf_blight
+T1433,Maize/leaf blight/leaf blight400_.jpg,maize,maize_leaf_blight
+T1434,Maize/leaf blight/leaf blight408_.jpg,maize,maize_leaf_blight
+T1435,Maize/leaf blight/leaf blight411_.jpg,maize,maize_leaf_blight
+T1436,Maize/leaf blight/leaf blight419_.jpg,maize,maize_leaf_blight
+T1437,Maize/leaf blight/leaf blight422_.jpg,maize,maize_leaf_blight
+T1438,Maize/leaf blight/leaf blight431_.jpg,maize,maize_leaf_blight
+T1439,Maize/leaf blight/leaf blight435_.jpg,maize,maize_leaf_blight
+T1440,Maize/leaf blight/leaf blight436_.jpg,maize,maize_leaf_blight
+T1441,Maize/leaf blight/leaf blight441_.jpg,maize,maize_leaf_blight
+T1442,Maize/leaf blight/leaf blight447_.jpg,maize,maize_leaf_blight
+T1443,Maize/leaf blight/leaf blight454_.jpg,maize,maize_leaf_blight
+T1444,Maize/leaf blight/leaf blight467_.jpg,maize,maize_leaf_blight
+T1445,Maize/leaf blight/leaf blight483_.jpg,maize,maize_leaf_blight
+T1446,Maize/leaf blight/leaf blight484_.jpg,maize,maize_leaf_blight
+T1447,Maize/leaf blight/leaf blight489_.jpg,maize,maize_leaf_blight
+T1448,Maize/leaf blight/leaf blight495_.jpg,maize,maize_leaf_blight
+T1449,Maize/leaf blight/leaf blight496_.jpg,maize,maize_leaf_blight
+T1450,Maize/leaf blight/leaf blight498_.jpg,maize,maize_leaf_blight
+T1451,Maize/leaf blight/leaf blight517_.jpg,maize,maize_leaf_blight
+T1452,Maize/leaf blight/leaf blight518_.jpg,maize,maize_leaf_blight
+T1453,Maize/leaf blight/leaf blight520_.jpg,maize,maize_leaf_blight
+T1454,Maize/leaf blight/leaf blight526_.jpg,maize,maize_leaf_blight
+T1455,Maize/leaf blight/leaf blight531_.jpg,maize,maize_leaf_blight
+T1456,Maize/leaf blight/leaf blight538_.jpg,maize,maize_leaf_blight
+T1457,Maize/leaf blight/leaf blight53_.jpg,maize,maize_leaf_blight
+T1458,Maize/leaf blight/leaf blight540_.jpg,maize,maize_leaf_blight
+T1459,Maize/leaf blight/leaf blight55_.jpg,maize,maize_leaf_blight
+T1460,Maize/leaf blight/leaf blight564_.jpg,maize,maize_leaf_blight
+T1461,Maize/leaf blight/leaf blight573_.jpg,maize,maize_leaf_blight
+T1462,Maize/leaf blight/leaf blight616_.jpg,maize,maize_leaf_blight
+T1463,Maize/leaf blight/leaf blight618_.jpg,maize,maize_leaf_blight
+T1464,Maize/leaf blight/leaf blight635_.jpg,maize,maize_leaf_blight
+T1465,Maize/leaf blight/leaf blight637_.jpg,maize,maize_leaf_blight
+T1466,Maize/leaf blight/leaf blight645_.jpg,maize,maize_leaf_blight
+T1467,Maize/leaf blight/leaf blight648_.jpg,maize,maize_leaf_blight
+T1468,Maize/leaf blight/leaf blight64_.jpg,maize,maize_leaf_blight
+T1469,Maize/leaf blight/leaf blight650_.jpg,maize,maize_leaf_blight
+T1470,Maize/leaf blight/leaf blight655_.jpg,maize,maize_leaf_blight
+T1471,Maize/leaf blight/leaf blight656_.jpg,maize,maize_leaf_blight
+T1472,Maize/leaf blight/leaf blight658_.jpg,maize,maize_leaf_blight
+T1473,Maize/leaf blight/leaf blight659_.jpg,maize,maize_leaf_blight
+T1474,Maize/leaf blight/leaf blight671_.jpg,maize,maize_leaf_blight
+T1475,Maize/leaf blight/leaf blight680_.jpg,maize,maize_leaf_blight
+T1476,Maize/leaf blight/leaf blight684_.jpg,maize,maize_leaf_blight
+T1477,Maize/leaf blight/leaf blight6_.jpg,maize,maize_leaf_blight
+T1478,Maize/leaf blight/leaf blight703_.jpg,maize,maize_leaf_blight
+T1479,Maize/leaf blight/leaf blight706_.jpg,maize,maize_leaf_blight
+T1480,Maize/leaf blight/leaf blight710_.jpg,maize,maize_leaf_blight
+T1481,Maize/leaf blight/leaf blight711_.jpg,maize,maize_leaf_blight
+T1482,Maize/leaf blight/leaf blight715_.jpg,maize,maize_leaf_blight
+T1483,Maize/leaf blight/leaf blight719_.jpg,maize,maize_leaf_blight
+T1484,Maize/leaf blight/leaf blight71_.jpg,maize,maize_leaf_blight
+T1485,Maize/leaf blight/leaf blight720_.jpg,maize,maize_leaf_blight
+T1486,Maize/leaf blight/leaf blight73_.jpg,maize,maize_leaf_blight
+T1487,Maize/leaf blight/leaf blight744_.jpg,maize,maize_leaf_blight
+T1488,Maize/leaf blight/leaf blight760_.jpg,maize,maize_leaf_blight
+T1489,Maize/leaf blight/leaf blight762_.jpg,maize,maize_leaf_blight
+T1490,Maize/leaf blight/leaf blight767_.jpg,maize,maize_leaf_blight
+T1491,Maize/leaf blight/leaf blight777_.jpg,maize,maize_leaf_blight
+T1492,Maize/leaf blight/leaf blight785_.jpg,maize,maize_leaf_blight
+T1493,Maize/leaf blight/leaf blight786_.jpg,maize,maize_leaf_blight
+T1494,Maize/leaf blight/leaf blight796_.jpg,maize,maize_leaf_blight
+T1495,Maize/leaf blight/leaf blight79_.jpg,maize,maize_leaf_blight
+T1496,Maize/leaf blight/leaf blight813_.jpg,maize,maize_leaf_blight
+T1497,Maize/leaf blight/leaf blight823_.jpg,maize,maize_leaf_blight
+T1498,Maize/leaf blight/leaf blight841_.jpg,maize,maize_leaf_blight
+T1499,Maize/leaf blight/leaf blight846_.jpg,maize,maize_leaf_blight
+T1500,Maize/leaf blight/leaf blight848_.jpg,maize,maize_leaf_blight
+T1501,Maize/leaf blight/leaf blight849_.jpg,maize,maize_leaf_blight
+T1502,Maize/leaf blight/leaf blight850_.jpg,maize,maize_leaf_blight
+T1503,Maize/leaf blight/leaf blight852_.jpg,maize,maize_leaf_blight
+T1504,Maize/leaf blight/leaf blight854_.jpg,maize,maize_leaf_blight
+T1505,Maize/leaf blight/leaf blight858_.jpg,maize,maize_leaf_blight
+T1506,Maize/leaf blight/leaf blight859_.jpg,maize,maize_leaf_blight
+T1507,Maize/leaf blight/leaf blight85_.jpg,maize,maize_leaf_blight
+T1508,Maize/leaf blight/leaf blight868_.jpg,maize,maize_leaf_blight
+T1509,Maize/leaf blight/leaf blight932_.jpg,maize,maize_leaf_blight
+T1510,Maize/leaf blight/leaf blight944_.jpg,maize,maize_leaf_blight
+T1511,Maize/leaf blight/leaf blight946_.jpg,maize,maize_leaf_blight
+T1512,Maize/leaf blight/leaf blight959_.jpg,maize,maize_leaf_blight
+T1513,Maize/leaf blight/leaf blight968_.jpg,maize,maize_leaf_blight
+T1514,Maize/leaf blight/leaf blight970_.jpg,maize,maize_leaf_blight
+T1515,Maize/leaf blight/leaf blight986_.jpg,maize,maize_leaf_blight
+T1516,Maize/leaf blight/leaf blight988_.jpg,maize,maize_leaf_blight
+T1517,Maize/leaf spot/leaf spot1001_.jpg,maize,maize_leaf_spot
+T1518,Maize/leaf spot/leaf spot1010_.jpg,maize,maize_leaf_spot
+T1519,Maize/leaf spot/leaf spot1015_.jpg,maize,maize_leaf_spot
+T1520,Maize/leaf spot/leaf spot1020_.jpg,maize,maize_leaf_spot
+T1521,Maize/leaf spot/leaf spot1025_.jpg,maize,maize_leaf_spot
+T1522,Maize/leaf spot/leaf spot1028_.jpg,maize,maize_leaf_spot
+T1523,Maize/leaf spot/leaf spot1029_.jpg,maize,maize_leaf_spot
+T1524,Maize/leaf spot/leaf spot1037_.jpg,maize,maize_leaf_spot
+T1525,Maize/leaf spot/leaf spot103_.jpg,maize,maize_leaf_spot
+T1526,Maize/leaf spot/leaf spot1042_.jpg,maize,maize_leaf_spot
+T1527,Maize/leaf spot/leaf spot1044_.jpg,maize,maize_leaf_spot
+T1528,Maize/leaf spot/leaf spot1046_.jpg,maize,maize_leaf_spot
+T1529,Maize/leaf spot/leaf spot104_.jpg,maize,maize_leaf_spot
+T1530,Maize/leaf spot/leaf spot1050_.jpg,maize,maize_leaf_spot
+T1531,Maize/leaf spot/leaf spot1053_.jpg,maize,maize_leaf_spot
+T1532,Maize/leaf spot/leaf spot1055_.jpg,maize,maize_leaf_spot
+T1533,Maize/leaf spot/leaf spot1057_.jpg,maize,maize_leaf_spot
+T1534,Maize/leaf spot/leaf spot1059_.jpg,maize,maize_leaf_spot
+T1535,Maize/leaf spot/leaf spot1060_.jpg,maize,maize_leaf_spot
+T1536,Maize/leaf spot/leaf spot1062_.jpg,maize,maize_leaf_spot
+T1537,Maize/leaf spot/leaf spot1073_.jpg,maize,maize_leaf_spot
+T1538,Maize/leaf spot/leaf spot1082_.jpg,maize,maize_leaf_spot
+T1539,Maize/leaf spot/leaf spot1105_.jpg,maize,maize_leaf_spot
+T1540,Maize/leaf spot/leaf spot1107_.jpg,maize,maize_leaf_spot
+T1541,Maize/leaf spot/leaf spot1118_.jpg,maize,maize_leaf_spot
+T1542,Maize/leaf spot/leaf spot1127_.jpg,maize,maize_leaf_spot
+T1543,Maize/leaf spot/leaf spot112_.jpg,maize,maize_leaf_spot
+T1544,Maize/leaf spot/leaf spot1147_.jpg,maize,maize_leaf_spot
+T1545,Maize/leaf spot/leaf spot1150_.jpg,maize,maize_leaf_spot
+T1546,Maize/leaf spot/leaf spot1156_.jpg,maize,maize_leaf_spot
+T1547,Maize/leaf spot/leaf spot1157_.jpg,maize,maize_leaf_spot
+T1548,Maize/leaf spot/leaf spot1162_.jpg,maize,maize_leaf_spot
+T1549,Maize/leaf spot/leaf spot1167_.jpg,maize,maize_leaf_spot
+T1550,Maize/leaf spot/leaf spot1169_.jpg,maize,maize_leaf_spot
+T1551,Maize/leaf spot/leaf spot116_.jpg,maize,maize_leaf_spot
+T1552,Maize/leaf spot/leaf spot1171_.jpg,maize,maize_leaf_spot
+T1553,Maize/leaf spot/leaf spot1174_.jpg,maize,maize_leaf_spot
+T1554,Maize/leaf spot/leaf spot117_.jpg,maize,maize_leaf_spot
+T1555,Maize/leaf spot/leaf spot1187_.jpg,maize,maize_leaf_spot
+T1556,Maize/leaf spot/leaf spot1188_.jpg,maize,maize_leaf_spot
+T1557,Maize/leaf spot/leaf spot1196_.jpg,maize,maize_leaf_spot
+T1558,Maize/leaf spot/leaf spot1197_.jpg,maize,maize_leaf_spot
+T1559,Maize/leaf spot/leaf spot1201_.jpg,maize,maize_leaf_spot
+T1560,Maize/leaf spot/leaf spot1213_.jpg,maize,maize_leaf_spot
+T1561,Maize/leaf spot/leaf spot1214_.jpg,maize,maize_leaf_spot
+T1562,Maize/leaf spot/leaf spot1216_.jpg,maize,maize_leaf_spot
+T1563,Maize/leaf spot/leaf spot1227_.jpg,maize,maize_leaf_spot
+T1564,Maize/leaf spot/leaf spot123_.jpg,maize,maize_leaf_spot
+T1565,Maize/leaf spot/leaf spot1250_.jpg,maize,maize_leaf_spot
+T1566,Maize/leaf spot/leaf spot140_.jpg,maize,maize_leaf_spot
+T1567,Maize/leaf spot/leaf spot172_.jpg,maize,maize_leaf_spot
+T1568,Maize/leaf spot/leaf spot175_.jpg,maize,maize_leaf_spot
+T1569,Maize/leaf spot/leaf spot180_.jpg,maize,maize_leaf_spot
+T1570,Maize/leaf spot/leaf spot204_.jpg,maize,maize_leaf_spot
+T1571,Maize/leaf spot/leaf spot213_.jpg,maize,maize_leaf_spot
+T1572,Maize/leaf spot/leaf spot222_.jpg,maize,maize_leaf_spot
+T1573,Maize/leaf spot/leaf spot223_.jpg,maize,maize_leaf_spot
+T1574,Maize/leaf spot/leaf spot224_.jpg,maize,maize_leaf_spot
+T1575,Maize/leaf spot/leaf spot230_.jpg,maize,maize_leaf_spot
+T1576,Maize/leaf spot/leaf spot235_.jpg,maize,maize_leaf_spot
+T1577,Maize/leaf spot/leaf spot261_.jpg,maize,maize_leaf_spot
+T1578,Maize/leaf spot/leaf spot28_.jpg,maize,maize_leaf_spot
+T1579,Maize/leaf spot/leaf spot290_.jpg,maize,maize_leaf_spot
+T1580,Maize/leaf spot/leaf spot297_.jpg,maize,maize_leaf_spot
+T1581,Maize/leaf spot/leaf spot2_.jpg,maize,maize_leaf_spot
+T1582,Maize/leaf spot/leaf spot309_.jpg,maize,maize_leaf_spot
+T1583,Maize/leaf spot/leaf spot30_.jpg,maize,maize_leaf_spot
+T1584,Maize/leaf spot/leaf spot311_.jpg,maize,maize_leaf_spot
+T1585,Maize/leaf spot/leaf spot324_.jpg,maize,maize_leaf_spot
+T1586,Maize/leaf spot/leaf spot332_.jpg,maize,maize_leaf_spot
+T1587,Maize/leaf spot/leaf spot340_.jpg,maize,maize_leaf_spot
+T1588,Maize/leaf spot/leaf spot343_.jpg,maize,maize_leaf_spot
+T1589,Maize/leaf spot/leaf spot355_.jpg,maize,maize_leaf_spot
+T1590,Maize/leaf spot/leaf spot371_.jpg,maize,maize_leaf_spot
+T1591,Maize/leaf spot/leaf spot405_.jpg,maize,maize_leaf_spot
+T1592,Maize/leaf spot/leaf spot409_.jpg,maize,maize_leaf_spot
+T1593,Maize/leaf spot/leaf spot412_.jpg,maize,maize_leaf_spot
+T1594,Maize/leaf spot/leaf spot418_.jpg,maize,maize_leaf_spot
+T1595,Maize/leaf spot/leaf spot433_.jpg,maize,maize_leaf_spot
+T1596,Maize/leaf spot/leaf spot43_.jpg,maize,maize_leaf_spot
+T1597,Maize/leaf spot/leaf spot440_.jpg,maize,maize_leaf_spot
+T1598,Maize/leaf spot/leaf spot471_.jpg,maize,maize_leaf_spot
+T1599,Maize/leaf spot/leaf spot479_.jpg,maize,maize_leaf_spot
+T1600,Maize/leaf spot/leaf spot481_.jpg,maize,maize_leaf_spot
+T1601,Maize/leaf spot/leaf spot486_.jpg,maize,maize_leaf_spot
+T1602,Maize/leaf spot/leaf spot487_.jpg,maize,maize_leaf_spot
+T1603,Maize/leaf spot/leaf spot498_.jpg,maize,maize_leaf_spot
+T1604,Maize/leaf spot/leaf spot49_.jpg,maize,maize_leaf_spot
+T1605,Maize/leaf spot/leaf spot505_.jpg,maize,maize_leaf_spot
+T1606,Maize/leaf spot/leaf spot511_.jpg,maize,maize_leaf_spot
+T1607,Maize/leaf spot/leaf spot518_.jpg,maize,maize_leaf_spot
+T1608,Maize/leaf spot/leaf spot524_.jpg,maize,maize_leaf_spot
+T1609,Maize/leaf spot/leaf spot530_.jpg,maize,maize_leaf_spot
+T1610,Maize/leaf spot/leaf spot534_.jpg,maize,maize_leaf_spot
+T1611,Maize/leaf spot/leaf spot538_.jpg,maize,maize_leaf_spot
+T1612,Maize/leaf spot/leaf spot543_.jpg,maize,maize_leaf_spot
+T1613,Maize/leaf spot/leaf spot551_.jpg,maize,maize_leaf_spot
+T1614,Maize/leaf spot/leaf spot552_.jpg,maize,maize_leaf_spot
+T1615,Maize/leaf spot/leaf spot553_.jpg,maize,maize_leaf_spot
+T1616,Maize/leaf spot/leaf spot55_.jpg,maize,maize_leaf_spot
+T1617,Maize/leaf spot/leaf spot571_.jpg,maize,maize_leaf_spot
+T1618,Maize/leaf spot/leaf spot592_.jpg,maize,maize_leaf_spot
+T1619,Maize/leaf spot/leaf spot595_.jpg,maize,maize_leaf_spot
+T1620,Maize/leaf spot/leaf spot606_.jpg,maize,maize_leaf_spot
+T1621,Maize/leaf spot/leaf spot618_.jpg,maize,maize_leaf_spot
+T1622,Maize/leaf spot/leaf spot639_.jpg,maize,maize_leaf_spot
+T1623,Maize/leaf spot/leaf spot644_.jpg,maize,maize_leaf_spot
+T1624,Maize/leaf spot/leaf spot648_.jpg,maize,maize_leaf_spot
+T1625,Maize/leaf spot/leaf spot650_.jpg,maize,maize_leaf_spot
+T1626,Maize/leaf spot/leaf spot651_.jpg,maize,maize_leaf_spot
+T1627,Maize/leaf spot/leaf spot662_.jpg,maize,maize_leaf_spot
+T1628,Maize/leaf spot/leaf spot683_.jpg,maize,maize_leaf_spot
+T1629,Maize/leaf spot/leaf spot688_.jpg,maize,maize_leaf_spot
+T1630,Maize/leaf spot/leaf spot689_.jpg,maize,maize_leaf_spot
+T1631,Maize/leaf spot/leaf spot706_.jpg,maize,maize_leaf_spot
+T1632,Maize/leaf spot/leaf spot70_.jpg,maize,maize_leaf_spot
+T1633,Maize/leaf spot/leaf spot711_.jpg,maize,maize_leaf_spot
+T1634,Maize/leaf spot/leaf spot712_.jpg,maize,maize_leaf_spot
+T1635,Maize/leaf spot/leaf spot714_.jpg,maize,maize_leaf_spot
+T1636,Maize/leaf spot/leaf spot715_.jpg,maize,maize_leaf_spot
+T1637,Maize/leaf spot/leaf spot720_.jpg,maize,maize_leaf_spot
+T1638,Maize/leaf spot/leaf spot732_.jpg,maize,maize_leaf_spot
+T1639,Maize/leaf spot/leaf spot735_.jpg,maize,maize_leaf_spot
+T1640,Maize/leaf spot/leaf spot736_.jpg,maize,maize_leaf_spot
+T1641,Maize/leaf spot/leaf spot741_.jpg,maize,maize_leaf_spot
+T1642,Maize/leaf spot/leaf spot745_.jpg,maize,maize_leaf_spot
+T1643,Maize/leaf spot/leaf spot758_.jpg,maize,maize_leaf_spot
+T1644,Maize/leaf spot/leaf spot772_.jpg,maize,maize_leaf_spot
+T1645,Maize/leaf spot/leaf spot784_.jpg,maize,maize_leaf_spot
+T1646,Maize/leaf spot/leaf spot785_.jpg,maize,maize_leaf_spot
+T1647,Maize/leaf spot/leaf spot789_.jpg,maize,maize_leaf_spot
+T1648,Maize/leaf spot/leaf spot791_.jpg,maize,maize_leaf_spot
+T1649,Maize/leaf spot/leaf spot800_.jpg,maize,maize_leaf_spot
+T1650,Maize/leaf spot/leaf spot803_.jpg,maize,maize_leaf_spot
+T1651,Maize/leaf spot/leaf spot810_.jpg,maize,maize_leaf_spot
+T1652,Maize/leaf spot/leaf spot812_.jpg,maize,maize_leaf_spot
+T1653,Maize/leaf spot/leaf spot818_.jpg,maize,maize_leaf_spot
+T1654,Maize/leaf spot/leaf spot840_.jpg,maize,maize_leaf_spot
+T1655,Maize/leaf spot/leaf spot860_.jpg,maize,maize_leaf_spot
+T1656,Maize/leaf spot/leaf spot883_.jpg,maize,maize_leaf_spot
+T1657,Maize/leaf spot/leaf spot908_.jpg,maize,maize_leaf_spot
+T1658,Maize/leaf spot/leaf spot911_.jpg,maize,maize_leaf_spot
+T1659,Maize/leaf spot/leaf spot929_.jpg,maize,maize_leaf_spot
+T1660,Maize/leaf spot/leaf spot931_.jpg,maize,maize_leaf_spot
+T1661,Maize/leaf spot/leaf spot932_.jpg,maize,maize_leaf_spot
+T1662,Maize/leaf spot/leaf spot948_.jpg,maize,maize_leaf_spot
+T1663,Maize/leaf spot/leaf spot953_.jpg,maize,maize_leaf_spot
+T1664,Maize/leaf spot/leaf spot95_.jpg,maize,maize_leaf_spot
+T1665,Maize/leaf spot/leaf spot960_.jpg,maize,maize_leaf_spot
+T1666,Maize/leaf spot/leaf spot979_.jpg,maize,maize_leaf_spot
+T1667,Maize/leaf spot/leaf spot980_.jpg,maize,maize_leaf_spot
+T1668,Maize/leaf spot/leaf spot990_.jpg,maize,maize_leaf_spot
+T1669,Maize/leaf spot/leaf spot995_.jpg,maize,maize_leaf_spot
+T1670,Maize/streak virus/streak virus1007_.jpg,maize,maize_streak_virus
+T1671,Maize/streak virus/streak virus1009_.jpg,maize,maize_streak_virus
+T1672,Maize/streak virus/streak virus115_.jpg,maize,maize_streak_virus
+T1673,Maize/streak virus/streak virus121_.jpg,maize,maize_streak_virus
+T1674,Maize/streak virus/streak virus135_.jpg,maize,maize_streak_virus
+T1675,Maize/streak virus/streak virus13_.jpg,maize,maize_streak_virus
+T1676,Maize/streak virus/streak virus144_.jpg,maize,maize_streak_virus
+T1677,Maize/streak virus/streak virus146_.jpg,maize,maize_streak_virus
+T1678,Maize/streak virus/streak virus159_.jpg,maize,maize_streak_virus
+T1679,Maize/streak virus/streak virus166_.jpg,maize,maize_streak_virus
+T1680,Maize/streak virus/streak virus169_.jpg,maize,maize_streak_virus
+T1681,Maize/streak virus/streak virus171_.jpg,maize,maize_streak_virus
+T1682,Maize/streak virus/streak virus175_.jpg,maize,maize_streak_virus
+T1683,Maize/streak virus/streak virus177_.jpg,maize,maize_streak_virus
+T1684,Maize/streak virus/streak virus186_.jpg,maize,maize_streak_virus
+T1685,Maize/streak virus/streak virus194_.jpg,maize,maize_streak_virus
+T1686,Maize/streak virus/streak virus195_.jpg,maize,maize_streak_virus
+T1687,Maize/streak virus/streak virus201_.jpg,maize,maize_streak_virus
+T1688,Maize/streak virus/streak virus206_.jpg,maize,maize_streak_virus
+T1689,Maize/streak virus/streak virus215_.jpg,maize,maize_streak_virus
+T1690,Maize/streak virus/streak virus221_.jpg,maize,maize_streak_virus
+T1691,Maize/streak virus/streak virus22_.jpg,maize,maize_streak_virus
+T1692,Maize/streak virus/streak virus274_.jpg,maize,maize_streak_virus
+T1693,Maize/streak virus/streak virus281_.jpg,maize,maize_streak_virus
+T1694,Maize/streak virus/streak virus286_.jpg,maize,maize_streak_virus
+T1695,Maize/streak virus/streak virus287_.jpg,maize,maize_streak_virus
+T1696,Maize/streak virus/streak virus292_.jpg,maize,maize_streak_virus
+T1697,Maize/streak virus/streak virus310_.jpg,maize,maize_streak_virus
+T1698,Maize/streak virus/streak virus331_.jpg,maize,maize_streak_virus
+T1699,Maize/streak virus/streak virus333_.jpg,maize,maize_streak_virus
+T1700,Maize/streak virus/streak virus334_.jpg,maize,maize_streak_virus
+T1701,Maize/streak virus/streak virus33_.jpg,maize,maize_streak_virus
+T1702,Maize/streak virus/streak virus340_.jpg,maize,maize_streak_virus
+T1703,Maize/streak virus/streak virus345_.jpg,maize,maize_streak_virus
+T1704,Maize/streak virus/streak virus347_.jpg,maize,maize_streak_virus
+T1705,Maize/streak virus/streak virus352_.jpg,maize,maize_streak_virus
+T1706,Maize/streak virus/streak virus356_.jpg,maize,maize_streak_virus
+T1707,Maize/streak virus/streak virus367_.jpg,maize,maize_streak_virus
+T1708,Maize/streak virus/streak virus375_.jpg,maize,maize_streak_virus
+T1709,Maize/streak virus/streak virus379_.jpg,maize,maize_streak_virus
+T1710,Maize/streak virus/streak virus396_.jpg,maize,maize_streak_virus
+T1711,Maize/streak virus/streak virus403_.jpg,maize,maize_streak_virus
+T1712,Maize/streak virus/streak virus405_.jpg,maize,maize_streak_virus
+T1713,Maize/streak virus/streak virus40_.jpg,maize,maize_streak_virus
+T1714,Maize/streak virus/streak virus412_.jpg,maize,maize_streak_virus
+T1715,Maize/streak virus/streak virus414_.jpg,maize,maize_streak_virus
+T1716,Maize/streak virus/streak virus415_.jpg,maize,maize_streak_virus
+T1717,Maize/streak virus/streak virus428_.jpg,maize,maize_streak_virus
+T1718,Maize/streak virus/streak virus436_.jpg,maize,maize_streak_virus
+T1719,Maize/streak virus/streak virus43_.jpg,maize,maize_streak_virus
+T1720,Maize/streak virus/streak virus440_.jpg,maize,maize_streak_virus
+T1721,Maize/streak virus/streak virus444_.jpg,maize,maize_streak_virus
+T1722,Maize/streak virus/streak virus454_.jpg,maize,maize_streak_virus
+T1723,Maize/streak virus/streak virus455_.jpg,maize,maize_streak_virus
+T1724,Maize/streak virus/streak virus487_.jpg,maize,maize_streak_virus
+T1725,Maize/streak virus/streak virus496_.jpg,maize,maize_streak_virus
+T1726,Maize/streak virus/streak virus519_.jpg,maize,maize_streak_virus
+T1727,Maize/streak virus/streak virus531_.jpg,maize,maize_streak_virus
+T1728,Maize/streak virus/streak virus534_.jpg,maize,maize_streak_virus
+T1729,Maize/streak virus/streak virus551_.jpg,maize,maize_streak_virus
+T1730,Maize/streak virus/streak virus552_.jpg,maize,maize_streak_virus
+T1731,Maize/streak virus/streak virus553_.jpg,maize,maize_streak_virus
+T1732,Maize/streak virus/streak virus562_.jpg,maize,maize_streak_virus
+T1733,Maize/streak virus/streak virus563_.jpg,maize,maize_streak_virus
+T1734,Maize/streak virus/streak virus564_.jpg,maize,maize_streak_virus
+T1735,Maize/streak virus/streak virus580_.jpg,maize,maize_streak_virus
+T1736,Maize/streak virus/streak virus584_.jpg,maize,maize_streak_virus
+T1737,Maize/streak virus/streak virus593_.jpg,maize,maize_streak_virus
+T1738,Maize/streak virus/streak virus59_.jpg,maize,maize_streak_virus
+T1739,Maize/streak virus/streak virus5_.jpg,maize,maize_streak_virus
+T1740,Maize/streak virus/streak virus600_.jpg,maize,maize_streak_virus
+T1741,Maize/streak virus/streak virus602_.jpg,maize,maize_streak_virus
+T1742,Maize/streak virus/streak virus607_.jpg,maize,maize_streak_virus
+T1743,Maize/streak virus/streak virus612_.jpg,maize,maize_streak_virus
+T1744,Maize/streak virus/streak virus614_.jpg,maize,maize_streak_virus
+T1745,Maize/streak virus/streak virus615_.jpg,maize,maize_streak_virus
+T1746,Maize/streak virus/streak virus623_.jpg,maize,maize_streak_virus
+T1747,Maize/streak virus/streak virus631_.jpg,maize,maize_streak_virus
+T1748,Maize/streak virus/streak virus637_.jpg,maize,maize_streak_virus
+T1749,Maize/streak virus/streak virus639_.jpg,maize,maize_streak_virus
+T1750,Maize/streak virus/streak virus652_.jpg,maize,maize_streak_virus
+T1751,Maize/streak virus/streak virus654_.jpg,maize,maize_streak_virus
+T1752,Maize/streak virus/streak virus676_.jpg,maize,maize_streak_virus
+T1753,Maize/streak virus/streak virus67_.jpg,maize,maize_streak_virus
+T1754,Maize/streak virus/streak virus688_.jpg,maize,maize_streak_virus
+T1755,Maize/streak virus/streak virus698_.jpg,maize,maize_streak_virus
+T1756,Maize/streak virus/streak virus69_.jpg,maize,maize_streak_virus
+T1757,Maize/streak virus/streak virus714_.jpg,maize,maize_streak_virus
+T1758,Maize/streak virus/streak virus717_.jpg,maize,maize_streak_virus
+T1759,Maize/streak virus/streak virus721_.jpg,maize,maize_streak_virus
+T1760,Maize/streak virus/streak virus734_.jpg,maize,maize_streak_virus
+T1761,Maize/streak virus/streak virus73_.jpg,maize,maize_streak_virus
+T1762,Maize/streak virus/streak virus744_.jpg,maize,maize_streak_virus
+T1763,Maize/streak virus/streak virus749_.jpg,maize,maize_streak_virus
+T1764,Maize/streak virus/streak virus750_.jpg,maize,maize_streak_virus
+T1765,Maize/streak virus/streak virus757_.jpg,maize,maize_streak_virus
+T1766,Maize/streak virus/streak virus763_.jpg,maize,maize_streak_virus
+T1767,Maize/streak virus/streak virus768_.jpg,maize,maize_streak_virus
+T1768,Maize/streak virus/streak virus775_.jpg,maize,maize_streak_virus
+T1769,Maize/streak virus/streak virus800_.jpg,maize,maize_streak_virus
+T1770,Maize/streak virus/streak virus801_.jpg,maize,maize_streak_virus
+T1771,Maize/streak virus/streak virus803_.jpg,maize,maize_streak_virus
+T1772,Maize/streak virus/streak virus811_.jpg,maize,maize_streak_virus
+T1773,Maize/streak virus/streak virus819_.jpg,maize,maize_streak_virus
+T1774,Maize/streak virus/streak virus82_.jpg,maize,maize_streak_virus
+T1775,Maize/streak virus/streak virus83_.jpg,maize,maize_streak_virus
+T1776,Maize/streak virus/streak virus845_.jpg,maize,maize_streak_virus
+T1777,Maize/streak virus/streak virus846_.jpg,maize,maize_streak_virus
+T1778,Maize/streak virus/streak virus85_.jpg,maize,maize_streak_virus
+T1779,Maize/streak virus/streak virus867_.jpg,maize,maize_streak_virus
+T1780,Maize/streak virus/streak virus868_.jpg,maize,maize_streak_virus
+T1781,Maize/streak virus/streak virus869_.jpg,maize,maize_streak_virus
+T1782,Maize/streak virus/streak virus871_.jpg,maize,maize_streak_virus
+T1783,Maize/streak virus/streak virus878_.jpg,maize,maize_streak_virus
+T1784,Maize/streak virus/streak virus882_.jpg,maize,maize_streak_virus
+T1785,Maize/streak virus/streak virus884_.jpg,maize,maize_streak_virus
+T1786,Maize/streak virus/streak virus88_.jpg,maize,maize_streak_virus
+T1787,Maize/streak virus/streak virus890_.jpg,maize,maize_streak_virus
+T1788,Maize/streak virus/streak virus894_.jpg,maize,maize_streak_virus
+T1789,Maize/streak virus/streak virus898_.jpg,maize,maize_streak_virus
+T1790,Maize/streak virus/streak virus8_.jpg,maize,maize_streak_virus
+T1791,Maize/streak virus/streak virus911_.jpg,maize,maize_streak_virus
+T1792,Maize/streak virus/streak virus912_.jpg,maize,maize_streak_virus
+T1793,Maize/streak virus/streak virus913_.jpg,maize,maize_streak_virus
+T1794,Maize/streak virus/streak virus919_.jpg,maize,maize_streak_virus
+T1795,Maize/streak virus/streak virus91_.jpg,maize,maize_streak_virus
+T1796,Maize/streak virus/streak virus920_.jpg,maize,maize_streak_virus
+T1797,Maize/streak virus/streak virus921_.jpg,maize,maize_streak_virus
+T1798,Maize/streak virus/streak virus924_.jpg,maize,maize_streak_virus
+T1799,Maize/streak virus/streak virus92_.jpg,maize,maize_streak_virus
+T1800,Maize/streak virus/streak virus940_.jpg,maize,maize_streak_virus
+T1801,Maize/streak virus/streak virus948_.jpg,maize,maize_streak_virus
+T1802,Maize/streak virus/streak virus955_.jpg,maize,maize_streak_virus
+T1803,Maize/streak virus/streak virus966_.jpg,maize,maize_streak_virus
+T1804,Maize/streak virus/streak virus969_.jpg,maize,maize_streak_virus
+T1805,Maize/streak virus/streak virus974_.jpg,maize,maize_streak_virus
+T1806,Maize/streak virus/streak virus980_.jpg,maize,maize_streak_virus
+T1807,Maize/streak virus/streak virus988_.jpg,maize,maize_streak_virus

@@ -14,7 +14,8 @@ notebook can use EXACTLY the same rules on the test set.
 """
 
 import math
-from dataclasses import dataclass
+import uuid
+from dataclasses import dataclass, field
 from typing import Optional
 
 import numpy as np
@@ -42,6 +43,8 @@ class Action:
     label: Optional[str]         # e.g. "cassava_mosaic" (None for RETAKE)
     confidence: Optional[float]  # top masked probability (None for RETAKE)
     reason: str                  # short code: "blurry", "confident", ...
+    case_id: str = ""            # random ID for this photo, also written to the log
+    evidence: dict = field(default_factory=dict)  # what the agent saw (see Agent.decide)
 
 
 def choose_action(quality_result, masked_probs, threshold, class_names):
@@ -71,7 +74,13 @@ class Agent:
         self.log_path = log_path or resolve_path(self.config["paths"]["log"])
 
     def decide(self, image, crop):
-        """Look at one photo for one crop, log it, and return an Action."""
+        """Look at one photo for one crop, log it, and return an Action.
+
+        The returned Action also carries `evidence`: every number the rules
+        used (quality scores and their cut-offs, the top-3 crop-masked
+        probabilities and the threshold). The app shows this as the
+        "How ANANSE decided" trace.
+        """
         if crop not in self.config["crops"]:
             raise ValueError(f"crop must be one of {self.config['crops']}, got '{crop}'")
         if image is None:
@@ -86,6 +95,8 @@ class Agent:
             masked = mask_to_crop(probs, crop, self.class_names)
 
         action = choose_action(quality, masked, self.threshold, self.class_names)
+        action.case_id = uuid.uuid4().hex[:8]
+        action.evidence = self._evidence(crop, quality, masked)
 
         log_case(
             self.log_path,
@@ -95,8 +106,29 @@ class Agent:
             top_label=action.label,
             confidence=action.confidence,
             action=action.type,
+            reason=action.reason,
+            case_id=action.case_id,
         )
         return action
+
+    def _evidence(self, crop, quality, masked):
+        """Collect the numbers behind a decision (no image, no personal data)."""
+        q = self.config["quality"]
+        evidence = {
+            "crop": crop,
+            "blur": quality["blur"],
+            "blur_min": q["blur_min"],
+            "brightness": quality["brightness"],
+            "brightness_min": q["brightness_min"],
+            "brightness_max": q["brightness_max"],
+            "quality_passed": quality["passed"],
+            "threshold": self.threshold,
+            "top3": [],
+        }
+        if masked is not None:
+            order = np.argsort(masked)[::-1][:3]
+            evidence["top3"] = [(self.class_names[i], float(masked[i])) for i in order]
+        return evidence
 
 
 _default_agent = None

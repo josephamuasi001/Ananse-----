@@ -22,7 +22,7 @@ import gradio as gr
 
 from ananse import load_config
 from ananse.agent import Agent
-from ananse.cards import format_card, load_guidance
+from ananse.cards import format_card, format_trace, load_guidance
 
 config = load_config()
 guidance = load_guidance(config)
@@ -45,13 +45,13 @@ your phone number or your location.</sub>"""
 
 
 def check_leaf(crop, image):
-    """Called when the button is pressed."""
+    """Called when the button is pressed. Returns (card, agent trace)."""
     if image is None:
-        return "### 📷 Please add a photo of one leaf first."
+        return "### 📷 Please add a photo of one leaf first.", ""
     if crop not in config["crops"]:
-        return "### Please choose your crop first."
+        return "### Please choose your crop first.", ""
     action = agent.decide(image, crop)
-    return format_card(action, guidance, config, demo=DEMO)
+    return format_card(action, guidance, config, demo=DEMO), format_trace(action)
 
 
 cache_seconds = config["app"]["delete_cache_seconds"]
@@ -67,9 +67,11 @@ with gr.Blocks(analytics_enabled=False, delete_cache=(cache_seconds, cache_secon
     )
     button = gr.Button("3. Check my leaf", variant="primary", size="lg")
     result = gr.Markdown()
+    with gr.Accordion("How ANANSE decided (agent trace)", open=False):
+        trace = gr.Markdown()
     gr.Markdown(FOOTER)
 
-    button.click(check_leaf, inputs=[crop_input, image_input], outputs=result)
+    button.click(check_leaf, inputs=[crop_input, image_input], outputs=[result, trace])
 
 
 if __name__ == "__main__":

@@ -110,5 +110,29 @@ def test_every_call_writes_exactly_one_log_row(
     assert [r["action"] for r in rows] == [DIAGNOSE, REFER, RETAKE]
     # Privacy: only these columns, nothing personal.
     assert list(rows[0].keys()) == [
-        "timestamp", "crop", "blur", "brightness", "top_label", "confidence", "action"
+        "timestamp", "case_id", "crop", "blur", "brightness",
+        "top_label", "confidence", "action", "reason",
     ]
+    # Every row says WHY (the rule that fired) and has its own case ID.
+    assert [r["reason"] for r in rows] == ["confident", "low_confidence", "blurry"]
+    ids = [r["case_id"] for r in rows]
+    assert len(set(ids)) == 3 and all(len(i) == 8 for i in ids)
+
+
+def test_action_carries_the_evidence_behind_the_decision(config, make_agent, sharp_image, blurry_image):
+    agent = make_agent(probs_with_top(config, "maize_streak_virus", 0.95))
+    action = agent.decide(sharp_image, "maize")
+    ev = action.evidence
+    assert ev["quality_passed"] and ev["threshold"] == agent.threshold
+    assert ev["top3"][0][0] == action.label == "maize_streak_virus"
+    assert all(name.startswith("maize_") for name, _ in ev["top3"])  # crop mask applied
+    assert ev["top3"][0][1] >= ev["top3"][1][1] >= ev["top3"][2][1]
+
+    retake = agent.decide(blurry_image, "maize")
+    assert not retake.evidence["quality_passed"] and retake.evidence["top3"] == []
+    assert retake.evidence["blur"] < retake.evidence["blur_min"]
+
+
+def test_missing_image_is_rejected(make_agent):
+    with pytest.raises(ValueError):
+        make_agent().decide(None, "cassava")

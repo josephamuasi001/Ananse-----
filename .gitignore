@@ -27,3 +27,9 @@ data/raw/
 # Editor files
 .vscode/
 .idea/
+
+# Built upload files (rebuild with: python docs/build_submission.py)
+submission/
+
+# Course handbook (not ours to redistribute)
+DCIT313_Semester_Project_Handbook_*.pdf

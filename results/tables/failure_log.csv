@@ -1,0 +1,11 @@
+case_id,Expected,Agent output,Confidence,Blur,Failure type
+T1546,maize_leaf_spot,DIAGNOSE maize_healthy,0.998,153.7,"disease missed as healthy (class weight, early symptoms)"
+T1001,cassava_mosaic,DIAGNOSE cassava_green_mite,0.997,345.2,other visual confusion
+T0011,cassava_bacterial_blight,DIAGNOSE cassava_brown_spot,0.994,216.8,similar lesions (brown spot vs bacterial blight)
+T0410,cassava_brown_spot,DIAGNOSE cassava_bacterial_blight,0.992,500.7,similar lesions (brown spot vs bacterial blight)
+T1528,maize_leaf_spot,DIAGNOSE maize_healthy,0.989,79.1,"disease missed as healthy (class weight, early symptoms)"
+T0258,cassava_bacterial_blight,DIAGNOSE cassava_green_mite,0.988,112.6,other visual confusion
+T0297,cassava_bacterial_blight,DIAGNOSE cassava_healthy,0.986,32.3,"disease missed as healthy (class weight, early symptoms)"
+T0554,cassava_brown_spot,DIAGNOSE cassava_bacterial_blight,0.985,1123.7,similar lesions (brown spot vs bacterial blight)
+T1144,maize_grasshopper,RETAKE (blurry),0.937,4.1,"quality-gate false alarm (sharp subject, soft background)"
+T1191,maize_grasshopper,RETAKE (blurry),0.993,3.2,"quality-gate false alarm (sharp subject, soft background)"

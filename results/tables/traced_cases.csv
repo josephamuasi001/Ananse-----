@@ -1,0 +1,4 @@
+Case,Crop,True label,Blur (≥ 5),Brightness (40–220),Top crop-masked guess,Confidence,Action,Correct?
+T0001,cassava,cassava_bacterial_blight,536.0,136.0,cassava_bacterial_blight,0.973,DIAGNOSE,yes
+T0165,cassava,cassava_bacterial_blight,314.0,133.2,cassava_brown_spot,0.496,REFER,yes (safe abstention)
+T1144,maize,maize_grasshopper,4.1,119.5,maize_grasshopper,0.937,RETAKE,abstained; guess would have been right

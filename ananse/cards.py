@@ -106,3 +106,49 @@ def format_card(action, guidance, config, demo=False):
     else:
         body = _refer_card()
     return (DEMO_BANNER if demo else "") + body
+
+
+def _nice(label):
+    return label.replace("_", " ")
+
+
+def format_trace(action):
+    """The agent loop for one photo, step by step, as a Markdown table.
+
+    Shown in the app under "How ANANSE decided", for demonstrations and for
+    anyone checking a decision. Uses only the numbers in action.evidence.
+    """
+    ev = action.evidence
+    if not ev:
+        return ""
+    quality = (
+        f"blur {ev['blur']:.1f} (needs ≥ {ev['blur_min']:g}); "
+        f"brightness {ev['brightness']:.0f} (needs {ev['brightness_min']:g}–{ev['brightness_max']:g})"
+    )
+    if ev["quality_passed"]:
+        q_result = "passed"
+    else:
+        q_result = "failed: " + ", ".join(c.replace("_", " ") for c in action.reason.split(",") if c)
+
+    rows = [
+        "| Step | What the agent looked at | Result |",
+        "|---|---|---|",
+        f"| 1. Observe | crop chosen: **{ev['crop']}**, one photo | photo received |",
+        f"| 2. Check photo quality | {quality} | {q_result} |",
+    ]
+    if ev["top3"]:
+        top = "; ".join(f"{_nice(n)} {p:.2f}" for n, p in ev["top3"])
+        rows.append(
+            f"| 3. Model (MobileNetV2, calibrated, only {ev['crop']} classes) | top 3: {top} | "
+            f"best guess {_nice(ev['top3'][0][0])} |"
+        )
+        rule = "≥" if action.type == "DIAGNOSE" else "<"
+        rows.append(
+            f"| 4. Decide | confidence {action.confidence:.2f} {rule} threshold {ev['threshold']:.2f} | "
+            f"**{action.type}** |"
+        )
+    else:
+        rows.append("| 3. Model | skipped: a bad photo is not sent to the model | — |")
+        rows.append("| 4. Decide | photo quality failed | **RETAKE** |")
+    rows.append(f"| 5. Log | case ID `{action.case_id}`, numbers only (no photo, no personal data) | saved |")
+    return "\n".join(rows)

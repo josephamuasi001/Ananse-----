@@ -1,0 +1,7 @@
+Failure type,Wrong diagnoses
+similar lesions (brown spot vs bacterial blight),67
+label overlap / similar lesions (blight-spot-streak),47
+other visual confusion,35
+"disease missed as healthy (class weight, early symptoms)",24
+healthy leaf flagged as diseased,4
+quality-gate false alarm (RETAKE although model was right),25

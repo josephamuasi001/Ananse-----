@@ -116,3 +116,36 @@ def test_demo_banner_only_in_demo_mode(config):
     a = Action(REFER, None, 0.4, "low_confidence")
     assert "DEMO" in format_card(a, guidance, config, demo=True)
     assert "DEMO" not in format_card(a, guidance, config, demo=False)
+
+
+def test_trace_shows_every_step_of_the_agent_loop(config, make_agent, sharp_image, blurry_image):
+    from ananse.cards import format_trace
+    from tests.conftest import probs_with_top
+
+    agent = make_agent(probs_with_top(config, "cassava_mosaic", 0.95))
+    action = agent.decide(sharp_image, "cassava")
+    trace = format_trace(action)
+    for step in ["1. Observe", "2. Check photo quality", "3. Model", "4. Decide", "5. Log"]:
+        assert step in trace
+    assert "DIAGNOSE" in trace and action.case_id in trace
+
+    retake = format_trace(agent.decide(blurry_image, "cassava"))
+    assert "RETAKE" in retake and "skipped" in retake
+
+
+def test_placeholder_guidance_is_never_shown_as_advice(config):
+    fake_guidance = {"cassava_mosaic": {"name": "Cassava mosaic disease", "what_it_is": "TODO",
+                                        "next_steps": "TODO: fill in", "source": "TODO"}}
+    card = format_card(Action(DIAGNOSE, "cassava_mosaic", 0.95, "confident"), fake_guidance, config)
+    assert "TODO" not in card
+    assert "not available yet" in card and "extension officer" in card
+
+
+def test_ece_is_zero_when_confidence_matches_accuracy():
+    # 4 predictions at confidence 0.75, 3 of them right -> perfectly calibrated
+    probs = np.array([[0.75, 0.25]] * 4)
+    labels = np.array([0, 0, 0, 1])
+    assert cal.expected_calibration_error(probs, labels, n_bins=10) == pytest.approx(0.0)
+    # always 0.99 confident but only half right -> badly calibrated
+    over = np.array([[0.99, 0.01]] * 4)
+    assert cal.expected_calibration_error(over, np.array([0, 1, 0, 1]), n_bins=10) > 0.4

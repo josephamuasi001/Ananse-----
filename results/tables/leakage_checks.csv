@@ -1,0 +1,6 @@
+Check,Result
+images in train / val / test,8431 / 1807 / 1807
+image paths that appear in more than one split,0
+removed near-duplicates that are still in a split,0
+test images scored by notebook 05 (each exactly once),1807
+threshold fixed on validation before the test run,0.50
