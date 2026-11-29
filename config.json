@@ -1,0 +1,112 @@
+{
+  "_comment": "ALL tunable numbers live here. Never hard-code them in Python. Seed is 42 everywhere.",
+
+  "seed": 42,
+  "fake_model": true,
+  "fake_model_logit_scale": 5.0,
+
+  "class_names": [
+    "cassava_bacterial_blight",
+    "cassava_brown_spot",
+    "cassava_green_mite",
+    "cassava_healthy",
+    "cassava_mosaic",
+    "maize_fall_armyworm",
+    "maize_grasshopper",
+    "maize_healthy",
+    "maize_leaf_beetle",
+    "maize_leaf_blight",
+    "maize_leaf_spot",
+    "maize_streak_virus"
+  ],
+  "crops": ["cassava", "maize"],
+
+  "data": {
+    "raw_dir": "/kaggle/input/crop-pest-and-disease-dataset",
+    "splits_csv": "data/splits.csv",
+    "image_extensions": [".jpg", ".jpeg", ".png"],
+    "split_ratios": {"train": 0.70, "val": 0.15, "test": 0.15},
+    "phash_max_distance": 4,
+    "quality_sample_size": 600,
+    "folder_aliases": {
+      "cassava_bacterial_blight": ["bacterial blight", "bacterial_blight", "cbb"],
+      "cassava_brown_spot": ["brown spot", "brown leaf spot", "brownspot", "cbls"],
+      "cassava_green_mite": ["green mite", "green mites", "cgm"],
+      "cassava_healthy": ["healthy"],
+      "cassava_mosaic": ["mosaic", "mosaic disease", "cmd"],
+      "maize_fall_armyworm": ["fall armyworm", "fall army worm", "armyworm", "faw"],
+      "maize_grasshopper": ["grasshopper", "grasshoper", "grass hopper", "grasshoppers"],
+      "maize_healthy": ["healthy"],
+      "maize_leaf_beetle": ["leaf beetle", "leaf beetles", "beetle"],
+      "maize_leaf_blight": ["leaf blight", "northern leaf blight", "blight"],
+      "maize_leaf_spot": ["leaf spot", "gray leaf spot", "grey leaf spot"],
+      "maize_streak_virus": ["streak virus", "streak", "msv"]
+    }
+  },
+
+  "image": {
+    "size": 224
+  },
+
+  "training": {
+    "batch_size": 32,
+    "baseline_lr": 0.001,
+    "baseline_epochs": 10,
+    "baseline_dropout": 0.3,
+    "finetune_lr": 0.00001,
+    "finetune_epochs": 20,
+    "finetune_unfreeze_layers": 30,
+    "early_stopping_patience": 4,
+    "augment": {
+      "rotation_degrees": 20,
+      "zoom": 0.1,
+      "brightness": 0.2,
+      "contrast": 0.2
+    }
+  },
+
+  "calibration": {
+    "temperature_grid_min": 0.05,
+    "temperature_grid_max": 10.0,
+    "temperature_grid_steps": 1000,
+    "ece_bins": 15,
+    "threshold_sweep_start": 0.50,
+    "threshold_sweep_stop": 0.95,
+    "threshold_sweep_step": 0.05,
+    "target_precision": 0.90,
+    "default_temperature": 1.0,
+    "default_threshold": 0.80
+  },
+
+  "research": {
+    "target_macro_f1": 0.85
+  },
+
+  "export": {
+    "agreement_images": 100,
+    "min_agreement": 0.99,
+    "timing_runs": 100
+  },
+
+  "quality": {
+    "analysis_long_side": 512,
+    "blur_min": 100.0,
+    "brightness_min": 40.0,
+    "brightness_max": 220.0
+  },
+
+  "app": {
+    "high_confidence_min": 0.90,
+    "max_latency_seconds": 2.0,
+    "delete_cache_seconds": 600
+  },
+
+  "paths": {
+    "model": "models/ananse_v1.tflite",
+    "keras_model": "models/ananse_best.keras",
+    "threshold": "models/threshold.json",
+    "guidance": "guidance.json",
+    "log": "logs/cases.csv",
+    "results": "results"
+  }
+}

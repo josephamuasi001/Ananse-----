@@ -1,0 +1,28 @@
+# Python junk
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Case logs are generated at runtime and stay out of git
+logs/
+
+# Large training checkpoints (only the final .tflite goes in the repo)
+models/*.keras
+models/*.h5
+
+# Notebook outputs when run locally (copy the files you need into data/ or models/)
+outputs/
+
+# Never commit raw images (they come from Kaggle)
+data/raw/
+
+# Editor files
+.vscode/
+.idea/

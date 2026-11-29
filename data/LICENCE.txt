@@ -1,0 +1,27 @@
+DATA LICENCE AND ATTRIBUTION
+============================
+
+This project uses the CCMT dataset (Cashew, Cassava, Maize, Tomato crop
+pest and disease images from Ghana). ANANSE uses only the raw Cassava and
+Maize folders.
+
+  Authors : Mensah et al. (2023)
+  Venue   : Data in Brief
+  DOI     : 10.17632/bwh3zbpkpv.1
+  Licence : Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+
+CC BY 4.0 lets us copy, share and adapt the data for any purpose,
+provided we give appropriate credit, link to the licence, and say what
+we changed.
+
+Changes we made:
+  - Used only the Cassava and Maize raw folders.
+  - Removed near-duplicate images (perceptual hash, Hamming distance <= 4).
+  - Split the remaining images 70/15/15 into train/val/test (seed 42).
+    The split is recorded in data/splits.csv.
+
+The images themselves are NOT stored in this repository.
+
+Before submission: copy the complete citation (all authors and the exact
+article title) from the dataset's Mendeley Data page into this file.

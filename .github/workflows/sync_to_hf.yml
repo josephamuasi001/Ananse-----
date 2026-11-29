@@ -1,0 +1,41 @@
+# Every push to the main branch on GitHub is copied to your Hugging Face Space.
+# Setup (once): see DEPLOY.md, step 4.
+#   - GitHub repo -> Settings -> Secrets and variables -> Actions -> New secret
+#       HF_TOKEN  = a Hugging Face token with WRITE access
+#   - GitHub repo -> Settings -> Secrets and variables -> Actions -> Variables
+#       HF_SPACE  = your-hf-username/ananse
+name: Sync to Hugging Face Space
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # lets you run it by hand from the Actions tab
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+  sync:
+    needs: test        # only deploy if the tests pass
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+      - name: Push to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_SPACE: ${{ vars.HF_SPACE }}
+        run: |
+          git lfs install
+          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE}" HEAD:main

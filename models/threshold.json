@@ -1,0 +1,6 @@
+{
+  "_placeholder": true,
+  "_comment": "Overwritten by notebooks/04_calibrate_threshold.ipynb (Stage 5). Until then the app falls back to calibration.default_temperature and calibration.default_threshold in config.json.",
+  "temperature": null,
+  "threshold": null
+}

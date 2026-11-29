@@ -1,0 +1,75 @@
+{
+  "_comment": "Plain-language summaries of the published sources cited in each 'source' field. No pesticide names or doses, by design. Before release, re-read each linked source and confirm the wording still matches it. Keys must match class_names in config.json.",
+  "cassava_bacterial_blight": {
+    "name": "Cassava bacterial blight",
+    "what_it_is": "A disease caused by bacteria. Leaves get spots and dead (blighted) patches and wilt, and shoots and stems can die back. It mainly reaches new fields on infected stem cuttings, and also spreads by rain splash and dirty tools.",
+    "next_steps": "Do not take planting cuttings from this field. Use cuttings only from healthy-looking plants, and throw away any cutting that is brown inside when cut. Clean your cutlass between plants. After harvest, gather and burn or bury old stems and leaves, and keep the field free of weeds.",
+    "source": "Pacific Pests, Pathogens & Weeds fact sheet 173: Cassava bacterial blight (Lucidcentral). https://apps.lucidcentral.org/pppw_v10/pdf/web_full/cassava_bacterial_blight_173.pdf"
+  },
+  "cassava_brown_spot": {
+    "name": "Cassava brown leaf spot",
+    "what_it_is": "A fungal disease that makes round brown spots with dark edges, often with a yellow ring, mostly on older, lower leaves. The fungus survives on infected leaves, on the plant or on the ground, and spreads by wind and rain splash.",
+    "next_steps": "Watch whether it spreads to many plants. At the next planting, give plants more space so air can move and leaves dry faster, and choose the varieties that lost the fewest leaves. Remove and destroy old infected leaves after harvest.",
+    "source": "Pacific Pests, Pathogens & Weeds fact sheet 095: Cassava brown leaf spot (Lucidcentral). https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/cassava_brown_leaf_spot_095.htm"
+  },
+  "cassava_green_mite": {
+    "name": "Cassava green mite",
+    "what_it_is": "Tiny mites that suck juice from the leaves, which turn yellow and curl. In bad cases leaves drop and the shoot tip dies, leaving a bare 'candle-stick' stem. Mite numbers are highest in dry periods.",
+    "next_steps": "Chemical spraying is not recommended. A predator mite brought in by IITA now helps keep green mite down in many African countries. IITA has also bred tolerant varieties: ask your extension officer which ones are available near you.",
+    "source": "Pacific Pests, Pathogens & Weeds fact sheet 438: Cassava green mite (Lucidcentral) https://apps.lucidcentral.org/ppp_v9/pdf/web_full/cassava_green_mite_438.pdf ; CABI PlantwisePlus Knowledge Bank: Mononychellus tanajoa (cassava green mite) https://plantwiseplusknowledgebank.org/doi/10.1079/pwkb.species.34767"
+  },
+  "cassava_healthy": {
+    "name": "Healthy cassava",
+    "what_it_is": "No sign of the diseases or pests this tool knows about was found on this leaf.",
+    "next_steps": "Keep checking your field regularly, especially young plants in the first three months. Pull out and destroy any plant that shows mosaic or blight. Use cuttings only from healthy plants when you plant again.",
+    "source": "Pacific Pests, Pathogens & Weeds fact sheet 520: Cassava mosaic diseases (Lucidcentral). https://apps.lucidcentral.org/pppw_v11/text/web_full/entities/cassava_mosaic_diseases_520.htm"
+  },
+  "cassava_mosaic": {
+    "name": "Cassava mosaic disease",
+    "what_it_is": "A virus disease. Leaves show a yellow-and-green patchy pattern (mosaic), become twisted and small, and plants are stunted, so roots are smaller. It spreads through infected stem cuttings and by whiteflies.",
+    "next_steps": "Pull out and destroy plants with mosaic, especially young ones, and never use them for cuttings. Plant clean cuttings of mosaic-resistant varieties, ideally certified planting material. Avoid planting new fields next to (especially downwind of) fields with mosaic.",
+    "source": "Pacific Pests, Pathogens & Weeds fact sheet 520: Cassava mosaic diseases (Lucidcentral) https://apps.lucidcentral.org/pppw_v11/text/web_full/entities/cassava_mosaic_diseases_520.htm ; FAO: Cassava-related diseases https://www.fao.org/agriculture/crops/core-themes/theme/pests/cassava-diseases/cassava-related-diseases/en"
+  },
+  "maize_fall_armyworm": {
+    "name": "Fall armyworm (maize)",
+    "what_it_is": "A caterpillar pest. Young caterpillars scrape leaves, leaving small holes and see-through 'windows'; older ones eat deep in the funnel (whorl), leaving ragged holes and sawdust-like droppings, and can attack the tassel and cob.",
+    "next_steps": "Walk your field often and look inside the whorl for live caterpillars and droppings, and for creamy-grey egg masses on leaves. Crush egg masses and hand-pick caterpillars (drop them in soapy water or feed them to chickens). Push-pull farming (Desmodium between maize rows, Napier or Brachiaria grass around the edge) reduces attacks. Talk to your extension officer before using any spray.",
+    "source": "FAO (2018) Integrated management of the Fall Armyworm on maize: a guide for farmer field schools in Africa https://openknowledge.fao.org/server/api/core/bitstreams/a721f76e-2cf5-4dad-b3b1-6d1c07e3d481/content ; icipe: Fall Armyworm identification, management and control brochure https://technologytransfer.icipe.org/wp-content/uploads/2021/04/Fall-Armyworm-Brochure-Identification-Management-and-Control-1.pdf"
+  },
+  "maize_grasshopper": {
+    "name": "Grasshopper damage (maize)",
+    "what_it_is": "Grasshoppers, such as the variegated grasshopper common in West Africa, chew and eat the leaves. In West Africa the young hoppers hatch around the start of the dry season, and outbreaks run from about November to April.",
+    "next_steps": "Find the places where many adults gather to lay eggs, then dig the soil there so the egg pods dry out on the surface. This has greatly reduced hatching in field trials, and works better when neighbours do it together. Ask your extension officer before spraying.",
+    "source": "Page, W.W. (1978) Destruction of eggs as an alternative to chemical control of the grasshopper pest Zonocerus variegatus in Nigeria. Bulletin of Entomological Research https://www.cambridge.org/core/journals/bulletin-of-entomological-research/article/destruction-of-eggs-as-an-alternative-to-chemical-control-of-the-grasshopper-pest-zonocerus-variegatus-l-orthoptera-pyrgomorphidae-in-nigeria/120907E5F16B41ECEA06ECA65E83DA14 ; IITA record https://biblio1.iita.org/handle/20.500.12478/4569"
+  },
+  "maize_healthy": {
+    "name": "Healthy maize",
+    "what_it_is": "No sign of the diseases or pests this tool knows about was found on this leaf.",
+    "next_steps": "Keep visiting your field often. Look inside the whorl for caterpillars and their droppings, and watch for spots or streaks on new leaves. Keep grassy weeds down in and around the field.",
+    "source": "FAO (2018) Integrated management of the Fall Armyworm on maize: a guide for farmer field schools in Africa. https://openknowledge.fao.org/server/api/core/bitstreams/a721f76e-2cf5-4dad-b3b1-6d1c07e3d481/content"
+  },
+  "maize_leaf_beetle": {
+    "name": "Leaf beetle damage (maize)",
+    "what_it_is": "Small beetles that chew leaves, leaving holes, strips or scraped patches. They are usually occasional pests, but in large numbers they can quickly damage or kill young seedlings.",
+    "next_steps": "Check young plants often and see how many are damaged. If many seedlings are being damaged, show the beetles to your extension officer before taking action. Caterpillars such as stem borers and fall armyworm can make similar leaf damage, so look for those too.",
+    "source": "Business Queensland (Queensland Government, Australia): Leaf beetles in field crops. https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/insects/field-crop/leaf-beetles"
+  },
+  "maize_leaf_blight": {
+    "name": "Maize leaf blight",
+    "what_it_is": "A fungal disease (northern leaf blight). It causes long, grey-green to tan, cigar-shaped patches, usually starting on the lower leaves and moving up. It is worst in cool, humid weather. Early infection, before tasselling, reduces yield most.",
+    "next_steps": "At the next season, plant varieties resistant to leaf blight and rotate maize with a non-cereal crop such as legumes or vegetables. Avoid growing sorghum next to maize, because it can carry the same fungus. Bury or remove old maize leaves after harvest.",
+    "source": "University of Delaware Cooperative Extension: Northern Corn Leaf Blight fact sheet https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/northern-corn-leaf-blight/ ; University of Minnesota Extension: Northern corn leaf blight https://extension.umn.edu/corn-pest-management/northern-corn-leaf-blight"
+  },
+  "maize_leaf_spot": {
+    "name": "Maize leaf spot",
+    "what_it_is": "A fungal leaf disease that makes small tan to grey spots, often long and boxed in by the leaf veins, starting on the lower leaves. The fungus survives on old maize leaves left on the soil. (This follows gray leaf spot, a common maize leaf spot; other leaf spots look similar, so get it confirmed.)",
+    "next_steps": "Rotate to a crop other than maize for at least one season, and avoid planting maize on maize. Deal with old maize leaves and stalks after harvest, since the fungus cannot survive well when buried. Choose tolerant varieties if available.",
+    "source": "University of Nebraska-Lincoln Extension NebGuide G1902: Gray Leaf Spot of Corn https://extensionpubs.unl.edu/publication/g1902/html/view ; Purdue Extension BP-56-W: Gray Leaf Spot https://www.extension.purdue.edu/extmedia/BP/BP-56-W.pdf"
+  },
+  "maize_streak_virus": {
+    "name": "Maize streak virus",
+    "what_it_is": "A virus spread by small leafhoppers. Small pale spots start at the base of the youngest leaves and spread along them as streaks; only leaves that grow after infection show it. Plants infected young can lose much or all of their yield. It is not spread through seed.",
+    "next_steps": "Plant streak-resistant varieties from certified seed next season. Plant early in the season, and away from older cereal crops and grassland. Control grassy weeds, where the leafhoppers live.",
+    "source": "Natural Resources Institute / DFID information sheet on maize streak virus https://assets.publishing.service.gov.uk/media/57a08c90e5274a31e00012c4/R7955j.pdf ; EAFRINET maize pests key (CABI-based): Cicadulina mbila - Maize Leafhopper https://keys.lucidcentral.org/keys/v3/eafrinet/maize_pests/key/maize_pests/Media/Html/Cicadulina_mbila_(Naude)_-_Maize_Leafhopper.htm"
+  }
+}
