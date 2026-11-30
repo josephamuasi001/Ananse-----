@@ -1,7 +1,7 @@
 ---
 title: "ANANSE – System / Model Card"
 subtitle: "DCIT 313 Semester Project · following Mitchell et al. (2019), Model Cards for Model Reporting"
-author: "Team [G##] · contact: [team email or Sakai group]"
+author: "Team [G##] (lead: Joseph Amuasi) · contact: [team email or Sakai group]"
 date: "Version 1.0 · January 2027"
 ---
 

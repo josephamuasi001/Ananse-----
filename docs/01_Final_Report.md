@@ -1,7 +1,7 @@
 ---
 title: "ANANSE: A Calibrated, Abstaining Agent for Cassava and Maize Leaf-Problem Triage from Smartphone Photos in Ghana"
 subtitle: "DCIT 313 – Introduction to Artificial Intelligence · Semester Project Report · 2026/2027"
-author: "Team [G##]: [Name 1 (ID)], [Name 2 (ID)], [Name 3 (ID)], [Name 4 (ID)]"
+author: "Team [G##]: Joseph Amuasi [ID], Roland Yeboah Tenkorang [ID], Antwi Gladys Anobea [ID], Wendy Afi Adeti [ID], Sadiq Moro Ayariga [ID]"
 date: "January 2027"
 ---
 
@@ -404,7 +404,13 @@ an unnecessary RETAKE.
 Notebook 06 saves the top-3 probabilities and thumbnails for each traced case
 (`results/traced_cases.json`). The live app shows the same trace under "How ANANSE decided".
 
-## 5.6 Threats to validity
+## 5.6 Field check on the team's own photos
+
+[PENDING: the team photographs 30–50 cassava and maize leaves (leaves only, no people, phone
+location switched off) and runs `python evaluation/field_check.py`. The results table
+`results/tables/field_check.md` is pasted here, with team labels marked as not expert-confirmed.]
+
+## 5.7 Threats to validity
 
 - **Distribution shift:** CCMT photos are curated field photos. Real farmer photos (other phones,
   light, backgrounds, several problems per leaf) may perform worse, as Ramcharan et al. (2019) saw.
@@ -509,7 +515,19 @@ The tests cover the following, using fake models (no network or GPU needed):
 - calibration maths (NLL, temperature fit, ECE, threshold sweep and selection);
 - configuration sanity and the test-set lock.
 
-# Appendix C. Related documents
+# Appendix C. Team members and roles
+
+| Member | Role (team roadmap) |
+|---|---|
+| Joseph Amuasi [ID] | Team lead: integration, decision logic and logger, deployment, report |
+| Roland Yeboah Tenkorang [ID] | ML & backend: training, calibration, threshold, export |
+| Antwi Gladys Anobea [ID] | Data & research: dataset, splits, guidance content, literature |
+| Wendy Afi Adeti [ID] | UI/UX & frontend: app, result cards, slides, demo video |
+| Sadiq Moro Ayariga [ID] | Testing: quality check, unit tests, evaluation, field check |
+
+Individual contributions, dated evidence and the AI-use disclosure: document 07.
+
+# Appendix D. Related documents
 
 Data datasheet (04), system card (05), demonstration script (06), team contribution and AI-use log
 (07) and research summary (08) are in `docs/`. Raw test predictions are in

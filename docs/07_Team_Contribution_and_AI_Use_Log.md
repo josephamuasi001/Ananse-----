@@ -10,12 +10,17 @@ date: "January 2027"
 
 # 1. Team roles and individual contributions
 
-| Member (name, ID) | Role (handbook §11) | What they did (specific) | Evidence (commit, file, notebook run, date) |
+| Member (name, ID) | Planned role (team roadmap, 28 Nov 2026) | What they actually did (write truthfully) | Evidence (commit, file, notebook run, date) |
 |---|---|---|---|
-| [Name 1] | Problem/ethics lead + agent/system lead | [e.g. framed the problem and RQ; ran Kaggle notebooks 01–06; chose threshold rule 0.50; deployed on Render; verified results] | [e.g. commits `0327ddd`, `e280a18`; Kaggle runs 2026-11-29] |
-| [Name 2] | Data and evaluation lead | [e.g. checked data provenance and licence; reviewed the duplicate report; wrote the error analysis] | [ ] |
-| [Name 3] | Software/testing lead | [e.g. ran and extended the tests; tested the live app on phones] | [ ] |
-| [Name 4] | Research/reporting lead | [e.g. verified every reference and guidance source; edited the report; recorded the demo] | [ ] |
+| Joseph Amuasi [ID] | Team lead: schedule, GitHub repo, integration, decision logic + logger, final report | Set up the repo; ran Kaggle notebooks 01–06; made the threshold-rule and hosting decisions; deployed the app on Render; directed and checked the AI-assisted build; [add/adjust] | commits `f84c48b` … `aed244d`; Kaggle runs 29–30 Nov 2026 |
+| Roland Yeboah Tenkorang [ID] | ML & backend lead: training, calibration, threshold, export | [fill in, or state "not involved"] | [ ] |
+| Antwi Gladys Anobea [ID] | Data & research lead: dataset, splits, guidance content, literature | [fill in, e.g. checked guidance.json against each source] | [ ] |
+| Wendy Afi Adeti [ID] | UI/UX & frontend: Gradio app, result cards, deployment, slides, demo video | [fill in] | [ ] |
+| Sadiq Moro Ayariga [ID] | Testing: quality check, unit tests, evaluation run, field check | [fill in] | [ ] |
+
+*Planned roles come from the team roadmap. The middle column must describe only work each person
+really did. The handbook (§10.2) penalises fabricated contributions, and each person is examined on
+their own part in the viva.*
 
 # 2. Weekly progress log (handbook §11)
 

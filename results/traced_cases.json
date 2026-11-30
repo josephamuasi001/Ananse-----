@@ -1,0 +1,130 @@
+[
+  {
+    "case": "T0001",
+    "crop": "cassava",
+    "true_label": "cassava_bacterial_blight",
+    "blur": 536.0,
+    "blur_min": 5.0,
+    "brightness": 136.0,
+    "brightness_range": [
+      40.0,
+      220.0
+    ],
+    "quality_passed": true,
+    "quality_reason": "",
+    "top3_crop_masked": [
+      [
+        "cassava_bacterial_blight",
+        0.9728
+      ],
+      [
+        "cassava_brown_spot",
+        0.0266
+      ],
+      [
+        "cassava_green_mite",
+        0.0005
+      ]
+    ],
+    "threshold": 0.5,
+    "action": "DIAGNOSE",
+    "reason": "confident",
+    "correct": true
+  },
+  {
+    "case": "T0165",
+    "crop": "cassava",
+    "true_label": "cassava_bacterial_blight",
+    "blur": 314.0,
+    "blur_min": 5.0,
+    "brightness": 133.2,
+    "brightness_range": [
+      40.0,
+      220.0
+    ],
+    "quality_passed": true,
+    "quality_reason": "",
+    "top3_crop_masked": [
+      [
+        "cassava_brown_spot",
+        0.4963
+      ],
+      [
+        "cassava_bacterial_blight",
+        0.4654
+      ],
+      [
+        "cassava_healthy",
+        0.0379
+      ]
+    ],
+    "threshold": 0.5,
+    "action": "REFER",
+    "reason": "low_confidence",
+    "correct": false
+  },
+  {
+    "case": "T1144",
+    "crop": "maize",
+    "true_label": "maize_grasshopper",
+    "blur": 4.1,
+    "blur_min": 5.0,
+    "brightness": 119.5,
+    "brightness_range": [
+      40.0,
+      220.0
+    ],
+    "quality_passed": false,
+    "quality_reason": "blurry",
+    "top3_crop_masked": [
+      [
+        "maize_grasshopper",
+        0.9375
+      ],
+      [
+        "maize_leaf_beetle",
+        0.0623
+      ],
+      [
+        "maize_leaf_blight",
+        0.0001
+      ]
+    ],
+    "threshold": 0.5,
+    "action": "RETAKE",
+    "reason": "blurry",
+    "correct": true
+  },
+  {
+    "case": "OOD-noise",
+    "crop": "maize",
+    "true_label": null,
+    "blur": 9704.7,
+    "blur_min": 5.0,
+    "brightness": 127.0,
+    "brightness_range": [
+      40.0,
+      220.0
+    ],
+    "quality_passed": true,
+    "quality_reason": "",
+    "top3_crop_masked": [
+      [
+        "maize_leaf_beetle",
+        0.9477
+      ],
+      [
+        "maize_streak_virus",
+        0.0307
+      ],
+      [
+        "maize_leaf_spot",
+        0.0211
+      ]
+    ],
+    "threshold": 0.5,
+    "action": "DIAGNOSE",
+    "reason": "confident",
+    "correct": null
+  }
+]

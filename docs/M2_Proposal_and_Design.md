@@ -1,7 +1,7 @@
 ---
 title: "G##_M2 – ANANSE: Proposal and Agent Design"
 subtitle: "DCIT 313 · Milestone 2 (Proposal, agent design, baseline plan and data/ethics pathway)"
-author: "Team [G##]: [names and IDs]"
+author: "Team [G##]: Joseph Amuasi [ID], Roland Yeboah Tenkorang [ID], Antwi Gladys Anobea [ID], Wendy Afi Adeti [ID], Sadiq Moro Ayariga [ID]"
 date: "26 November 2026"
 ---
 
@@ -92,10 +92,10 @@ model, split, test cases and hardware.
 
 | Dates | Sprint goal | Lead |
 |---|---|---|
-| 27 Nov – 6 Dec | Data preparation, split, leakage checks, datasheet | Data & evaluation lead [name] |
-| 7 – 17 Dec | Baseline trained, frozen test list, first results, 5 logged failures (M3) | Agent/system lead [name] |
-| 18 Dec – 8 Jan | Fine-tuning, calibration, threshold, agent + app + tests, demo (M4) | Software/testing lead [name] |
-| 9 – 14 Jan | Final evaluation, report, system card, viva practice | Research/reporting lead [name] |
+| 27 Nov – 6 Dec | Data preparation, split, leakage checks, datasheet | Antwi Gladys Anobea (data & research) + Roland Yeboah Tenkorang |
+| 7 – 17 Dec | Baseline trained, frozen test list, first results, 5 logged failures (M3) | Roland Yeboah Tenkorang (ML & backend) |
+| 18 Dec – 8 Jan | Fine-tuning, calibration, threshold, agent + app + tests, demo (M4) | Roland (model), Joseph Amuasi (agent), Wendy Afi Adeti (app), Sadiq Moro Ayariga (tests) |
+| 9 – 14 Jan | Final evaluation, report, system card, viva practice | Joseph Amuasi (team lead, report) + all; Sadiq (evaluation) |
 
 # 10. Key risks
 

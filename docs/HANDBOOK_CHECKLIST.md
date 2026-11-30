@@ -89,3 +89,19 @@ Status key: ✅ done · 🟡 you must do or confirm · ⏳ needs one more run
 - Team ID (`G##`), names and IDs on every document.
 - Guidance sources: open each link in `guidance.json` and confirm the text matches.
 - The live link works on the day; it takes about a minute to wake.
+
+## Team roadmap (28 Nov 2026) – what changed and what is still open
+| Roadmap item | Status / deviation (state it in the report if asked) |
+|---|---|
+| Deploy to Hugging Face Spaces | **Changed:** Gradio Spaces now need a paid plan, so the app is on Render (free): https://ananse.onrender.com/ |
+| Threshold "start at 0.70" | Rule from step C3 applied (lowest threshold with val precision ≥ 0.90) → **0.50** |
+| Quality cut-offs from 100 hand-labelled images | **Changed:** set from percentiles of 600 good training photos (blur_min 5.0); synthetic bad photos are covered by unit tests. 🟡 Optional: Sadiq hand-checks 50 good + 50 degraded images |
+| TFLite "default optimisation" | **Changed:** float32 export (8.9 MB) to keep 100% agreement with Keras; latency 18 ms, so quantisation was not needed |
+| Tag `model-v1.0` | ✅ tag on the commit that added the model |
+| Spot-check 20 images per class | 🟡 Gladys: open 20 random images per class on Kaggle; note mislabelled ones in the datasheet (do NOT change the frozen split) |
+| Field check on 30–50 own photos | 🟡 Sadiq + Gladys: `python evaluation/field_check.py` (instructions at the top of the file) |
+| Error analysis with example images | ✅ Report §5.4 + traced-case thumbnails in `results/trace_*.jpg` |
+| Slides (~10) | 🟡 not yet made |
+| Demo video | Roadmap says 2 min; the **handbook requires 5–8 min**: follow the handbook (`docs/06_Demo_Script.md`) |
+| Report with 8 roadmap sections | ✅ covered by the handbook's report structure (§1–6 + appendices) |
+| Every member's contribution in the report | ✅ Appendix C + document 07 (🟡 each member fills in their own row) |
